@@ -1,0 +1,632 @@
+add_namespace = hoi4_modottoalb
+add_namespace = hoi4_mod_referend
+add_namespace = hoi4_mod_balkancop
+add_namespace = my_hoi4_mod_puppeyalb
+add_namespace = my_hoi4_mod_zoggo
+add_namespace = my_hoi4_mod_albaniaresourcewow
+add_namespace = my_hoi4_mod_alblux
+add_namespace = my_hoi4_mod_almitte
+add_namespace = my_hoi4_mod_albandita
+add_namespace = my_hoi4_mod_sorrygreek
+add_namespace = my_hoi4_mod_albcommintern
+add_namespace = my_hoi4_mod_mntunif
+
+country_event = {
+    id = hoi4_modottoalb.1
+    title = hoi4_modottoalb.1.t
+    desc = hoi4_modottoalb.1.d
+    picture = GFX_report_event_tur_inonu_diplomacy
+    is_triggered_only = yes
+    option = {
+        name = hoi4_modottoalb.1.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+        annex_country = { 
+        target = TUR
+        transfer_troops = yes
+        }}
+    }
+    option = {
+        name = hoi4_modottoalb.1.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = hoi4_mod_referend.1
+    title = hoi4_mod_referend.1.t
+    desc = hoi4_mod_referend.1.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_referend.1.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {    
+            transfer_state = 802
+            transfer_state = 970
+        }
+    }
+    option = {
+        name = hoi4_mod_referend.1.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -150
+    }
+}
+
+country_event = {
+    id = hoi4_mod_referend.2
+    title = hoi4_mod_referend.2.t
+    desc = hoi4_mod_referend.2.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_referend.2.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {    
+            transfer_state = 185  
+        }
+    }
+    option = {
+        name = hoi4_mod_referend.2.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -150
+    }
+}
+
+country_event = {
+    id = hoi4_mod_balkancop.1
+    title = hoi4_mod_balkancop.1.t
+    desc = hoi4_mod_balkancop.1.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_balkancop.1.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 50
+        ALB = {
+            add_to_faction = GRE
+        }
+        set_politics = {
+                ruling_party = democratic
+                elections_allowed = yes
+             }
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.35
+        }
+    }
+    option = {
+        name = hoi4_mod_balkancop.1.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = hoi4_mod_balkancop.2
+    title = hoi4_mod_balkancop.2.t
+    desc = hoi4_mod_balkancop.2.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_balkancop.2.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 50
+        ALB = {
+            add_to_faction = BUL
+        }
+        set_politics = {
+                ruling_party = democratic
+                elections_allowed = yes
+             }
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.35
+        }
+    }
+    option = {
+        name = hoi4_mod_balkancop.2.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = hoi4_mod_balkancop.3
+    title = hoi4_mod_balkancop.3.t
+    desc = hoi4_mod_balkancop.3.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_balkancop.3.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 50
+        ALB = {
+            add_to_faction = ROM
+        }
+        set_politics = {
+                ruling_party = democratic
+                elections_allowed = yes
+             }
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.35
+        }
+    }
+    option = {
+        name = hoi4_mod_balkancop.3.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = hoi4_mod_balkancop.4
+    title = hoi4_mod_balkancop.4.t
+    desc = hoi4_mod_balkancop.4.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = hoi4_mod_balkancop.4.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 150
+        YUG = {
+            release = SER
+        }
+        YUG = {
+            release = MAC
+        }
+        YUG = {
+            release = MNT
+        }
+        SER = {
+            set_politics = {
+                ruling_party = democratic
+                elections_allowed = no
+            }
+        }
+        MAC = {
+            set_politics = {
+                ruling_party = democratic
+                elections_allowed = no
+            }
+        }
+        MNT = {
+            set_politics = {
+                ruling_party = democratic
+                elections_allowed = no
+            }
+        }
+        ALB = {
+            add_to_faction = SER
+        }
+        ALB = {
+            add_to_faction = MAC
+        }
+        ALB = {
+            add_to_faction = MNT
+        }
+        YUG = {
+            transfer_state = 764
+            transfer_state = 45
+        }
+        YUG = {
+        set_cosmetic_tag = YUG_cosmetic_Illyria
+        }
+    }
+    option = {
+        name = hoi4_mod_balkancop.4.b
+        ai_chance = {
+            factor = 0
+        }
+        ALB = {
+        create_wargoal = {
+        type = annex_everything
+        target = YUG
+        }
+        }
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.9
+    title = my_hoi4_mod_puppeyalb.9.t
+    desc = my_hoi4_mod_puppeyalb.9.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.9.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = GRE
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.9.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.10
+    title = my_hoi4_mod_puppeyalb.10.t
+    desc = my_hoi4_mod_puppeyalb.10.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.10.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = BUL
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.10.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.11
+    title = my_hoi4_mod_puppeyalb.11.t
+    desc = my_hoi4_mod_puppeyalb.11.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.11.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = ROM
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.11.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.12
+    title = my_hoi4_mod_puppeyalb.12.t
+    desc = my_hoi4_mod_puppeyalb.12.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.12.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = MNT
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.12.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.13
+    title = my_hoi4_mod_puppeyalb.13.t
+    desc = my_hoi4_mod_puppeyalb.13.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.13.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = MAC
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.13.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_puppeyalb.14
+    title = my_hoi4_mod_puppeyalb.14.t
+    desc = my_hoi4_mod_puppeyalb.14.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_puppeyalb.14.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+         puppet = SER
+        }
+    }
+    option = {
+        name = my_hoi4_mod_puppeyalb.14.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = -75
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_zoggo.15
+    title = my_hoi4_mod_zoggo.15.t
+    desc = my_hoi4_mod_zoggo.15.d
+    picture = GFX_report_event_albanian_king_zog
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_zoggo.15.a
+        ai_chance = {
+            factor = 1
+        }
+        add_ideas = national_spirit_demozog
+        add_popularity = {
+            ideology = neutrality
+            popularity = 0.10
+        }
+    }
+    option = {
+        name = my_hoi4_mod_zoggo.15.b
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 150
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.20
+        }
+    }
+    option = {
+        name = my_hoi4_mod_zoggo.15.c
+        ai_chance = {
+            factor = 1
+        }
+        promote_character = alb_character_Zog_demo
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_albaniaresourcewow.16
+    title = my_hoi4_mod_albaniaresourcewow.16.t
+    desc = my_hoi4_mod_albaniaresourcewow.16.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_albaniaresourcewow.16.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 10
+    }
+    option = {
+        name = my_hoi4_mod_albaniaresourcewow.16.b
+        ai_chance = {
+            factor = 0
+        }
+        ITA = {
+            send_embargo = ALB    
+        }
+        add_war_support = 0.02
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_alblux.16
+    title = my_hoi4_mod_alblux.16.t
+    desc = my_hoi4_mod_alblux.16.d
+    picture = GFX_report_event_generic_handshake
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_alblux.16.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {    
+            transfer_state = 8
+        }
+        every_state = {    
+        limit = {
+            is_core_of = LUX
+            }
+            add_core_of = ALB
+        }
+        add_offsite_building = {
+        type = industrial_complex
+        level = 2
+        }
+    }
+    option = {
+        name = my_hoi4_mod_alblux.16.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 10
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_almitte.17
+    title = my_hoi4_mod_almitte.17.t
+    desc = my_hoi4_mod_almitte.17.d
+    picture = GFX_report_event_aid_pact
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_almitte.17.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 75
+        GER = {
+            add_to_faction = ALB    
+        }
+    }
+    option = {
+        name = my_hoi4_mod_almitte.17.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 10
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_albandita.18
+    title = my_hoi4_mod_albandita.18.t
+    desc = my_hoi4_mod_albandita.18.d
+    picture = GFX_report_event_aid_pact
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_albandita.18.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 75
+        ITA = {
+            add_to_faction = ALB    
+        }
+    }
+    option = {
+        name = my_hoi4_mod_albandita.18.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 10
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_sorrygreek.19
+    title = my_hoi4_mod_sorrygreek.19.t
+    desc = my_hoi4_mod_sorrygreek.19.d
+    picture = GFX_report_event_gre_greek_cavalry
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_sorrygreek.19.a
+        ai_chance = {
+            factor = 1
+        }
+        TUR = {
+            declare_war_on = {
+                target = GRE
+                type = annex_everything
+            }   
+        }
+        add_war_support = 0.05
+    }
+    option = {
+        name = my_hoi4_mod_sorrygreek.19.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_albcommintern.67
+    title = my_hoi4_mod_albcommintern.67.t
+    desc = my_hoi4_mod_albcommintern.67.d
+    picture = GFX_report_event_soviet_finnish_pact
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_albcommintern.67.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 75
+        SOV = {
+            add_to_faction = ALB    
+        }
+    }
+    option = {
+        name = my_hoi4_mod_albcommintern.67.b
+        ai_chance = {
+            factor = 0
+        }
+        add_political_power = 25
+        add_war_support = 0.02
+    }
+}
+
+country_event = {
+    id = my_hoi4_mod_mntunif.21
+    title = my_hoi4_mod_mntunif.21.t
+    desc = my_hoi4_mod_mntunif.21.d
+    picture = GFX_report_event_yugoslavian_split
+    is_triggered_only = yes
+    option = {
+        name = my_hoi4_mod_mntunif.21.a
+        ai_chance = {
+            factor = 1
+        }
+        ALB = {
+        annex_country = { 
+        target = MNT
+        transfer_troops = yes
+        }}
+        every_state = {    
+        limit = {
+            is_core_of = MNT
+            }
+            add_core_of = ALB
+        }
+    }
+    option = {
+        name = my_hoi4_mod_mntunif.21.b
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 25
+    }
+}

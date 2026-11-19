@@ -2163,3 +2163,50 @@ AST_monarchy = {
 	color = rgb { 218 165 32 }
 	color_ui = rgb { 218 165 32 }
 }
+
+# Albania Rework by HazzLaz
+ALB_cosmetic_greater = {
+    color = rgb { 99 19 31 }
+    color_ui = rgb { 99 19 31 }
+}
+
+ALB_cosmetic_greatottos = {
+    color = rgb { 204 25 21 }
+    color_ui = rgb { 204 25 21 }
+}
+
+ALB_cosmetic_koso = {
+    color = rgb { 50 95 153 }
+    color_ui = rgb { 50 95 153 }
+}
+
+ALB_cosmetic_ottoo = {
+    color = rgb { 166 59 70 }
+    color_ui = rgb { 166 59 70 }
+}
+
+ALB_cosmetic_unibalkan = {
+    color = rgb { 39 28 149 }
+    color_ui = rgb { 39 28 149 }
+}
+
+ALB_cosmetic_ussbalkan = {
+    color = rgb { 51 3 13 }
+    color_ui = rgb { 51 3 13 }
+}
+
+ALB_cosmetic_westottos = {
+    color = rgb { 171 33 41 }
+    color_ui = rgb { 171 33 41 }
+}
+
+ALB_cosmetic_wied = {
+    color = rgb { 166 73 22 }
+    color_ui = rgb { 166 73 22 }
+}
+
+YUG_cosmetic_Illyria = {
+    color = rgb { 39 40 69 }
+    color_ui = rgb { 39 40 69 }
+}
+

@@ -1,0 +1,5732 @@
+focus_tree = {
+    id = new_focus_tree
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = ALB
+        }
+    }
+    continuous_focus_position = { x = 34 y = 1462 }
+
+    focus = {
+        id = my_hoi4_mod_expandminin
+        icon = GFX_focus_generic_mining_industry
+        x = 1
+        y = 1
+        cost = 5
+        completion_reward = {
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_2
+            custom_effect_tooltip = "If you have Excavation 1 researched before this focus you will gain Steel from this focus."
+            if = {
+                limit = {
+                    NOT = {
+                        has_tech = excavation1
+                    }
+                }
+                44 = {
+                    add_extra_state_shared_building_slots = 1
+                    add_building_construction = {
+                        type = industrial_complex
+                        level = 1
+                        instant_build = yes
+                    }
+                }
+            }
+            else = {
+                934 = {
+                    add_resource = {
+                        type = Steel
+                        amount = 6
+                    }
+                }
+                934 = {
+                    add_extra_state_shared_building_slots = 1
+                    add_building_construction = {
+                        type = industrial_complex
+                        level = 1
+                        instant_build = yes
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_anticorrupt
+        icon = GFX_focus_ARG_anti_corruption_policies
+        x = 31
+        y = 1
+        cost = 2
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_corruption1
+                add_idea = national_spirit_corruption2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_rubik
+        icon = GFX_focus_generic_industral_devlopment_bucket
+        x = -2
+        y = 2
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_expandminin }
+        available = {
+            has_tech = excavation2
+        }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_2_decision_2
+            934 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }    
+            }
+            add_tech_bonus = {
+                name = Alb_excavation_tech
+                bonus = 1
+                uses = 1
+                category = excavation_tech
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_civibased
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 0
+        y = 2
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_expandminin }
+        mutually_exclusive = { focus = my_hoi4_mod_millexpa }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_millexpa
+        icon = GFX_goal_generic_construct_mil_factory
+        x = 2
+        y = 2
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_expandminin }
+        mutually_exclusive = { focus = my_hoi4_mod_civibased }
+        available = {
+            arms_factory > 4
+        }
+        completion_reward = {
+            805 = {
+            add_extra_state_shared_building_slots=3
+                    add_building_construction={
+                    type=arms_factory
+                    level=3
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_interlinkkoso
+        icon = GFX_focus_GER_customs_union
+        x = 4
+        y = 2
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_expandminin }
+        search_filters = { adr }
+        available = {
+            controls_state = 802
+        }
+        completion_reward = {
+            802 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex        
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            802 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type=infrastructure
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            set_country_flag = hmb_branch_6461a54d8d0259c906b7
+            mark_focus_tree_layout_dirty = yes
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_coopitalyearly
+        icon = GFX_focus_ITA_albanian_irredentism
+        x = 15
+        y = 2
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_anticorrupt }
+        mutually_exclusive = { focus = my_hoi4_mod_vlorebattles }
+        mutually_exclusive = { focus = my_hoi4_mod_gotocom }
+        completion_reward = {
+            add_political_power = 75
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_vlorebattles
+        icon = GFX_focus_generic_workers
+        x = 31
+        y = 2
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_anticorrupt }
+        mutually_exclusive = { focus = my_hoi4_mod_coopitalyearly }
+        mutually_exclusive = { focus = my_hoi4_mod_gotocom }
+        completion_reward = {
+            add_political_power = 150
+            remove_ideas = national_spirit_italianeconomicdominance
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_gotocom
+        icon = GFX_focus_PRC_join_comintern
+        x = 48
+        y = 2
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_anticorrupt }
+        mutually_exclusive = { focus = my_hoi4_mod_vlorebattles }
+        mutually_exclusive = { focus = my_hoi4_mod_coopitalyearly }
+        completion_reward = {
+            add_political_power = 25
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 2500
+                producer = SOV    
+            }
+            add_manpower = 8000
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_expandroyalbai
+        icon = GFX_goal_generic_air_production
+        x = 57
+        y = 2
+        cost = 5
+        completion_reward = {
+            934 = {
+                add_building_construction = {
+                    type = air_facility
+                    province = 9780
+                    level = 1
+                    instant_build = yes
+                }   
+            }
+            add_tech_bonus = {
+                name = ALB_Air_bonus
+                bonus = 0.25
+                uses = 3
+                category = air_equipment
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_armywork
+        icon = GFX_focus_generic_military_industry
+        x = 71
+        y = 2
+        cost = 5
+        completion_reward = {
+            805 = {
+            add_extra_state_shared_building_slots=2
+                    add_building_construction={
+                    type=arms_factory
+                    level=2
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_coastaldef
+        icon = GFX_goal_generic_occupy_states_coastal
+        x = 76
+        y = 2
+        cost = 2
+        completion_reward = {
+            	every_owned_state = {
+            				limit = {
+            					is_fully_controlled_by = ROOT
+            					naval_base > 0
+            				}
+            				add_building_construction = {
+            					type = coastal_bunker
+            					level = 2
+            					instant_build = yes
+            					province = {
+            						all_provinces = yes
+            						limit_to_naval_base = yes
+            					}
+            				}
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_chromitemine
+        icon = GFX_focus_generic_chromium
+        x = -2
+        y = 3
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_rubik }
+        available = {
+            has_tech = excavation3
+        }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_2_decision_3
+            random_core_state = {
+            				limit = {
+            					is_fully_controlled_by = ROOT
+            				}
+            				prioritize = { 934 }
+            				add_resource = {
+            					type = chromium
+            					amount = 16
+            				}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albres
+        icon = GFX_focus_research
+        x = 1
+        y = 3
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_civibased focus = my_hoi4_mod_millexpa }
+        completion_reward = {
+            add_research_slot = 1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_itaecodom
+        icon = GFX_focus_ITA_devaluate_the_lire
+        x = 5
+        y = 3
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_civibased focus = my_hoi4_mod_millexpa }
+        prerequisite = { focus = my_hoi4_mod_coopitalyearly }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            swap_ideas = {
+                remove_idea = national_spirit_italianeconomicdominance
+                add_idea = national_spirit_italianeconomicdominance2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_staywithzog
+        icon = GFX_focus_generic_befriend_albania
+        x = 10
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_coopitalyearly }
+        mutually_exclusive = { focus = my_hoi4_mod_wied }
+        completion_reward = {
+            add_stability = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_wied
+        icon = GFX_focus_generic_befriend_wiedist_albania
+        x = 20
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_coopitalyearly }
+        mutually_exclusive = { focus = my_hoi4_mod_staywithzog }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_wied
+            promote_character = alb_character_Wied
+            set_party_name = {
+            ideology = neutrality
+            long_name = "House of Wied"
+            name = "House of Wied"
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_frasheri
+        icon = GFX_focus_AST_a_democratic_bulwark
+        x = 25
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_vlorebattles }
+        mutually_exclusive = { focus = my_hoi4_mod_peasents1914 }
+        completion_reward = {
+            set_politics = {
+                    ruling_party = democratic
+                    elections_allowed = yes
+                 }
+            add_popularity = {
+                ideology = democratic
+                popularity = 0.20
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_peasents1914
+        icon = GFX_focus_generic_islamic_propaganda
+        x = 37
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_vlorebattles }
+        mutually_exclusive = { focus = my_hoi4_mod_frasheri }
+        completion_reward = {
+            add_political_power = 50
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_contactexile
+        icon = GFX_focus_generic_secret_agent_operative
+        x = 47
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_gotocom }
+        completion_reward = {
+            add_political_power = 25
+            add_popularity = {
+                ideology = communism
+                popularity = 0.05
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_armyilfi
+        icon = GFX_focus_generic_infiltration
+        x = 49
+        y = 3
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_gotocom }
+        available = {
+            num_divisions > 1
+        }
+        completion_reward = {
+            add_popularity = {
+                ideology = communism
+                popularity = 0.05
+            }
+            805 = {
+            add_extra_state_shared_building_slots= 1
+                    add_building_construction={
+                    type= arms_factory
+                    level= 1
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_rearm
+        icon = GFX_focus_secret_rearmament
+        x = 71
+        y = 3
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_armywork }
+        completion_reward = {
+            add_ideas = national_spirit_rearm
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_shknav
+        icon = GFX_focus_POL_develop_polish_shipbuilding
+        x = 73
+        y = 3
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_coastaldef }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_shipbui
+            }
+        }
+        completion_reward = {
+            934 = {
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = {
+                type = dockyard
+                level = 2
+                instant_build = yes
+            }
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_tirananav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_epiriusnav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_greepipor
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_tirananav
+        icon = GFX_focus_POL_develop_polish_shipbuilding
+        x = 75
+        y = 3
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_coastaldef }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_shipbui
+            }
+        }
+        completion_reward = {
+            44 = {
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = {
+                type = dockyard
+                level = 2
+                instant_build = yes
+            }
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_shknav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_epiriusnav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_greepipor
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_epiriusnav
+        icon = GFX_focus_POL_develop_polish_shipbuilding
+        x = 77
+        y = 3
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_coastaldef }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_shipbui
+            }
+        }
+        completion_reward = {
+            805 = {
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = {
+                type = dockyard
+                level = 2
+                instant_build = yes
+            }
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_shknav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_tirananav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_greepipor
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_greepipor
+        icon = GFX_focus_POL_develop_polish_shipbuilding
+        x = 79
+        y = 3
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_coastaldef }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_shipbui
+            }
+            controls_state = 185
+        }
+        completion_reward = {
+            185 = {
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = {
+                type = dockyard
+                level = 2
+                instant_build = yes
+            }}
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_shknav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_tirananav
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_epiriusnav
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_foreignmins
+        icon = GFX_focus_generic_expand_gold_mining
+        x = 0
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_albres }
+        mutually_exclusive = { focus = my_hoi4_mod_modernrail }
+        completion_reward = {
+            custom_effect_tooltip = "Spawns in extra Steel if we are on Free Trade."
+            if = {
+                limit = {
+                    NOT = {
+                        has_idea = free_trade
+                    }
+                }
+                    934 = {
+             add_resource = {
+             type = Steel
+             amount = 8
+            }
+                }
+            934 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+            }
+            }
+            }
+            else = {
+                    934 = {
+             add_resource = {
+             type = Steel
+             amount = 12
+            }
+                }
+            934 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+            }
+            }
+            }
+            add_tech_bonus = {
+                name = Alb_excavation_tech
+                bonus = 1
+                uses = 1
+                category = excavation_tech
+                ahead_reduction = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_modernrail
+        icon = GFX_focus_generic_railroad
+        x = 2
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_albres }
+        mutually_exclusive = { focus = my_hoi4_mod_foreignmins }
+        available = {
+            has_equipment = {
+            train_equipment > 19
+            }
+        }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            set_technology = {
+                                armored_train = 1
+                                popup = no
+                            }
+            	add_tech_bonus = {
+             name = Alb_construction_tech
+            			 	bonus = 0.5
+            			 	uses = 2
+            			 	category = construction_tech # optional 
+            			 	# technology  = technology_id # optional
+            			 }    
+                    add_equipment_bonus = {
+                                name = ALB_prioritize_army_cargo
+                                bonus = {
+                                    train_equipment_3 = { #Valid for BBA and not BBA
+                                        armor_value = 0.1 # HP = BASE_TRAIN_HP + armor_value
+                                        air_attack = 0.15
+                                        instant = yes
+                                    }
+                                }
+                            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ambiecoprojectsio
+        icon = GFX_focus_generic_industrial_experts
+        x = 4
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_itaecodom }
+        mutually_exclusive = { focus = my_hoi4_mod_italianloan }
+        completion_reward = {
+            activate_mission_tooltip = my_hoi4_mod_decisions_2_decision_6
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_durasport
+                cost = 70
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_stik14
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_chromitemine
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_rubik
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_italianloan
+        icon = GFX_focus_befriend_italy
+        x = 6
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_itaecodom }
+        mutually_exclusive = { focus = my_hoi4_mod_ambiecoprojectsio }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_iloveturkeeeeys
+        icon = GFX_focus_generic_befriend_turkey
+        x = 8
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_staywithzog }
+        completion_reward = {
+            add_stability = 0.05
+            add_political_power = 50
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_radiotirana
+        icon = GFX_focus_SWE_radiotjanst
+        x = 12
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_staywithzog focus = my_hoi4_mod_wied }
+        completion_reward = {
+            add_ideas = national_spirit_radiotirana2
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_concessital
+        icon = GFX_focus_generic_concessions
+        x = 15
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_staywithzog focus = my_hoi4_mod_wied }
+        available = {
+            has_political_power > 150
+        }
+        completion_reward = {
+            add_political_power = -150
+            ITA = {
+                remove_resource_rights = 44    
+            }
+            ITA = {
+            add_political_power = 150
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_bankalba
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_bankalba
+        x = 18
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_wied focus = my_hoi4_mod_staywithzog }
+        completion_reward = {
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_7
+            add_ideas = new_national_spirit_National_Bank_of_Albania1
+            add_tech_bonus = {
+                name = Alb_construction_tech
+                bonus = 0.75
+                uses = 2
+                category = construction_tech
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_aristo
+        icon = GFX_focus_CHL_invite_french_aristocracy
+        x = 20
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_wied }
+        completion_reward = {
+            add_ideas = national_spirit_aristocratic
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_eagle
+        icon = GFX_focus_EST_republican_defence_league
+        x = 22
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_wied }
+        completion_reward = {
+            add_country_leader_trait = my_hoi4_mod_political_trait_8_blackeag
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_questzog
+        icon = GFX_focus_generic_monarchist_sentiment
+        x = 25
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_frasheri }
+        completion_reward = {
+            country_event = {
+                id = my_hoi4_mod_zoggo.15
+                days = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_educatedemo
+        icon = GFX_focus_generic_education
+        x = 27
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_frasheri focus = my_hoi4_mod_peasents1914 }
+        completion_reward = {
+            add_research_slot = 1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_forceoutitaright
+        icon = GFX_focus_generic_annex_country_2
+        x = 31
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_frasheri focus = my_hoi4_mod_peasents1914 }
+        completion_reward = {
+            ITA = {
+             remove_resource_rights = 44
+            }
+            ITA = {
+            country_event = { 
+                id = my_hoi4_mod_albaniaresourcewow.16
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_new_focus_tree_focus_114
+        icon = GFX_focus_generic_farmland
+        x = 35
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_peasents1914 focus = my_hoi4_mod_frasheri }
+        completion_reward = {
+            add_political_power = 25
+            add_stability = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_traditonotto
+        icon = GFX_focus_PER_islamic_solidarity
+        x = 37
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_peasents1914 }
+        completion_reward = {
+            remove_ideas = national_spirit_corruption2
+            add_timed_idea = {
+                idea = national_spirit_islamic
+                days = 180
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_spainvol
+        icon = GFX_focus_generic_attack_nationalist_spain_focus
+        x = 46
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_contactexile }
+        completion_reward = {
+            add_popularity = {
+                ideology = communism
+                popularity = 0.05
+            }
+            set_rule = {
+               can_send_volunteers = yes
+            }
+            add_ideas = national_spirit_Expeditonary
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_unifycommi
+        icon = GFX_goal_support_communism
+        x = 48
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_contactexile }
+        completion_reward = {
+            add_political_power = 150
+            add_popularity = {
+                ideology = communism
+                popularity = 0.25
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_revolutioncommmi
+        icon = GFX_focus_generic_spur_communist_revolutions
+        x = 50
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_contactexile }
+        prerequisite = { focus = my_hoi4_mod_armyilfi }
+        available = {
+            NOT = { 
+            has_completed_focus = my_hoi4_mod_rearm
+            }
+            NOT = { 
+            has_completed_focus = my_hoi4_mod_modernplanes
+            }
+            NOT = { 
+            has_completed_focus = my_hoi4_mod_shipbui
+            }
+            NOT = { 
+            has_completed_focus = my_hoi4_mod_communismhappywinalbyay
+            }
+            NOT = { 
+            has_government = communism
+            }
+        }
+        completion_reward = {
+            remove_ideas = national_spirit_corruption2
+            ITA = {
+                remove_resource_rights = 44
+            }
+            start_civil_war = {
+                ideology = neutrality
+                capital = 44
+                size = 0.5
+                states = { 44 934 }
+            }
+            set_politics = {
+                ruling_party = communism
+                elections_allowed = no
+            }
+            hidden_effect = {
+            add_ideas = national_spirit_royalalbarmy1
+            add_ideas = national_spirit_undevarmsind
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_modernplanes
+        icon = GFX_focus_generic_copy_plane_designs
+        x = 57
+        y = 4
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_expandroyalbai }
+        completion_reward = {
+            add_tech_bonus = {
+                name = ALB_Air_bonus
+                bonus = 1
+                uses = 1
+                category = air_equipment
+                ahead_reduction = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_recruit
+        icon = GFX_focus_generic_worker_administration
+        x = 70
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_rearm }
+        completion_reward = {
+            add_ideas = national_spirit_recruit
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_trainnewofficer
+        icon = GFX_goal_generic_axis_build_infantry
+        x = 72
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_rearm }
+        completion_reward = {
+            add_ideas = national_spirit_newoff
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_civyfleet
+        icon = GFX_focus_generic_refit_civilian_ships
+        x = 74
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_tirananav focus = my_hoi4_mod_shknav focus = my_hoi4_mod_epiriusnav focus = my_hoi4_mod_greepipor }
+        completion_reward = {
+            add_ideas = ICE_civilian_fleet
+                add_equipment_to_stockpile = {
+                    type = convoy_1
+                    amount = 75
+                    producer = ALB
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_shipbui
+        icon = GFX_goal_generic_construct_naval_dockyard
+        x = 76
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_epiriusnav focus = my_hoi4_mod_tirananav focus = my_hoi4_mod_shknav focus = my_hoi4_mod_greepipor focus = my_hoi4_mod_coastaldef }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                } 
+            }
+            44 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            805 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+            }
+               add_timed_idea = {
+                    idea = national_spirit_albshibuid
+                    days = 360
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_navaldev
+        icon = GFX_focus_generic_cruiser_submarines
+        x = 78
+        y = 4
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_epiriusnav focus = my_hoi4_mod_tirananav focus = my_hoi4_mod_shknav focus = my_hoi4_mod_greepipor }
+        completion_reward = {
+            805 = {
+                add_building_construction = {
+                    type = naval_facility
+                    province = 914
+                    level = 1
+                    instant_build = yes
+                }   
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_alboilpr
+        icon = GFX_focus_PER_establish_opec
+        x = -1
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_foreignmins }
+        completion_reward = {
+            random_owned_controlled_state = {
+            				limit = {
+            					is_core_of = ROOT
+            				}
+            				prioritize = { 44 }
+            				add_resource = {
+            					type = oil
+            					amount = 6
+            				}	
+            			}	
+            add_tech_bonus = {
+            				name = ALB_expand_oil_production
+            				bonus = 0.75
+            				uses = 2
+            				category = synth_resources
+            			}
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_fuelofair
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_durasport
+        icon = GFX_goal_generic_construct_naval_dockyard
+        x = 1
+        y = 5
+        cost = 20
+        prerequisite = { focus = my_hoi4_mod_foreignmins focus = my_hoi4_mod_modernrail }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_urbancentralalb
+        icon = GFX_focus_PRC_urbanization
+        x = 3
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_modernrail }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex        
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            44 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type=infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_italoalbecodevo
+        icon = GFX_focus_ITA_italian_irredentism
+        x = 5
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ambiecoprojectsio focus = my_hoi4_mod_italianloan }
+        available = {
+            is_in_faction_with = ita
+        }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_2_decision_4
+            44 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }    
+            }
+            2 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_lovekingzog
+        icon = GFX_focus_generic_monarchy_1
+        x = 10
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_staywithzog }
+        completion_reward = {
+            add_country_leader_trait = my_hoi4_mod_political_kingofalbania
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_habstiess
+        icon = GFX_focus_HABSBURG_part_of_something_bigger
+        x = 19
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_aristo }
+        completion_reward = {
+            add_political_power = 100
+            add_stability = 0.05
+            CZE = {
+                add_political_power = 25
+            }
+            HUN = {
+                add_political_power = 25
+            }
+            ROM = {
+                add_political_power = 25
+            }
+            AUS = {
+                add_political_power = 25
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_richpeoplegivemoney
+        icon = GFX_focus_generic_stockpile_currency
+        x = 21
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_aristo }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkansupdemo
+        icon = GFX_goal_support_democracy
+        x = 24
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_questzog }
+        completion_reward = {
+            add_popularity = {
+                ideology = democratic
+                popularity = 0.10
+                add_political_power = 75
+                add_stability = 0.10
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_western
+        icon = GFX_focus_generic_road_investment
+        x = 26
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_questzog }
+        prerequisite = { focus = my_hoi4_mod_educatedemo }
+        completion_reward = {
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_durasport
+                cost = 70
+            }
+            934 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_new_islamalb
+        icon = GFX_focus_TUR_loosen_the_laws_on_secularism
+        x = 35
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_traditonotto }
+        available = {
+            NOT = { has_idea = national_spirit_islamic }
+        }
+        completion_reward = {
+            add_ideas = national_spirit_islamiclaw
+            add_timed_idea = {
+                idea = national_spirit_islamic
+                days = 180    
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_limitwestinf
+                cost = 35
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_ourhistory
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_limitwestinf
+        icon = GFX_focus_PER_limit_foreign_influence
+        x = 37
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_traditonotto }
+        available = {
+            NOT = { has_idea = national_spirit_islamic }
+        }
+        completion_reward = {
+            add_political_power = 75
+            add_timed_idea = {
+                idea = national_spirit_islamic
+                days = 180    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_new_arabworld
+        icon = GFX_focus_generic_befriend_saudi_arabia
+        x = 39
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_traditonotto }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_ourhistory
+            }
+            NOT = { has_idea = national_spirit_islamic }
+        }
+        completion_reward = {
+            add_timed_idea = {
+                idea = national_spirit_islamic
+                days = 180    
+            }
+            			custom_effect_tooltip = IRQ_arab_league_economic_cooperation_tt
+            			hidden_effect = {
+            				IF = {
+            					limit = {
+            						country_exists = KUW
+            						KUW = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = JOR
+            						JOR = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = SYR
+            						SYR = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = PAL
+            						PAL = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = BHR
+            						BHR = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = SAU
+            						SAU = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = QAT
+            						QAT = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = UAE
+            						UAE = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = OMA
+            						OMA = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = IMO
+            						IMO = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = YEM
+            						YEM = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = FSA
+            						FSA = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = EGY
+            						EGY = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = SUD
+            						SUD = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = LBA
+            						LBA = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = ALG
+            						ALG = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = TUN
+            						TUN = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = MOR
+            						MOR = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = RIF
+            						RIF = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = WES
+            						WES = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = MRT
+            						MRT = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				IF = {
+            					limit = {
+            						country_exists = LEB
+            						LEB = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }			
+            			}
+            				IF = {
+            					limit = {
+            						country_exists = IRQ
+            						IRQ = { has_opinion = { target = ALB value > 85 } }
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_coupcommi
+        icon = GFX_focus_SWE_refuge_for_revolutionaries
+        x = 47
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_spainvol }
+        available = {
+            NOT = { 
+            has_government = communism
+            }
+        }
+        completion_reward = {
+            remove_ideas = national_spirit_corruption2
+            add_popularity = {
+                ideology = communism
+                popularity = 0.15
+            }
+            set_politics = {
+                    ruling_party = communism
+                    elections_allowed = no
+                 }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sovaid
+        icon = GFX_focus_PRC_invite_soviet_general
+        x = 51
+        y = 5
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_revolutioncommmi }
+        available = {
+            has_civil_war = yes
+            SOV = {
+            has_government = communism
+            }
+        }
+        bypass = {
+            has_civil_war = no
+        }
+        completion_reward = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 5000
+                producer = SOV    
+            }
+            add_manpower = 2500
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_airsup
+        icon = GFX_goal_generic_air_fighter2
+        x = 56
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_modernplanes }
+        mutually_exclusive = { focus = my_hoi4_mod_ground }
+        completion_reward = {
+            add_ideas = national_spirit_airsuofo
+            			add_tech_bonus = {
+            				name = ALB_light_air
+            				bonus = 1
+            				uses = 1
+            				category = light_air
+            			}
+            			add_tech_bonus = {
+            				name = ALB_air_gun
+            				bonus = 1
+            				uses = 2
+            				category = cat_air_guns
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ground
+        icon = GFX_focus_generic_cas_aircraft
+        x = 58
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_modernplanes }
+        mutually_exclusive = { focus = my_hoi4_mod_airsup }
+        completion_reward = {
+            add_ideas = national_spirit_cawr
+            			add_tech_bonus = {
+            				name = ALB_Bomber
+            				bonus = 1
+            				uses = 2
+            				category = cat_air_bombs
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_artydev
+        icon = GFX_focus_PHI_battalion_combat_teams
+        x = 62
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_recruit }
+        completion_reward = {
+            add_tech_bonus = {
+            				name = ALB_Research_Artillery_Development
+            bonus = 1.0
+            uses = 1
+            category = artillery
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sf
+        icon = GFX_focus_generic_paratrooper
+        x = 64
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_recruit }
+        completion_reward = {
+            add_potential_special_forces_tree = yes
+            add_doctrine_cost_reduction = {
+                name = ALB_specialforces
+                cost_reduction = 0.5
+                uses = 2
+                category = special_forces_doctrine
+            }
+            add_ideas = national_spirit_sf
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_dp
+        icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
+        x = 66
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_recruit }
+        mutually_exclusive = { focus = my_hoi4_mod_reorientarms }
+        available = {
+            arms_factory > 4
+        }
+        completion_reward = {
+            44 = {
+            add_extra_state_shared_building_slots=2
+                    add_building_construction={
+                    type=arms_factory
+                    level=2
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_reorientarms
+        icon = GFX_focus_generic_reorient_production
+        x = 68
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_recruit }
+        mutually_exclusive = { focus = my_hoi4_mod_dp }
+        available = {
+            arms_factory > 4
+        }
+        completion_reward = {
+            add_ideas = national_spirit_oreientarmsindus
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_regioesercit
+        icon = GFX_focus_ITA_cavalry_charge
+        x = 70
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_recruit }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanarmyrightside }
+        completion_reward = {
+            			army_experience = 75
+            			add_mastery= {
+            				amount = 150
+            				grand_doctrine = grand_battleplan
+            				track = infantry
+            			}
+            			add_doctrine_cost_reduction = {
+            				name = ALB_preserve_army_traditions
+            				cost_reduction = 0.5
+            				uses = 1
+            				category = land_doctrine
+            			}
+            if = {
+                limit = {
+                    NOT = {
+                        has_idea = scraping_the_barrel
+                    }
+                    NOT = {
+                        has_idea = all_adults_serve
+                    }
+                    NOT = {
+                        has_idea = service_by_requirement
+                    }
+                    NOT = {
+                        has_idea = extensive_conscription
+                    }
+                }
+                add_ideas = extensive_conscription
+            }
+            else_if = {
+                limit = {
+                    NOT = {
+                        has_idea = service_by_requirement
+                    }
+                    NOT = {
+                        has_idea = all_adults_serve
+                    }
+                    NOT = {
+                        has_idea = scraping_the_barrel
+                    }
+                }
+                add_ideas = service_by_requirement
+            }
+            else = {
+                add_political_power = 150
+            }
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_milinterita
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkanarmyrightside
+        icon = GFX_focus_generic_army_attack
+        x = 72
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_trainnewofficer }
+        mutually_exclusive = { focus = my_hoi4_mod_regioesercit }
+        completion_reward = {
+            			army_experience = 75
+            			add_mastery= {
+            				amount = 150
+            				grand_doctrine = grand_battleplan
+            				track = infantry
+            			}
+            			add_doctrine_cost_reduction = {
+            				name = ALB_new_army_doctrine
+            				cost_reduction = 1
+            				uses = 1
+            				category = land_doctrine
+            			}
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_6
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_amphibious
+        icon = GFX_goal_generic_amphibious_assault
+        x = 74
+        y = 5
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_shipbui }
+        prerequisite = { focus = my_hoi4_mod_trainnewofficer }
+        completion_reward = {
+            add_tech_bonus = {
+            				name = ALB_marine_bonus
+            				bonus = 1.0
+            				uses = 1
+            				category = marine_tech
+            }
+            add_tech_bonus = {
+            				name = ALB_transport
+            				bonus = 1.0
+            				uses = 1
+            				category = tp_tech
+            }
+            	add_doctrine_cost_reduction = {
+            					name = ALB_specialforces
+            					cost_reduction = 1
+            					uses = 1
+            					category = special_forces_doctrine
+            				}
+            add_mastery_bonus = {
+            						name = ALB_marines_1
+            						bonus = 0.1
+            						days = 240
+            						sub_doctrine = marines_1
+            					}
+            					add_mastery_bonus = {
+            						name = ALB_marines_2
+            						bonus = 0.1
+            						days = 240
+            						sub_doctrine = marines_2
+            					}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_navalbombs
+        icon = GFX_goal_generic_air_naval_bomber
+        x = 78
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_shipbui }
+        completion_reward = {
+            			add_tech_bonus = {
+            				name = ALB_torpedobomber
+            				bonus = 2
+            				uses = 1
+            				category = cat_air_bombs
+            ahead_reduction = 1
+            			}
+            add_tech_bonus = {
+                name = ALB_Air_bonus
+                bonus = 1
+                uses = 1
+                category = air_equipment  
+            }
+            			navy_experience = 25
+            			air_experience = 25
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_diversenavalexpan
+        icon = GFX_goal_generic_navy_carrier
+        x = 80
+        y = 5
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_shipbui }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = dockyard
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            add_doctrine_cost_reduction = {
+            					name = ALB_naval_designs
+            					cost_reduction = 1
+            					uses = 1
+            					category = naval_doctrine
+            				}
+            add_tech_bonus = {
+            name = Naval_boost
+            bonus = 0.5
+            uses = 4
+            category = naval_equipment
+            }
+            			navy_experience = 25
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_longtermecoplan
+        icon = GFX_focus_CHI_planned_economy
+        x = 0
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_foreignmins }
+        completion_reward = {
+            add_timed_idea = {
+                idea = national_spirit_longtermplan
+                days = 365
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_roadwayinvestment
+        icon = GFX_goal_generic_construct_infrastructure
+        x = 2
+        y = 6
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_modernrail }
+        completion_reward = {
+            44 = {
+                    add_building_construction={
+                    type=infrastructure
+                    level= 2
+                    instant_build=yes
+                  }
+                }
+            805 = {
+                    add_building_construction={
+                    type=infrastructure
+                    level= 2
+                    instant_build=yes
+                  }
+                }
+            934 = {
+                    add_building_construction={
+                    type=infrastructure
+                    level= 2
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_italpress
+        icon = GFX_focus_generic_italy_first
+        x = 6
+        y = 6
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_lovekingzog }
+        mutually_exclusive = { focus = my_hoi4_mod_ilikesinta }
+        completion_reward = {
+            ITA = {
+             puppet = ALB
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.25
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ilikesinta
+        icon = GFX_focus_generic_italy_propaganda
+        x = 14
+        y = 6
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_lovekingzog }
+        mutually_exclusive = { focus = my_hoi4_mod_italpress }
+        completion_reward = {
+            add_stability = 0.05
+            add_political_power = 100
+            ITA = {
+                add_political_power = 75
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ilikeeurope
+        icon = GFX_focus_GER_european_confederation
+        x = 20
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_habstiess focus = my_hoi4_mod_richpeoplegivemoney }
+        completion_reward = {
+            add_political_power = 25
+            add_stability = 0.05
+            remove_ideas = national_spirit_corruption2
+            802 = {
+             add_core_of = ALB
+            }
+            185 = {
+             add_core_of = ALB
+            }
+            970 = {
+             add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_civilianeconomicfocusdemo
+        icon = GFX_goal_generic_construct_civilian
+        x = 26
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_western }
+        completion_reward = {
+            add_timed_idea = {
+                idea = national_spirit_democivfo
+                days = 365
+            }
+            add_tech_bonus = {
+                name = Alb_construction_tech
+                bonus = 1
+                uses = 1
+                category = construction_tech
+                ahead_reduction = 2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ourhistory
+        icon = GFX_focus_TUR_pivot_to_the_past
+        x = 37
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_limitwestinf }
+        available = {
+            NOT = { has_idea = national_spirit_islamic }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_ottoo
+            add_political_power = 150
+            802 = {
+                add_claim_by = ALB
+            }
+            185 = {
+                add_claim_by = ALB
+            }
+            970 = {
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_communismhappywinalbyay
+        icon = GFX_focus_GER_proletarian_solidarity
+        x = 48
+        y = 6
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_unifycommi focus = my_hoi4_mod_coupcommi focus = my_hoi4_mod_revolutioncommmi }
+        available = {
+            has_government = communism
+        }
+        completion_reward = {
+            add_political_power = 100
+            add_popularity = {
+                ideology = communism
+                popularity = 0.10
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_airdef
+        icon = GFX_focus_usa_escort_fighters
+        x = 53
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airsup }
+        mutually_exclusive = { focus = my_hoi4_mod_airpp }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_airsuofo
+                add_idea = national_spirit_airsuofo2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_airpp
+        icon = GFX_focus_generic_long_range_aircraft
+        x = 55
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airsup }
+        mutually_exclusive = { focus = my_hoi4_mod_airdef }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_airsuofo
+                add_idea = national_spirit_airsuofo3
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_airdet
+        icon = GFX_goal_generic_radar
+        x = 57
+        y = 6
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_airsup focus = my_hoi4_mod_ground }
+        available = {
+            is_special_project_completed = sp:sp_air_radar
+        }
+        completion_reward = {
+            add_tech_bonus = {
+                name = ALB_Radar_bonus
+                bonus = 1
+                uses = 2
+                category = radar_tech
+                ahead_reduction = 1
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_caw
+        icon = GFX_focus_generic_combined_arms
+        x = 59
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_artydev }
+        prerequisite = { focus = my_hoi4_mod_ground }
+        completion_reward = {
+                swap_ideas = {
+                    remove_idea = national_spirit_cawr
+                    add_idea = national_spirit_cawr2
+                }
+            add_tech_bonus = {
+                name = ALB_Air_bonus
+                bonus = 0.5
+                uses = 1
+                category = air_equipment
+            }
+            add_tech_bonus = {
+                name = ALB_Research_Catchup
+                bonus = 0.5
+                uses = 1
+                category = infantry_weapons
+            }
+            add_tech_bonus = {
+                name = ALB_Research_Tank_Development
+                bonus = 0.5
+                uses = 1
+                category = armor
+            }
+            add_tech_bonus = {
+                name = ALB_Research_Mech
+                bonus = 0.5
+                uses = 1
+                category = motorized_equipment
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ma
+        icon = GFX_focus_SMB_mountain_guns
+        x = 61
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_artydev }
+        completion_reward = {
+            			custom_effect_tooltip = mountain_guns_tt
+            			hidden_effect = {
+            			    set_technology = {
+            			        mountain_gun = 1
+            			        popup = no
+            			    }
+            			}
+            			custom_effect_tooltip = generic_skip_one_line_tt
+            			add_equipment_to_stockpile = { 
+            				type = artillery_equipment
+            				amount = 50
+            				producer = ITA
+            			}	
+            			IF = {
+            				limit = {
+            					has_dlc = "Arms Against Tyranny"
+            				}
+            				custom_effect_tooltip = generic_skip_one_line_tt
+            				add_equipment_subsidy = {
+            					cic = 1500
+            					equipment_type = artillery_equipment
+            					seller_tags = { ITA } 
+            				}	
+            			}
+            add_ideas = YUG_artillery_regiments
+            add_tech_bonus = {
+            				name = ALB_Research_Artillery_Development
+            bonus = 1.0
+            uses = 1
+            category = artillery
+            ahead_reduction = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_aws
+        icon = GFX_focus_generic_tank_assault
+        x = 63
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_artydev }
+        completion_reward = {
+            add_ideas = national_spirit_armoured
+                 custom_effect_tooltip = mountain_tanks_tt
+                        hidden_effect = {
+                            set_technology = {
+                                mountain_tanks = 1
+                                popup = yes
+                            }
+                        }
+            add_tech_bonus = {
+                name = ALB_Research_Tank_Development
+                bonus = 1.0
+                uses = 2
+                category = armor    
+            }
+                     random_army_leader = {
+                            limit = {
+                                NOT = { has_trait = panzer_leader }
+                            }
+                            add_trait = {
+                                trait = panzer_leader
+                            }
+                        }
+            	add_mastery_bonus = {
+            				name = ALB_adopt_new_panzer_doctrine
+            				bonus = 0.1
+            				days = 240
+            				track = armor
+            			}
+            			add_mastery_bonus = {
+            				name = ALB_adopt_new_panzer_doctrine
+            				bonus = 0.1
+            				days = 240
+            				track = infantry
+            				grand_doctrine = new_mobile_warfare
+            			}
+            			add_doctrine_cost_reduction = {
+            				name = ALB_adopt_new_panzer_doctrine
+            				cost_reduction = 0.5
+            				uses = 1
+            				category = land_doctrine
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_swimmys
+        icon = GFX_focus_generic_mechanized
+        x = 65
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_artydev }
+        completion_reward = {
+            add_tech_bonus = {
+            				name = ALB_Research_Mech
+            bonus = 1.0
+            uses = 1
+            category = motorized_equipment
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_expandarmsman
+        icon = GFX_goal_generic_production
+        x = 67
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_reorientarms focus = my_hoi4_mod_dp }
+        available = {
+            OR = {
+            arms_factory > 14
+            has_completed_focus = my_hoi4_mod_indivarmscommun
+            }
+        }
+        completion_reward = {
+            remove_ideas = national_spirit_undevarmsind
+            add_timed_idea = {
+                idea = national_spirit_growingarmsindus
+                days = 365
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_defowar
+        icon = GFX_focus_generic_mountain_fortification
+        x = 69
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_regioesercit }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_royalalbarmy1
+                add_idea = national_spirit_royalalbarmy3
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_new_focus_tree_focus_97
+        icon = GFX_focus_generic_radio_communication
+        x = 71
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanarmyrightside focus = my_hoi4_mod_regioesercit }
+        completion_reward = {
+            IF = {
+            				limit = { NOT = { has_tech = radio } }
+            				set_technology = { radio = 1 }
+            			}
+            else = { 
+            add_tech_bonus = {
+            				name = Research_Investment
+            				bonus = 1
+            				uses = 1
+            				category = electronics
+            ahead_reduction = 1
+            }
+            }
+            add_tech_bonus = {
+            				name = ALB_support_bonus
+            				bonus = 1
+            				uses = 1
+            				category = support_tech
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sidelineitalian
+        icon = GFX_focus_SIA_sideline_disloyal_officers
+        x = 73
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanarmyrightside }
+        completion_reward = {
+            add_timed_idea = {
+                idea = national_spirit_reformhighcommand
+                days = 365    
+            }
+            unlock_decision_tooltip = my_hoi4_mod_decisions_6_decision_1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_italhelpship
+        icon = GFX_focus_generic_cruiser2
+        x = 76
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_shipbui }
+        available = {
+            is_in_faction_with = ita
+        }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = dockyard
+                    level = 2
+                    instant_build = yes
+                }    
+            }
+            2 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = dockyard
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            			#Line Production
+            				add_equipment_production = {
+            					equipment = {
+            						type = ship_hull_heavy_2
+            						creator = "ITA"
+            						version_name = "Littorio Class"
+            					}
+            					name = "Impero"
+            					requested_factories = 1
+            					progress = 0.6
+            					amount = 1
+            				}
+            			#Line Production
+            				add_equipment_production = {
+            					equipment = {
+            						type = ship_hull_heavy_2
+            						creator = "ITA"
+            						version_name = "Littorio Class"
+            					}
+            					name = "Impero"
+            					requested_factories = 1
+            					progress = 0.6
+            					amount = 1
+            				}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_bbfocus
+        icon = GFX_focus_generic_battleship_guns
+        x = 78
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_diversenavalexpan }
+        mutually_exclusive = { focus = my_hoi4_mod_smallscalraid }
+        completion_reward = {
+            add_tech_bonus = {
+                name = ALB_naval_guns
+                bonus = 1.0
+                uses = 2
+                category = cat_ship_heavy_battery
+                ahead_reduction = 1
+                add_ideas = national_spirit_albbattlesh
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_smallscalraid
+        icon = GFX_goal_generic_navy_submarine
+        x = 82
+        y = 6
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_diversenavalexpan }
+        mutually_exclusive = { focus = my_hoi4_mod_bbfocus }
+        completion_reward = {
+            add_ideas = SWE_small_scale_hull_focused_dockyards
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_expandedcive
+        icon = GFX_focus_generic_economic_recovery
+        x = 0
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_longtermecoplan }
+        available = {
+            NOT = { has_idea = national_spirit_longtermplan }
+        }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 4
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 4
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_commercialtrans
+        icon = GFX_focus_generic_truck
+        x = 2
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_roadwayinvestment }
+        available = {
+            has_equipment = {
+            				motorized_equipment > 299
+            			}
+        }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_italben
+        icon = GFX_focus_generic_fascist_propaganda
+        x = 5
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_italoalbecodevo }
+        prerequisite = { focus = my_hoi4_mod_italpress }
+        completion_reward = {
+            			add_autonomy_score = { 
+            				value = 250
+            				localization = ALB_Autonomy
+            			}
+            add_stability = 0.05
+            add_political_power = 50
+            934 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_prograita
+        icon = GFX_focus_ITA_strengthen_ascari_corps
+        x = 7
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_italpress }
+        completion_reward = {
+            			add_autonomy_score = { 
+            				value = 1000
+            				localization = ALB_Autonomy
+            			}
+            add_stability = -0.10
+            add_manpower = 50000
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.05
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albaniairredent
+        icon = GFX_focus_ITA_generic_fascist_workers
+        x = 10
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ilikesinta focus = my_hoi4_mod_italpress focus = my_hoi4_mod_ilikeeurope }
+        completion_reward = {
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.075
+            }
+            add_war_support = 0.05
+            802 = {
+             add_claim_by = ALB
+            }
+            185 = {
+             add_claim_by = ALB
+            }
+            970 = {
+             add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_researchbutmodernowo
+        icon = GFX_focus_research2
+        x = 13
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ilikesinta }
+        completion_reward = {
+            add_research_slot = 1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_monarchinvestmoneyzog
+        icon = GFX_goal_generic_dangerous_deal
+        x = 15
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ilikesinta }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_mittleital
+        icon = GFX_focus_ITA_imperial_recognition
+        x = 17
+        y = 7
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_ilikeeurope focus = my_hoi4_mod_ilikesinta }
+        available = {
+            ITA = { is_faction_leader = yes
+            }
+        }
+        completion_reward = {
+            ITA = {
+            country_event = { 
+                id = my_hoi4_mod_albandita.18
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_2gerlarp
+        icon = GFX_focus_GER_prussian_legacy
+        x = 19
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_ilikeeurope }
+        completion_reward = {
+            add_country_leader_trait = my_hoi4_mod_political_trait_countofkruj
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_gerlarp
+        icon = GFX_focus_GER_glory_to_the_imperial_army
+        x = 21
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_ilikeeurope }
+        completion_reward = {
+            army_experience = 75
+            add_doctrine_cost_reduction = {
+                name = ALB_land
+                cost_reduction = 1
+                uses = 1
+                category = land_doctrine    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_mittlealban
+        icon = GFX_focus_chi_mission_to_germany
+        x = 23
+        y = 7
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_ilikeeurope focus = my_hoi4_mod_ilikesinta }
+        available = {
+            GER= { is_faction_leader = yes
+            }
+        }
+        completion_reward = {
+            GER = {
+            country_event = { 
+                id = my_hoi4_mod_almitte.17
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_killcorrupt2
+        icon = GFX_focus_ARG_crackdown_on_corruption
+        x = 25
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkansupdemo focus = my_hoi4_mod_civilianeconomicfocusdemo }
+        completion_reward = {
+            add_stability = 0.10
+            add_popularity = {
+                ideology = democratic
+                popularity = 0.15
+            }
+            remove_ideas = national_spirit_corruption2
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albottogre
+        icon = GFX_focus_TUR_misak_i_milli
+        x = 36
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_ourhistory }
+        completion_reward = {
+            add_war_support = 0.10
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ottopuppy
+        icon = GFX_focus_generic_subjugation
+        x = 38
+        y = 7
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_ourhistory }
+        completion_reward = {
+            add_political_power = 75
+            TUR = {
+                puppet = ALB   
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_assembly
+        icon = GFX_focus_generic_soviet_politics
+        x = 45
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_communismhappywinalbyay }
+        completion_reward = {
+            add_ideas = national_spirit_The_Peoples_Assembly
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sovkitten
+        icon = GFX_focus_chi_mission_to_the_soviet_union
+        x = 50
+        y = 7
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_communismhappywinalbyay }
+        available = {
+            SOV = {
+            has_government = communism
+            }
+        }
+        completion_reward = {
+            SOV = {
+            country_event = { 
+                id = my_hoi4_mod_albcommintern.67
+                days = 1
+            }}
+            reduce_focus_completion_cost = {
+                focus = my_hoi4_mod_sovdevo
+                cost = 35
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_agrarefor
+        icon = GFX_focus_prc_agrarian_socialism
+        x = 52
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_communismhappywinalbyay }
+        completion_reward = {
+            add_ideas = national_spirit_argracommi
+            934 = {
+            add_extra_state_shared_building_slots= 5
+                      }
+            44 = {
+            add_extra_state_shared_building_slots= 5
+                      }
+            805 = {
+            add_extra_state_shared_building_slots= 5
+                      }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_fuelofair
+        icon = GFX_goal_generic_oil_refinery
+        x = 54
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airdet }
+        available = {
+            has_tech = synth_oil_experiments
+        }
+        completion_reward = {
+            934 = {
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = {
+            type = synthetic_refinery
+            level = 2
+            instant_build = yes
+            }
+            }
+            modify_building_resources = {
+                    	   building = synthetic_refinery
+                    	   resource = rubber
+                    	   amount = 2
+                    	}
+            add_tech_bonus = {
+            				name = ALB_expand_oil_production
+            				bonus = 1
+            				uses = 1
+            				category = synth_resources
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_airstrat
+        icon = GFX_focus_SWE_marauder_bombers
+        x = 56
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airdet }
+        prerequisite = { focus = my_hoi4_mod_airsup }
+        prerequisite = { focus = my_hoi4_mod_airpp }
+        completion_reward = {
+            add_ideas = national_spirit_stratbom
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_adzair
+        icon = GFX_goal_generic_CAS
+        x = 58
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ground }
+        prerequisite = { focus = my_hoi4_mod_airdet }
+        prerequisite = { focus = my_hoi4_mod_caw }
+        completion_reward = {
+                swap_ideas = {
+                    remove_idea = national_spirit_cawr2
+                    add_idea = national_spirit_cawr3
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albaa
+        icon = GFX_focus_PER_construct_air_defenses
+        x = 60
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airdet }
+        completion_reward = {
+            			add_tech_bonus = {
+            				name = ALB_anti_air
+            			    bonus = 1
+            			    uses = 2
+            			    category = cat_anti_air
+            	}
+            	every_owned_state = {
+            				limit = {
+            					is_fully_controlled_by = ROOT
+            					naval_base > 0
+            				}
+            				add_building_construction = {
+            					type = anti_air_building
+            					level = 2
+            					instant_build = yes
+            					province = {
+            						all_provinces = yes
+            						limit_to_naval_base = yes
+            					}
+            				}
+            	}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_atg
+        icon = GFX_focus_generic_anti_tank_guns
+        x = 62
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_artydev }
+        completion_reward = {
+            			add_tech_bonus = {
+            				name = ALB_anti_tank_defenses
+            				bonus = 2.0
+            				uses = 1
+            				category = cat_anti_tank
+            			}
+            custom_effect_tooltip = tech_effect|SWE_bofors_antitank_gun
+            			#custom_effect_tooltip = SWE_bofors_anti_tank_gun_tt
+            			hidden_effect = {
+            				set_technology = {
+            					SWE_bofors_antitank_gun = 1
+            					popup = no
+            				}
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_resource
+        icon = GFX_focus_GER_factories_for_resources
+        x = 67
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_expandarmsman }
+        available = {
+            NOT = { has_idea = national_spirit_growingarmsindus }
+            arms_factory > 19
+        }
+        completion_reward = {
+            add_ideas = national_spirit_resources_for_the_Factories
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_alpyfor
+        icon = GFX_focus_ITA_alpine_division
+        x = 70
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_defowar }
+        completion_reward = {
+            custom_effect_tooltip = GRE_mountain_training_effect
+            						hidden_effect = { set_technology {mountain_warfare = 1 } }
+            		custom_effect_tooltip = generic_skip_one_line_tt
+            random_army_leader = {
+            			limit = { #General/FM doesn't have a terrain trait already
+            				NOT = {
+            					has_trait = desert_fox
+            					has_trait = swamp_fox
+            					has_trait = trait_mountaineer
+            					has_trait = hill_fighter
+            					has_trait = jungle_rat
+            					has_trait = ranger
+            					has_trait = urban_assault_specialist
+            					has_trait = winter_specialist
+            				}
+            			}
+            			add_unit_leader_trait = hill_fighter
+            			add_skill_level = 1
+            			add_logistics = 1
+            			add_defense = 1
+            			add_planning = 1
+            		}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_professionarm
+        icon = GFX_focus_HABSBURG_offensive_hussars
+        x = 72
+        y = 7
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_sidelineitalian }
+        available = {
+            NOT = { has_idea = national_spirit_reformhighcommand }
+        }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_royalalbarmy1
+                add_idea = national_spirit_royalalbarmy2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_stik14
+        icon = GFX_focus_SOV_merge_plants
+        x = 1
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_commercialtrans focus = my_hoi4_mod_expandedcive }
+        completion_reward = {
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_itaparasa
+        icon = GFX_focus_SWE_revoke_militia_law
+        x = 5
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_italben }
+        completion_reward = {
+            add_war_support = 0.10
+            if = {
+                limit = {
+                    NOT = {
+                        has_idea = partial_economic_mobilisation
+                    }
+                    NOT = {
+                        has_idea = war_economy
+                    }
+                    NOT = {
+                        has_idea = tot_economic_mobilisation
+                    }
+                }
+                add_ideas = partial_economic_mobilisation    
+            }
+            else_if = {
+                limit = {
+                    NOT = {
+                        has_idea = war_economy
+                    }
+                    NOT = {
+                        has_idea = tot_economic_mobilisation
+                    }
+                }
+                add_ideas = war_economy
+            }
+            else = {
+                add_political_power = 150
+            }
+            if = {
+                limit = {
+                    NOT = {
+                        has_idea = scraping_the_barrel
+                    }
+                    NOT = {
+                        has_idea = all_adults_serve
+                    }
+                    NOT = {
+                        has_idea = service_by_requirement
+                    }
+                    NOT = {
+                        has_idea = extensive_conscription
+                    }
+                }
+                add_ideas = extensive_conscription
+            }
+            else_if = {
+                limit = {
+                    NOT = {
+                        has_idea = service_by_requirement
+                    }
+                    NOT = {
+                        has_idea = all_adults_serve
+                    }
+                    NOT = {
+                        has_idea = scraping_the_barrel
+                    }
+                }
+                add_ideas = service_by_requirement
+            }
+            else = {
+                add_political_power = 150
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albfasc
+        icon = GFX_focus_ITA_albanian_fascist_militia
+        x = 7
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_prograita }
+        completion_reward = {
+            			add_autonomy_score = { 
+            				value = 250
+            				localization = ALB_Autonomy
+            			}
+            remove_ideas = national_spirit_corruption2
+            set_politics = {
+                    ruling_party = fascism
+                    elections_allowed = no
+                 }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.20
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_demandchameria
+        icon = GFX_focus_generic_attack_greece
+        x = 9
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_albaniairredent }
+        bypass = {
+            controls_state = 185
+        }
+        completion_reward = {
+            activate_mission_tooltip = my_hoi4_mod_decisions_5_decision_2
+            declare_war_on = {
+                target = GRE
+                type = annex_everything
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_demandkosandtet
+        icon = GFX_focus_generic_attack_yugoslavia
+        x = 11
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_albaniairredent }
+        bypass = {
+            controls_state = 802
+            controls_state = 970
+        }
+        completion_reward = {
+            activate_mission_tooltip = my_hoi4_mod_decisions_5_decision_1
+            declare_war_on = {
+                target = YUG
+                type = annex_everything    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sciencecece
+        icon = GFX_focus_generic_university_3
+        x = 13
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_researchbutmodernowo }
+        completion_reward = {
+            add_ideas = national_spirit_nonallsci
+            add_tech_bonus = {
+                name = Research_Investment
+                bonus = 1
+                uses = 1
+                category = electronics    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_investcountry
+        icon = GFX_goal_generic_consumer_goods
+        x = 15
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_monarchinvestmoneyzog }
+        available = {
+            industrial_complex > 14
+        }
+        completion_reward = {
+            add_stability = 0.10
+            934 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }    
+            }
+            44 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            805 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_prussianarty
+        icon = GFX_focus_GER_german_hegemony_in_the_middle_east_neutrality
+        x = 18
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_2gerlarp }
+        completion_reward = {
+            add_ideas = national_spirit_prussianarty
+            add_tech_bonus = {
+            				name = ALB_Research_Artillery_Development
+            bonus = 1.0
+            uses = 1
+            category = artillery
+            ahead_reduction = 2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_3gerlarp
+        icon = GFX_focus_GER_brothers_in_arms
+        x = 20
+        y = 8
+        cost = 2
+        prerequisite = { focus = my_hoi4_mod_2gerlarp }
+        prerequisite = { focus = my_hoi4_mod_gerlarp }
+        completion_reward = {
+            add_stability = 0.05
+                   GER = {
+                   add_political_power = 50
+                    AUS = {
+                    add_political_power = 50
+                    SWI = {
+                        add_political_power = 50
+                     LUX = {
+                        add_political_power = 50
+                      ALB = {
+                        add_political_power = 50
+                    }
+                }
+            }
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_dutchlarp
+        icon = GFX_focus_INS_license_dutch_weapon_blueprints
+        x = 22
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_gerlarp }
+        completion_reward = {
+            add_research_slot = 1
+            add_tech_bonus = {
+            name = Industry_boost
+            bonus = 1.0
+            uses = 1
+            category = industry
+            ahead_reduction = 1
+            }
+            add_tech_bonus = {
+            				name = ALB_Research_Catchup
+            bonus = 1.0
+            uses = 1
+            category = infantry_weapons
+            ahead_reduction = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_lookatbalk
+        icon = GFX_focus_BUL_free_balkan_states
+        x = 27
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_killcorrupt2 }
+        prerequisite = { focus = my_hoi4_mod_educatedemo }
+        completion_reward = {
+            add_political_power = 75
+            802 = {
+                add_core_of = ALB    
+            }
+            185 = {
+                add_core_of = ALB
+            }
+            970 = {
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_woes1912
+        icon = GFX_focus_TUR_reform_the_balkan_pact
+        x = 33
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_albottogre }
+        completion_reward = {
+            create_wargoal = {
+                type = annex_everything
+                target = GRE    
+            }
+            every_state = {
+                limit = {
+                    is_core_of = GRE
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = BUL
+            }
+            every_state = {
+                limit = {
+                    is_core_of = BUL
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = YUG
+            }
+            every_state = {
+                limit = {
+                    is_core_of = YUG
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = ROM
+            }
+            every_state = {
+                limit = {
+                    is_core_of = ROM
+                }
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = hoi4_mod_restoreempireottos
+        icon = GFX_focus_generic_balkans_focus
+        x = 35
+        y = 8
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_albottogre }
+        available = {
+            TUR = { is_subject = no
+            }
+        }
+        completion_reward = {
+            TUR = {
+            country_event = { 
+                id = hoi4_modottoalb.1
+                days = 1
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = TUR
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_secula
+        icon = GFX_focus_PRC_petition_for_freedom
+        x = 37
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_albottogre focus = my_hoi4_mod_ottopuppy }
+        completion_reward = {
+            add_political_power = -50
+            add_ideas = national_spirit_secula
+            			every_owned_state = {
+            				limit = {
+            					not = { is_core_of = ROOT }				
+            					has_resistance = yes
+            				}
+            				add_compliance = 10
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_turkinddev
+        icon = GFX_focus_generic_industry_3
+        x = 39
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_ottopuppy }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }    
+            }
+            49 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_equals
+        icon = GFX_focus_eng_concessions_to_the_trade_unions
+        x = 41
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_ottopuppy }
+        completion_reward = {
+            add_political_power = 75
+            add_autonomy_score = {
+                value = 1000
+                localization = ALB_Autonomy   
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sigur
+        icon = GFX_focus_generic_secret_service_agency
+        x = 43
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_assembly }
+        completion_reward = {
+            	IF = {
+            				limit = {
+            					has_intelligence_agency = no
+            				}
+            				create_intelligence_agency = yes
+            				custom_effect_tooltip = generic_skip_one_line_tt
+            			}
+            			add_ideas = national_spirit_the_Sigurimi
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_bunker
+        icon = GFX_goal_fortify_the_westwall
+        x = 45
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_assembly }
+        completion_reward = {
+            add_ideas = national_spirit_Bunkerization_Program
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_atheism
+        icon = GFX_focus_ARG_state_atheism
+        x = 47
+        y = 8
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_assembly }
+        completion_reward = {
+            add_ideas = national_spirit_atheism
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_socaledu
+        icon = GFX_focus_NOR_moscows_education_centers
+        x = 49
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_agrarefor }
+        completion_reward = {
+            add_research_slot = 1
+            add_country_leader_trait = my_hoi4_mod_political_trait_9_custom
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_selfsuf
+        icon = GFX_focus_generic_modernize_agriculture_2
+        x = 51
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_agrarefor }
+        mutually_exclusive = { focus = my_hoi4_mod_sovdevo }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }
+            			add_ideas = closed_economy #i am a sigma! if your using this your a chuddy
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_sovdevo
+        icon = GFX_focus_SOV_socialism_in_one_country
+        x = 53
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_agrarefor }
+        mutually_exclusive = { focus = my_hoi4_mod_selfsuf }
+        available = {
+            SOV = {
+               has_opinion = {
+                  target = ALB
+                value > 79
+               }
+            }
+            SOV = {
+            has_government = communism
+            }
+        }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_tech_bonus = {
+            name = industrial_bonus
+            bonus = 2
+            uses = 1
+            ahead_reduction = 1
+            category = industry
+             }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albfiveyearplan
+        icon = GFX_focus_PRC_the_central_committee
+        x = 55
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_agrarefor }
+        available = {
+            has_completed_focus = my_hoi4_mod_expandminin
+        }
+        completion_reward = {
+            custom_effect_tooltip = "Completion of the Goals of the Five Year Plan will improve this Spirit."
+            add_timed_idea = {
+                idea = national_spirit_albfive
+                days = 1825   
+            }
+            activate_mission_tooltip = my_hoi4_mod_decisions_2_decision_7
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_indepenairp
+        icon = GFX_goal_generic_build_airforce
+        x = 57
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_airdet }
+        completion_reward = {
+            add_ideas = AUS_domestic_air_production
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_railwaygunshoot
+        icon = GFX_focus_generic_railway_gun
+        x = 69
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_alpyfor }
+        completion_reward = {
+                      if = {
+                                limit = {
+                                    NOT = { has_tech = armored_train }
+                                }
+                                set_technology = { armored_train = 1 }
+                            }   
+                   if = {
+                                limit = {
+                                    NOT = { has_tech = railway_gun }
+                                }
+                                set_technology = { railway_gun = 1 }
+                            }
+                            create_railway_gun = {
+                                equipment = railway_gun_equipment_1
+                                name = "BL 9.2-inch Railway Gun"
+                            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_basedskanderbeg
+        icon = GFX_focus_generic_mountain_troops
+        x = 71
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_alpyfor focus = my_hoi4_mod_professionarm }
+        completion_reward = {
+            add_ideas = national_spirit_skander
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_modernequ
+        icon = GFX_focus_CZE_army_reform
+        x = 73
+        y = 8
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_professionarm }
+        available = {
+            has_equipment = {
+            infantry_equipment > 1499
+            			}
+        }
+        completion_reward = {
+            add_tech_bonus = {
+            				name = ALB_Research_Catchup
+            bonus = 1.0
+            uses = 1
+            category = infantry_weapons
+            ahead_reduction = 1
+            }
+            add_equipment_to_stockpile = {
+            type = infantry_equipment
+            amount = -1500
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_warecofasc
+        icon = GFX_focus_generic_total_war
+        x = 5
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_itaparasa }
+        available = {
+            OR = {
+            controls_state = 802
+            controls_state = 970
+            controls_state = 185
+            }
+        }
+        completion_reward = {
+            44 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex        
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            805 = {
+            add_extra_state_shared_building_slots=2
+                    add_building_construction={
+                    type=arms_factory
+                    level=2
+                    instant_build=yes
+                  }
+                }
+            set_country_flag = hmb_branch_e473bfee1fec91f456b2
+            mark_focus_tree_layout_dirty = yes
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_milinterita
+        icon = GFX_focus_ITA_by_blood_alone
+        x = 7
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_albfasc }
+        completion_reward = {
+            add_ideas = national_spirit_italianizedarmy
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_proclamgrealb
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_proclamgrealb
+        x = 10
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_demandchameria focus = my_hoi4_mod_demandkosandtet }
+        available = {
+            not = { has_completed_focus = my_hoi4_mod_wied
+            }
+            OR = {
+            controls_state = 802
+            controls_state = 970
+            controls_state = 185
+            }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_greater
+            802 = {
+             add_core_of = ALB
+            }
+            185 = {
+             add_core_of = ALB
+            }
+            970 = {
+             add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_kindademocracy
+        icon = GFX_focus_AUS_lawmaking_leniency
+        x = 13
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_sciencecece }
+        mutually_exclusive = { focus = my_hoi4_mod_zogacende }
+        completion_reward = {
+            add_stability = 0.20
+            add_popularity = {
+                ideology = democratic
+                popularity = 0.10    
+            }
+            remove_ideas = national_spirit_corruption2
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_zogacende
+        icon = GFX_focus_generic_monarchy_2
+        x = 15
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_investcountry }
+        mutually_exclusive = { focus = my_hoi4_mod_kindademocracy }
+        completion_reward = {
+            add_political_power = 75
+            add_stability = 0.10
+            remove_ideas = national_spirit_corruption2
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_5gerlarp
+        icon = GFX_focus_AUS_economic_resuscitation
+        x = 19
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_3gerlarp }
+        available = {
+            AUS = {
+               has_opinion = {
+                  target = ALB
+                value > 80
+               }
+            }
+        }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_4gerlarp
+        icon = GFX_focus_generic_befriend_switzerland
+        x = 21
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_3gerlarp }
+        available = {
+            SWI = {
+               has_opinion = {
+                  target = ALB
+                value > 80
+               }
+            }
+        }
+        completion_reward = {
+            add_ideas = new_national_spirit_Swiss_Gold_Trade
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_referkodeb
+        icon = GFX_focus_invite_yugoslavia
+        x = 24
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_lookatbalk }
+        completion_reward = {
+            YUG = {
+            country_event = { 
+                id = hoi4_mod_referend.1
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_orthodo
+        icon = GFX_focus_GRE_an_orthodox_state
+        x = 26
+        y = 9
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_lookatbalk }
+        mutually_exclusive = { focus = my_hoi4_mod_secular }
+        completion_reward = {
+            add_ideas = national_spirit_stateortho
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_secular
+        icon = GFX_focus_PER_forced_secularization
+        x = 28
+        y = 9
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_lookatbalk }
+        mutually_exclusive = { focus = my_hoi4_mod_orthodo }
+        completion_reward = {
+            add_ideas = national_spirit_secula
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_epirus
+        icon = GFX_focus_generic_befriend_greece
+        x = 30
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_lookatbalk }
+        completion_reward = {
+            GRE = {
+            country_event = { 
+                id = hoi4_mod_referend.2
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = hoi4_mod_intergrateunifi
+        icon = GFX_focus_PER_clamp_kurdish_dissidence
+        x = 34
+        y = 9
+        cost = 10
+        prerequisite = { focus = hoi4_mod_restoreempireottos }
+        completion_reward = {
+            	set_capital = {
+            				state = 797
+            				remember_old_capital = no
+            			}
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_4
+            353 = {
+             add_core_of = ALB
+            }
+            800 = {
+             add_core_of = ALB
+            }
+            352 = {
+             add_core_of = ALB
+            }
+            350 = {
+             add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_persiagulfwarirq
+        icon = GFX_focus_generic_attack_iraq
+        x = 36
+        y = 9
+        cost = 10
+        prerequisite = { focus = hoi4_mod_restoreempireottos }
+        completion_reward = {
+            create_wargoal = {
+                type = annex_everything
+                target = IRQ
+            }
+            every_state = {    
+            limit = {
+                is_core_of = IRQ
+                }
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_doubleturkresource
+        icon = GFX_focus_generic_resource_extraction
+        x = 38
+        y = 9
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_turkinddev }
+        completion_reward = {
+            add_tech_bonus = {
+                name = Alb_excavation_tech
+                bonus = 1
+                uses = 1
+                category = excavation_tech   
+            }
+            TUR = {
+            add_tech_bonus = {
+                name = Alb_excavation_tech
+                bonus = 1
+                uses = 1
+                category = excavation_tech    
+            }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_splitgree
+        icon = GFX_focus_generic_attack_greece
+        x = 40
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_turkinddev }
+        completion_reward = {
+            TUR = {
+            country_event = { 
+                id = my_hoi4_mod_sorrygreek.19
+                days = 1
+            }}
+            declare_war_on = {
+                target = GRE
+                type = annex_everything
+            }
+            every_state = {    
+            limit = {
+                is_core_of = GRE
+                }
+                add_core_of = ALB
+            }
+            187 = {
+             add_core_of = TUR
+            }
+            182 = {
+             add_core_of = TUR
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_trench
+        icon = GFX_focus_SWE_hedgehog_defense
+        x = 44
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_bunker }
+        completion_reward = {
+            				IF = {
+            					limit = {
+            						NOT = { is_special_project_completed = sp:sp_land_stronghold_network }
+            					}
+            					complete_special_project = sp:sp_land_stronghold_network
+            				}
+            				IF = {
+            					limit = {
+            					44 = { #Central Albania if your reading this thats crazy not gonna lie! - Hazz
+            							is_fully_controlled_by = ROOT
+            							stronghold_network < 1
+            							free_building_slots = {
+            								building = industrial_complex
+            								size > 0
+            								include_locked = yes
+            							}
+            						}
+            					}
+            					44 = { #Central Albania Chuddy :D
+            						add_extra_state_shared_building_slots = 1
+            						add_building_construction = {
+            							type = stronghold_network
+            							level = 1
+            							instant_build = yes
+            						}
+            					}	
+            				}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_countryfor
+        icon = GFX_goal_generic_fortify_city
+        x = 46
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_bunker }
+        completion_reward = {
+            	every_owned_state = {
+            				limit = {
+            					is_fully_controlled_by = ROOT
+            				}
+            				add_building_construction = {
+            					type = bunker
+            					level = 3
+            					instant_build = yes
+            					province = {
+            						all_provinces = yes				
+            					}
+            				}
+            			}
+            add_tech_bonus = {
+            				name = ALB_fortify_the_country
+            				bonus = 1
+            				uses = 2
+            				category = cat_fortification
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_spreadrevoalbb
+        icon = GFX_focus_BUL_balkan_federation_of_socialist_republics
+        x = 48
+        y = 9
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_communismhappywinalbyay }
+        completion_reward = {
+            set_rule = {
+                can_create_factions = yes    
+            }
+            create_wargoal = {
+                target = YUG
+                type = puppet_wargoal_focus
+            }
+            create_wargoal = {
+                target = BUL
+                type = puppet_wargoal_focus
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_indivarmscommun
+        icon = GFX_focus_SOV_the_glory_of_the_red_army_communism
+        x = 51
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_selfsuf focus = my_hoi4_mod_socaledu }
+        completion_reward = {
+            add_country_leader_trait = war_industrialist
+            44 = {
+            add_extra_state_shared_building_slots=2
+                    add_building_construction={
+                    type=arms_factory
+                    level=2
+                    instant_build=yes
+                  }
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_heavyind
+        icon = GFX_focus_generic_communist_industry
+        x = 53
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_albfiveyearplan focus = my_hoi4_mod_sovdevo }
+        available = {
+            NOT = { has_idea = national_spirit_ecodieno }
+        }
+        completion_reward = {
+            934 = {
+                add_extra_state_shared_building_slots = 4
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 4
+                    instant_build = yes
+                }
+            }
+            add_timed_idea = {
+                idea = national_spirit_ecodieno
+                days = 180
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_newalbarm
+        icon = GFX_focus_generic_army_doctrines_2
+        x = 71
+        y = 9
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_basedskanderbeg }
+        available = {
+            has_deployed_manpower > 50000
+        }
+        completion_reward = {
+            custom_effect_tooltip = HUN_light_infantry_divisions_doctrine_tech_tt
+            		hidden_effect = { set_technology = { HUN_light_infantry_tech = 1 } }
+            add_equipment_to_stockpile = {
+            type = infantry_equipment
+            amount = 4200
+            producer = ALB
+            }
+            add_equipment_to_stockpile = {
+            type = artillery_equipment
+            amount = 180
+            producer = ALB
+            }
+            			add_doctrine_cost_reduction = {
+            				name = ALB_preserve_army_traditions
+            				cost_reduction = 1
+            				uses = 1
+            				category = land_doctrine
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_tnorefrenceomgmeow
+        icon = GFX_focus_generic_nuclear_development
+        x = 1
+        y = 10
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_stik14 }
+        prerequisite = { focus = my_hoi4_mod_warecofasc }
+        allow_branch = {
+            OR = { has_country_flag = hmb_branch_e473bfee1fec91f456b2 has_completed_focus = my_hoi4_mod_warecofasc }
+        }
+        available = {
+            industrial_complex > 19
+        }
+        completion_reward = {
+            add_tech_bonus = {
+                name = ALB_atomic_weapons
+                bonus = 2
+                uses = 1
+                category = nuclear
+                ahead_reduction = 1  
+            }
+            	add_breakthrough_progress = {
+            					specialization = specialization_nuclear
+            					value = 1
+            				}
+            add_ideas = national_spirit_happyresearchyay
+            add_timed_idea = {
+                idea = national_spirit_ecodieno
+                days = 180
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_superitalyin
+        icon = GFX_focus_generic_industry_investment
+        x = 6
+        y = 10
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_warecofasc }
+        prerequisite = { focus = my_hoi4_mod_milinterita }
+        completion_reward = {
+                swap_ideas = {
+                    remove_idea = national_spirit_italianeconomicdominance2
+                    add_idea = national_spirit_italianeconomicdominance3
+                }
+            805 = {
+                add_extra_state_shared_building_slots = 4
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 4
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_diegreek
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_diegreek
+        x = 9
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_demandchameria }
+        available = {
+            controls_state = 185
+        }
+        completion_reward = {
+            declare_war_on = {
+                target = GRE
+                type = annex_everything
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_endyug
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_endyug
+        x = 11
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_demandkosandtet }
+        available = {
+            controls_state = 802
+            controls_state = 970
+        }
+        completion_reward = {
+            declare_war_on = {
+                target = YUG
+                type = annex_everything
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_indepalbecopro
+        icon = GFX_focus_RAJ_special_economic_zones
+        x = 14
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_kindademocracy focus = my_hoi4_mod_zogacende }
+        completion_reward = {
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_luxlarp
+        icon = GFX_focus_GER_monarchy_compromise
+        x = 20
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_3gerlarp }
+        completion_reward = {
+            8 = {
+             controller = {
+                country_event = {
+                    id = my_hoi4_mod_alblux.16
+                    days = 1
+                }   
+            }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkanworkhapp
+        icon = GFX_focus_TUR_reform_the_balkan_pact
+        x = 27
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_orthodo focus = my_hoi4_mod_secular focus = my_hoi4_mod_epirus focus = my_hoi4_mod_referkodeb }
+        completion_reward = {
+            set_rule = {
+                can_create_factions = yes    
+            }
+            ALB = {
+                create_faction = "United Balkan Pact"
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_reclaimnorthafri
+        icon = GFX_focus_IRQ_liberate_north_africa
+        x = 34
+        y = 10
+        cost = 10
+        prerequisite = { focus = hoi4_mod_intergrateunifi }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_4_decision_4
+            create_wargoal = {
+                type = annex_everything
+                target = ENG
+            }
+            every_state = {    
+            limit = {
+                is_core_of = EGY
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = ITA
+            }
+            every_state = {    
+            limit = {
+                is_core_of = LBA
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = FRA
+            }
+            every_state = {    
+            limit = {
+                is_core_of = TUN
+                }
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_wehate1922
+        icon = GFX_focus_IRQ_liberate_levant
+        x = 36
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_persiagulfwarirq }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_4_decision_2
+            create_wargoal = {
+                type = annex_everything
+                target = SYR    
+            }
+            every_state = {
+                limit = {
+                    is_core_of = SYR
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = LEB
+            }
+            every_state = {
+                limit = {
+                    is_core_of = LEB
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = PAL
+            }
+            every_state = {
+                limit = {
+                    is_core_of = PAL
+                }
+                add_claim_by = ALB
+            }
+            create_wargoal = {
+                type = annex_everything
+                target = JOR
+            }
+            every_state = {
+                limit = {
+                    is_core_of = JOR
+                }
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_doubleturkrea
+        icon = GFX_focus_research2
+        x = 38
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_doubleturkresource }
+        completion_reward = {
+            add_research_slot = 1
+            TUR = {
+                add_research_slot = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_killbulg
+        icon = GFX_focus_generic_attack_bulgaria
+        x = 40
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_splitgree }
+        completion_reward = {
+            declare_war_on = {
+                target = BUL
+                type = annex_everything
+            }
+            every_state = {    
+            limit = {
+                is_core_of = BUL
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_tunn
+        icon = GFX_focus_PHI_fortify_corregidor
+        x = 45
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_trench }
+        prerequisite = { focus = my_hoi4_mod_countryfor }
+        available = {
+            NOT = { has_idea = national_spirit_ecodieno }
+        }
+        completion_reward = {
+            add_ideas = national_spirit_undertun
+            add_timed_idea = {
+                idea = national_spirit_ecodieno
+                days = 240
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_libgre
+        icon = GFX_focus_generic_attack_greece
+        x = 47
+        y = 10
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_spreadrevoalbb }
+        completion_reward = {
+            create_wargoal = {
+                target = GRE
+                type = puppet_wargoal_focus
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_libita
+        icon = GFX_focus_attack_italy
+        x = 49
+        y = 10
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_spreadrevoalbb }
+        completion_reward = {
+            create_wargoal = {
+                target = ITA
+                type = puppet_wargoal_focus
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_centralplan
+        icon = GFX_focus_JAP_the_red_sun_rises_for_a_new_era
+        x = 52
+        y = 10
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_heavyind }
+        prerequisite = { focus = my_hoi4_mod_indivarmscommun }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = national_spirit_argracommi
+                add_idea = national_spirit_argracommi2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ilovemon
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_ilovemon
+        x = 10
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_proclamgrealb focus = my_hoi4_mod_endyug focus = my_hoi4_mod_diegreek }
+        available = {
+            is_in_faction_with = MNT
+        }
+        completion_reward = {
+            MNT = {
+            country_event = { 
+                id = my_hoi4_mod_mntunif.21
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkinddiv
+        icon = GFX_focus_generic_industry_3
+        x = 24
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanworkhapp }
+        available = {
+            is_faction_leader = yes
+        }
+        completion_reward = {
+            every_faction_member = {
+            add_offsite_building = {
+            type = industrial_complex
+            level = 2
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_lovedemogre
+        icon = GFX_focus_GRE_bedrock_of_balkan_stability
+        x = 26
+        y = 11
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_balkanworkhapp }
+        available = {
+            GRE = { is_subject = no
+            }
+        }
+        completion_reward = {
+            GRE = {
+            country_event = { 
+                id = hoi4_mod_balkancop.1
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_autoyug
+        icon = GFX_focus_YUG_dissolve_serbia
+        x = 28
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanworkhapp }
+        available = {
+            has_completed_focus = my_hoi4_mod_referkodeb
+            MNT = {
+                all_core_state = {
+                    is_fully_controlled_by = YUG
+                }
+            }
+            106 = { is_controlled_by = YUG }
+            107 = { is_controlled_by = YUG }
+            108 = { is_controlled_by = YUG }
+            803 = { is_controlled_by = YUG }
+            YUG = { is_subject = no
+            }
+        }
+        completion_reward = {
+            YUG = {
+            country_event = { 
+                id = hoi4_mod_balkancop.4
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_jointbalkresea
+        icon = GFX_goal_generic_scientific_exchange
+        x = 30
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanworkhapp }
+        available = {
+            is_faction_leader = yes
+        }
+        completion_reward = {
+            every_faction_member = {
+            add_research_slot = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_iwoningeorgia
+        icon = GFX_focus_generic_befriend_monarchist_georgia
+        x = 35
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_wehate1922 }
+        prerequisite = { focus = my_hoi4_mod_reclaimnorthafri }
+        completion_reward = {
+            unlock_decision_tooltip = my_hoi4_mod_decisions_4_decision_3
+            create_wargoal = {
+                type = annex_everything
+                target = SOV
+            }
+            every_state = {    
+            limit = {
+                is_core_of = GEO
+                }
+                add_claim_by = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_newstatemi
+        icon = GFX_focus_CHI_military_mission
+        x = 37
+        y = 11
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_doubleturkrea focus = my_hoi4_mod_wehate1922 }
+        completion_reward = {
+            add_stability = -0.10
+            805 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = arms_factory
+                    level = 3
+                    instant_build = yes
+                }    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_tiranaistan
+        icon = GFX_focus_generic_railroad
+        x = 39
+        y = 11
+        cost = 5
+        prerequisite = { focus = my_hoi4_mod_doubleturkrea focus = my_hoi4_mod_killbulg }
+        available = {
+            controls_state = 185
+            controls_state = 731
+            controls_state = 184
+        }
+        completion_reward = {
+            add_timed_idea = {
+                    idea = national_spirit_railway
+                    days = 365
+                }
+            TUR = {
+            add_timed_idea = {
+                    idea = national_spirit_railway
+                    days = 365
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_killyugturk
+        icon = GFX_focus_YUG_dissolve_serbia
+        x = 41
+        y = 11
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_killbulg }
+        completion_reward = {
+            declare_war_on = {
+                target = YUG
+                type = annex_everything
+            }
+            every_state = {    
+            limit = {
+                is_core_of = SER
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = MNT
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_ussbs
+        icon = GFX_focus_CHL_union_of_hispanic_republics
+        x = 48
+        y = 11
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_libita }
+        prerequisite = { focus = my_hoi4_mod_libgre }
+        available = {
+            OR = {
+            GRE = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            BUL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            ROM = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            YUG = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_ussbalkan
+            every_state = {    
+            limit = {
+                is_core_of = GRE
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = YUG
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = BUL
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = ROM
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_newbul
+        icon = GFX_focus_generic_befriend_bulgaria
+        x = 26
+        y = 12
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_lovedemogre focus = my_hoi4_mod_autoyug }
+        available = {
+            BUL = { is_subject = no
+            }
+        }
+        completion_reward = {
+            BUL = {
+            country_event = { 
+                id = hoi4_mod_balkancop.2
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_handlerommo
+        icon = GFX_focus_invite_romania
+        x = 28
+        y = 12
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_lovedemogre focus = my_hoi4_mod_autoyug }
+        available = {
+            ROM = { is_subject = no
+            }
+        }
+        completion_reward = {
+            ROM = {
+            country_event = { 
+                id = hoi4_mod_balkancop.3
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_albaniabetterthanturk
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk
+        x = 35
+        y = 12
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_iwoningeorgia }
+        available = {
+            TUR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            GRE = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            BUL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            ROM = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            IRQ = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            LEB = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            PAL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            ISR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            JOR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            EGY = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            LBA = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            TUN = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_greatottos
+            every_state = {
+                limit = {
+                    is_core_of = AUS
+                }
+                add_core_of = ALB
+               }
+            every_state = {
+                limit = {
+                    is_core_of = HUN
+                }
+                add_core_of = ALB
+            }
+            every_state = {
+                limit = {
+                    is_core_of = YUG
+                }
+                add_core_of = ALB
+            }
+            192 = {
+                add_core_of = ALB
+            }
+            197 = {
+                add_core_of = ALB
+            }
+            196 = {
+                add_core_of = ALB
+            }
+            137 = {
+                add_core_of = ALB
+            }
+            200 = {
+                add_core_of = ALB
+            }
+            227 = {
+                add_core_of = ALB
+            }
+            218 = {
+                add_core_of = ALB
+            }
+            234 = {
+                add_core_of = ALB
+            }
+            233 = {
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_westottomans
+        icon = GFX_focus_generic_balkan_diplomacy
+        x = 39
+        y = 12
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_tiranaistan }
+        available = {
+            controls_state = 185
+            controls_state = 731
+            controls_state = 184
+            controls_state = 186
+            controls_state = 45
+            BUL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_westottos
+            every_state = {    
+            limit = {
+                is_core_of = ROM
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = YUG
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = HUN
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = AUS
+                }
+                add_core_of = ALB
+            }
+            set_country_flag = hmb_branch_7c110df740e9f69f2585
+            mark_focus_tree_layout_dirty = yes
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkanecoinv
+        icon = GFX_focus_AFG_a_modern_economy
+        x = 25
+        y = 13
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_balkinddiv }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanfed }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanuniinc }
+        completion_reward = {
+            			custom_effect_tooltip = GRE_bedrock_of_balkan_financial_stability_tt
+            			hidden_effect = {
+            				if = { 
+            					limit = { 
+            						country_exists = GRE
+            					GRE = { has_opinion = { target = ALB value > 50 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}	
+            				if = { 	
+            					limit = { 
+            						country_exists = BUL
+            						BUL = { has_opinion = { target = ALB value > 50 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}	
+            				if = { 	
+            					limit = { 
+            						country_exists = HUN
+            						HUN = { has_opinion = { target = ALB value > 50 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}	
+            				if = { 
+            					limit = { 
+            						country_exists = YUG
+            						YUG = { has_opinion = { target = ALB value > 50 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 1 }
+            				}
+            				if = { 	
+            					limit = { 
+            						country_exists = AUS
+            						AUS = { has_opinion = { target = ALB value > 75 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 2 }
+            				}
+            				if = { 	
+            					limit = { 
+            						country_exists = ROM
+            						ROM = { has_opinion = { target = ALB value > 75 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 2 }
+            				}
+            				if = { 
+            					limit = { 
+            						country_exists = TUR
+            						TUR = { has_opinion = { target = ALB value > 75 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 2 }
+            				}
+            				if = { 	
+            					limit = { 
+            						country_exists = CZE
+            						CZE = { has_opinion = { target = ALB value > 85 } } 
+            					}
+            					add_offsite_building = { type = industrial_complex level = 3 }
+            				}
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkanfed
+        icon = GFX_goal_support_democracy
+        x = 27
+        y = 13
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_balkanworkhapp focus = my_hoi4_mod_handlerommo focus = my_hoi4_mod_newbul }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanuniinc }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanecoinv }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_unibalkan
+            unlock_decision_category_tooltip = my_hoi4_mod_decisions_3
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_balkanuniinc
+        icon = GFX_focus_generic_university_2
+        x = 29
+        y = 13
+        cost = 15
+        prerequisite = { focus = my_hoi4_mod_jointbalkresea }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanfed }
+        mutually_exclusive = { focus = my_hoi4_mod_balkanecoinv }
+        completion_reward = {
+            add_research_slot = 2
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_makegreekhappy
+        icon = GFX_focus_generic_attack_turkey
+        x = 39
+        y = 13
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_westottomans }
+        allow_branch = {
+            OR = { has_country_flag = hmb_branch_7c110df740e9f69f2585 has_completed_focus = my_hoi4_mod_westottomans }
+        }
+        completion_reward = {
+            			add_autonomy_score = { 
+            				value = 1000
+            				localization = ALB_Autonomy
+            			}
+            create_wargoal = {
+                type = annex_everything
+                target = TUR
+            }
+            every_state = {    
+            limit = {
+                is_core_of = TUR
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_becomekosovowo
+        icon = GFX_goal_my_hoi4_mod_my_hoi4_mod_becomekosovowo
+        x = 25
+        y = 14
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanecoinv focus = my_hoi4_mod_balkanuniinc }
+        allow_branch = {
+            OR = { has_country_flag = hmb_branch_6461a54d8d0259c906b7 has_completed_focus = my_hoi4_mod_interlinkkoso }
+        }
+        available = {
+            KOS = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+        }
+        completion_reward = {
+            set_cosmetic_tag = ALB_cosmetic_koso
+            802 = {
+                add_extra_state_shared_building_slots = 5
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 5
+                    instant_build = yes
+                }
+            }
+            	set_capital = {
+            				state = 802
+            				remember_old_capital = no
+            			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = my_hoi4_mod_greekhappy
+        icon = GFX_focus_TUR_the_montreux_convention
+        x = 27
+        y = 14
+        cost = 10
+        prerequisite = { focus = my_hoi4_mod_balkanfed }
+        completion_reward = {
+            create_wargoal = {
+                type = annex_everything
+                target = TUR
+            }
+            797 = {
+             add_core_of = ALB
+            }
+            341 = {
+             add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

@@ -1,0 +1,42 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_Wied
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Wied_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_Wied
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Wied_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_Zog
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Zog_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_Zog
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Zog_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_Zog_demo
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Zog_demo_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_Zog_demo
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_Zog_demo_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_new_character_frasheri
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_new_character_frasheri_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_new_character_frasheri
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_new_character_frasheri_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_enver_hoxha
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_enver_hoxha_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_enver_hoxha
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_enver_hoxha_small.dds"
+    }
+}

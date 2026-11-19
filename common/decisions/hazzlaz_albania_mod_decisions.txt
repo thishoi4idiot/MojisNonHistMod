@@ -1,0 +1,1069 @@
+my_hoi4_mod_decisions_1 = {
+    my_hoi4_mod_decisions_1_decision_1 = {
+        icon = GFX_decision_rubber
+        cost = 150
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_tech = excavation3
+        }
+        complete_effect = {
+            934 = {
+                add_resource = {
+                    type = Rubber
+                    amount = 16
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_1_decision_2 = {
+        icon = GFX_decision_category_SOV_merge_designers
+        cost = 50
+        days_remove = 180
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            always = yes
+        }
+        complete_effect = {
+            add_tech_bonus = {
+            name = Industry_boost
+            bonus = 0.5
+            uses = 1
+            category = industry
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_1_decision_3 = {
+        icon = generic_political_discourse
+        cost = 50
+        days_remove = 120
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            always = yes
+        }
+        complete_effect = {
+            add_equipment_to_stockpile = {
+            type = infantry_equipment
+            amount = 1250
+            producer = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_2 = {
+    my_hoi4_mod_decisions_2_decision_1 = {
+        icon = GFX_decision_coal
+        cost = 50
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_tech = excavation1
+        }
+        complete_effect = {
+            805 = {
+                add_resource = {
+                    type = coal
+                    amount = 5
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_2 = {
+        icon = GFX_decision_category_generic_arms_trade
+        cost = 75
+        days_remove = 360
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_rubik
+        }
+        available = {
+            always = yes
+        }
+        complete_effect = {
+            ITA = { 
+            add_timed_idea = {
+                idea = national_spirit_copper1
+                days = 365
+            }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_3 = {
+        icon = GFX_decision_chromium
+        cost = 50
+        days_remove = 720
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_chromitemine
+        }
+        available = {
+            has_tech = excavation4
+        }
+        complete_effect = {
+            934 = {
+                add_resource = {
+                    type = Chromium
+                    amount = 32
+                }
+            }
+            44 = {
+                add_resource = {
+                    type = Chromium
+                    amount = 16
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_4 = {
+        icon = GFX_decision_oil
+        cost = 50
+        days_remove = 3
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_italoalbecodevo
+        }
+        available = {
+            has_tech = excavation1
+        }
+        complete_effect = {
+            44 = {
+                add_resource = {
+                    type = oil
+                    amount = 6
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_5 = {
+        icon = GFX_decision_oil
+        cost = 50
+        days_remove = 3
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_tech = excavation2
+        }
+        complete_effect = {
+            44 = {
+                add_resource = {
+                    type = oil
+                    amount = 8
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_6 = {
+        icon = generic_political_discourse
+        cost = 1
+        days_mission_timeout = 840
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_ambiecoprojectsio
+        }
+        available = {
+            has_completed_focus = my_hoi4_mod_chromitemine
+            has_completed_focus = my_hoi4_mod_durasport
+            has_completed_focus = my_hoi4_mod_stik14
+        }
+        activation = {
+            has_completed_focus = my_hoi4_mod_ambiecoprojectsio
+        }
+        complete_effect = {
+            add_political_power = 100
+            add_stability = 0.10
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        timeout_effect = {
+            add_political_power = -150
+            add_stability = -0.10
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_2_decision_7 = {
+        icon = GFX_decision_generic_merge_plant_materiel
+        cost = 1
+        days_mission_timeout = 1825
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_albfiveyearplan
+        }
+        available = {
+            has_completed_focus = my_hoi4_mod_chromitemine
+            has_completed_focus = my_hoi4_mod_durasport
+            has_completed_focus = my_hoi4_mod_stik14
+            OR = {
+            has_stability > 0.95
+            
+            industrial_complex > 24
+            }
+        }
+        activation = {
+            has_completed_focus = my_hoi4_mod_albfiveyearplan
+        }
+        complete_effect = {
+            add_political_power = 100
+            add_stability = 0.10
+            805 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            swap_ideas = {
+                remove_idea = national_spirit_albfive
+                add_idea = national_spirit_albfive2
+            }
+        }
+        timeout_effect = {
+            add_political_power = -250
+            add_stability = -0.25
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_3 = {
+    my_hoi4_mod_decisions_3_decision_1 = {
+        icon = GFX_decision_generic_protection
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_lovedemogre
+        }
+        available = {
+            ALB = { is_faction_leader = yes
+            }
+            is_in_faction_with = GRE
+        }
+        complete_effect = {
+            GRE = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.9
+                days = 1
+            }}
+            
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_2 = {
+        icon = GFX_decision_generic_protection
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_newbul
+        }
+        available = {
+            ALB = { is_faction_leader = yes
+            }
+            is_in_faction_with = BUL
+        }
+        complete_effect = {
+            BUL = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.10
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_3 = {
+        icon = GFX_decision_generic_protection
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_handlerommo
+        }
+        available = {
+            ALB = { is_faction_leader = yes
+            }
+            is_in_faction_with = ROM
+        }
+        complete_effect = {
+            ROM = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.11
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_4 = {
+        icon = GFX_decision_generic_protection
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_autoyug
+        }
+        available = {
+            ALB = { is_faction_leader = yes
+            }
+            is_in_faction_with = MNT
+            is_in_faction_with = MAC
+            is_in_faction_with = SER
+        }
+        complete_effect = {
+            MNT = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.12
+                days = 1
+            }}
+            MAC = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.13
+                days = 1
+            }}
+            SER = {
+            country_event = { 
+                id = my_hoi4_mod_puppeyalb.14
+                days = 1
+            }}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_5 = {
+        icon = GFX_decision_category_generic_foreign_policy
+        cost = 200
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            GRE = {
+            is_puppet_of = ALB
+            }
+        }
+        complete_effect = {
+            ALB = {
+            annex_country = { 
+            target = GRE
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = GRE
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_6 = {
+        icon = GFX_decision_category_generic_foreign_policy
+        cost = 200
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            BUL = {
+            is_puppet_of = ALB
+            }
+        }
+        complete_effect = {
+            ALB = {
+            annex_country = { 
+            target = BUL
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = BUL
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_7 = {
+        icon = GFX_decision_category_generic_foreign_policy
+        cost = 200
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            ROM = {
+            is_puppet_of = ALB
+            }
+        }
+        complete_effect = {
+            ALB = {
+            annex_country = { 
+            target = ROM
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = ROM
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_3_decision_8 = {
+        icon = GFX_decision_category_generic_foreign_policy
+        cost = 200
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            MNT = {
+            is_puppet_of = ALB
+            }
+            MAC = {
+            is_puppet_of = ALB
+            }
+            SER = {
+            is_puppet_of = ALB
+            }
+        }
+        complete_effect = {
+            ALB = {
+            annex_country = { 
+            target = MNT
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = MNT
+                }
+                add_core_of = ALB
+            }
+            ALB = {
+            annex_country = { 
+            target = MAC
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = MAC
+                }
+                add_core_of = ALB
+            }
+            ALB = {
+            annex_country = { 
+            target = SER
+            transfer_troops = yes
+            }}
+            every_state = {    
+            limit = {
+                is_core_of = SER
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_4 = {
+    my_hoi4_mod_decisions_4_decision_1 = {
+        icon = GFX_decision_category_GER_war_planning
+        cost = 300
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_woes1912
+        }
+        available = {
+            OR = {
+            GRE = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            BUL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            ROM = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            YUG = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            }
+        }
+        complete_effect = {
+            every_state = {    
+            limit = {
+                is_core_of = GRE
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = BUL
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = ROM
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = YUG
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_4_decision_2 = {
+        icon = GFX_decision_category_GER_war_planning
+        cost = 150
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_wehate1922
+        }
+        available = {
+            OR = {
+            IRQ = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            PAL = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            JOR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            SYR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            LEB = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            }
+        }
+        complete_effect = {
+            every_state = {    
+            limit = {
+                is_core_of = IRQ
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = SYR
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = LEB
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = PAL
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = JOR
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_4_decision_3 = {
+        icon = GFX_decision_category_GER_war_planning
+        cost = 150
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_iwoningeorgia
+        }
+        available = {
+            OR = {
+            GEO = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            ARM = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            AZR = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }}
+        }
+        complete_effect = {
+            every_state = {    
+            limit = {
+                is_core_of = GEO
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = ARM
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = AZR
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_4_decision_4 = {
+        icon = GFX_decision_category_GER_war_planning
+        cost = 150
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_reclaimnorthafri
+        }
+        available = {
+            OR = {
+            EGY = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            LBA = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }
+            TUN = {
+                all_core_state = {
+                    is_fully_controlled_by = ALB
+                }
+            }}
+        }
+        complete_effect = {
+            every_state = {    
+            limit = {
+                is_core_of = EGY
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = LBA
+                }
+                add_core_of = ALB
+            }
+            every_state = {    
+            limit = {
+                is_core_of = TUN
+                }
+                add_core_of = ALB
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_5 = {
+    my_hoi4_mod_decisions_5_decision_1 = {
+        icon = GFX_decision_category_saf_anti_colonialist_crusade
+        cost = 1
+        days_mission_timeout = 360
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = no
+        }
+        available = {
+            controls_state = 802
+            controls_state = 970
+        }
+        activation = {
+            has_completed_focus = my_hoi4_mod_demandkosandtet
+        }
+        complete_effect = {
+            ALB = {
+            every_enemy_country = {
+            white_peace = ALB
+            }}
+            ALB = {
+                transfer_state = 802
+                transfer_state = 970
+            }
+        }
+        timeout_effect = {
+            add_political_power = -75
+                add_stability = -0.10
+            ALB = {
+                every_enemy_country = {
+                    white_peace = ALB
+                }    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_5_decision_2 = {
+        icon = generic_political_discourse
+        cost = 1
+        days_mission_timeout = 360
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            controls_state = 185
+        }
+        activation = {
+            has_completed_focus = my_hoi4_mod_demandchameria
+        }
+        complete_effect = {
+            ALB = {
+            every_enemy_country = {
+            white_peace = ALB
+            }}
+            ALB = {
+                transfer_state = 185
+            }
+        }
+        timeout_effect = {
+            add_political_power = -75
+                add_stability = -0.10
+            ALB = {
+                every_enemy_country = {
+                    white_peace = ALB
+                }    
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_6 = {
+    my_hoi4_mod_decisions_6_decision_1 = {
+        icon = GFX_decision_category_ITA_colonial_management
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_sidelineitalian
+        }
+        available = {
+            has_war_with = ITA 
+        }
+        complete_effect = {
+            add_timed_idea = {
+                idea = national_spirit_stall
+                days = 90
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_6_decision_2 = {
+        icon = GFX_decision_generic_tank
+        cost = 75
+        days_remove = 365
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_balkanarmyrightside
+        }
+        available = {
+            NOT = { has_idea = national_spirit_defensalllb }
+        }
+        complete_effect = {
+            add_timed_idea = {
+                idea = national_spirit_offenstemp
+                days = 60
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_6_decision_3 = {
+        icon = GFX_decision_category_generic_mountain_fortification
+        cost = 75
+        days_remove = 365
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_balkanarmyrightside
+        }
+        available = {
+            NOT = { has_idea = national_spirit_offenstemp }
+        }
+        complete_effect = {
+            add_timed_idea = {
+                idea = national_spirit_defensalllb
+                days = 60
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_6_decision_4 = {
+        icon = GFX_decision_category_generic_propaganda
+        cost = 150
+        days_remove = 365
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_completed_focus = my_hoi4_mod_balkanarmyrightside
+        }
+        available = {
+            always = yes
+        }
+        complete_effect = {
+            add_timed_idea = {
+                idea = national_spirit_productiemerg
+                days = 90
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+
+my_hoi4_mod_decisions_7 = {
+    my_hoi4_mod_decisions_7_decision_1 = {
+        icon = GFX_decision_NOR_prepare_state_dem_3
+        cost = 50
+        days_remove = 80
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_idea = new_national_spirit_National_Bank_of_Albania1
+        }
+        complete_effect = {
+            swap_ideas = {
+                remove_idea = new_national_spirit_National_Bank_of_Albania1
+                add_idea = new_national_spirit_National_Bank_of_Albania2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_7_decision_2 = {
+        icon = GFX_decision_NOR_prepare_state_dem_2
+        cost = 50
+        days_remove = 80
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_idea = new_national_spirit_National_Bank_of_Albania2
+        }
+        complete_effect = {
+            swap_ideas = {
+                remove_idea = new_national_spirit_National_Bank_of_Albania2
+                add_idea = new_national_spirit_National_Bank_of_Albania1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_decisions_7_decision_3 = {
+        icon = GFX_decision_NOR_prepare_state_dem_1
+        cost = 100
+        fire_only_once = yes
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_idea = new_national_spirit_National_Bank_of_Albania1
+        }
+        complete_effect = {
+            remove_ideas = new_national_spirit_National_Bank_of_Albania1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
+

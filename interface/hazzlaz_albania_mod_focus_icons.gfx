@@ -1,0 +1,240 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_becomekosovowo
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_becomekosovowo.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_becomekosovowo_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_becomekosovowo.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_becomekosovowo.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_becomekosovowo.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_bankalba
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_bankalba.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_bankalba_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_bankalba.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_bankalba.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_bankalba.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_ilovemon
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_ilovemon.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_ilovemon_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_ilovemon.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_ilovemon.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_ilovemon.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_proclamgrealb
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_proclamgrealb.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_proclamgrealb_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_proclamgrealb.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_proclamgrealb.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_proclamgrealb.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_diegreek
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_diegreek.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_diegreek_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_diegreek.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_diegreek.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_diegreek.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_albaniabetterthanturk.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_endyug
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_endyug.dds"
+    }
+    spriteType = {
+        name = GFX_goal_my_hoi4_mod_my_hoi4_mod_endyug_shine
+        texturefile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_endyug.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_endyug.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/my_hoi4_mod/my_hoi4_mod_my_hoi4_mod_endyug.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+}

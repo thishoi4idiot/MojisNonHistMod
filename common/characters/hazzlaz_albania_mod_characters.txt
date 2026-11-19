@@ -1,0 +1,77 @@
+characters = {
+    alb_character_Wied = {
+        name = alb_character_Wied
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_Wied
+                small = GFX_idea_my_hoi4_mod_alb_character_Wied
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { my_hoi4_mod_political_trait_skanderbeg }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    alb_character_Zog = {
+        name = alb_character_Zog
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_Zog
+                small = GFX_idea_my_hoi4_mod_alb_character_Zog
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { my_hoi4_mod_political_trait_zoggy }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    alb_character_Zog_demo = {
+        name = alb_character_Zog_demo
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_Zog_demo
+                small = GFX_idea_my_hoi4_mod_alb_character_Zog_demo
+            }
+        }
+        country_leader = {
+            ideology = conservatism
+            traits = { my_hoi4_mod_political_trait_zoggy my_hoi4_mod_political_trait_5_demozog }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    new_character_frasheri = {
+        name = new_character_frasheri
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_new_character_frasheri
+                small = GFX_idea_my_hoi4_mod_new_character_frasheri
+            }
+        }
+        country_leader = {
+            ideology = liberalism
+            traits = { my_hoi4_mod_political_trait_6_intellectual my_hoi4_mod_political_trait_7_prim }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    alb_character_enver_hoxha = {
+        name = alb_character_enver_hoxha
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_enver_hoxha
+                small = GFX_idea_my_hoi4_mod_alb_character_enver_hoxha
+            }
+        }
+        country_leader = {
+            ideology = stalinism
+            traits = { my_hoi4_mod_political_trait_10_custom }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

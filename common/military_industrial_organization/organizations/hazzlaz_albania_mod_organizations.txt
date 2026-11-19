@@ -1,0 +1,115 @@
+my_hoi4_mod_organization_albberetta = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_beretta
+	allowed = {
+		original_tag = ALB
+		NOT = { has_war_with = ITA
+		}
+	}
+	equipment_type = { infantry_equipment }
+	research_categories = { infantry_weapons }
+	research_bonus = 0.2
+	add_trait = {
+		token = trait_2
+		name = my_hoi4_mod_organization_albberetta_trait_2
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+		position = { x = 0 y = 0 }
+	}
+	add_trait = {
+		token = trait_3
+		name = my_hoi4_mod_organization_albberetta_trait_3
+		icon = GFX_generic_mio_department_icon_infantry_production
+		special_trait_background = yes
+		any_parent = { trait_2 }
+		production_bonus = {
+			production_capacity_factor = 0.10
+		}
+		position = { x = 0 y = 2 }
+	}
+}
+
+my_hoi4_mod_organization_enfieldalb = {
+	include = ENG_rsaf_enfield_organization
+	allowed = {
+		original_tag = ALB
+		NOT = { has_war_with = ENG
+		}
+	}
+	equipment_type = { infantry_equipment }
+	research_categories = { infantry_weapons }
+	research_bonus = 0.2
+}
+
+my_hoi4_mod_organization_albfiat = {
+	include = ITA_fiat_organization
+	allowed = {
+		original_tag = ALB
+		NOT = { has_war_with = ITA
+		}
+	}
+	equipment_type = { mio_cat_eq_all_medium_tank mio_cat_eq_all_light_tank }
+	research_categories = { mio_cat_eq_all_medium_tank mio_cat_eq_all_light_tank }
+	research_bonus = 0.2
+	add_trait = {
+		token = quality_assurance
+		name = my_hoi4_mod_organization_albfiat_quality_assurance
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
+		equipment_bonus = {
+			reliability = 0.05
+		}
+		position = { x = 0 y = 0 }
+	}
+	add_trait = {
+		token = trait_2
+		name = my_hoi4_mod_organization_albfiat_trait_2
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
+		any_parent = { quality_assurance }
+		equipment_bonus = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			armor_value = -0.05
+		}
+		position = { x = 0 y = 2 }
+	}
+	add_trait = {
+		token = trait_3
+		name = my_hoi4_mod_organization_albfiat_trait_3
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
+		special_trait_background = yes
+		any_parent = { trait_2 }
+		production_bonus = {
+			production_capacity_factor = 0.10
+		}
+		position = { x = 0 y = 4 }
+	}
+}
+
+my_hoi4_mod_organization_albavia = {
+	include = TUR_gok_okulu_organization
+	icon = GFX_idea_ITA_fiat_aviazione
+	allowed = {
+		original_tag = ALB
+		NOT = { has_war_with = ITA
+		}
+	}
+	equipment_type = { mio_cat_eq_all_small_plane mio_cat_eq_all_medium_plane mio_cat_eq_all_large_plane }
+	research_categories = { mio_cat_eq_all_small_plane mio_cat_eq_all_medium_plane mio_cat_eq_all_large_plane }
+	research_bonus = 0.2
+	task_capacity = 0
+}
+
+my_hoi4_mod_organization_albsupmar = {
+	include = ENG_supermarine_organization
+	allowed = {
+		original_tag = ALB
+		NOT = { has_war_with = ITA
+		}
+	}
+	equipment_type = { mio_cat_eq_all_small_plane mio_cat_eq_all_medium_plane mio_cat_eq_all_large_plane }
+	research_categories = { mio_cat_eq_all_small_plane mio_cat_eq_all_medium_plane mio_cat_eq_all_large_plane }
+	research_bonus = 0.2
+}
+
