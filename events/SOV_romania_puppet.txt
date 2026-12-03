@@ -1,0 +1,80 @@
+add_namespace = SOV_romania_puppet
+
+country_event = {
+	id = SOV_romania_puppet.1
+	title = SOV_romania_puppet.1.t
+	desc = SOV_romania_puppet.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_romania_puppet.1.a
+		ai_chance = {
+			base = 20
+		}
+		FROM = {
+			country_event = { id = SOV_romania_puppet.2 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_romania_puppet.1.b
+		ai_chance = {
+			base = 80
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_romania_puppet.3 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_romania_puppet.2
+	title = SOV_romania_puppet.2.t
+	desc = SOV_romania_puppet.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_romania_puppet.2.a
+		ai_chance = {
+			base = 100
+		}
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+		}
+	}
+}
+
+country_event = {
+	id = SOV_romania_puppet.3
+	title = SOV_romania_puppet.3.t
+	desc = SOV_romania_puppet.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_romania_puppet.3.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = FROM
+		}
+	}
+}

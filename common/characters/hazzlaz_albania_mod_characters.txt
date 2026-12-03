@@ -74,4 +74,61 @@ characters = {
             id = -1
         }
     }
+    alb_character_kostaq = {
+        name = alb_character_kostaq
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_kostaq
+                small = GFX_idea_my_hoi4_mod_alb_character_kostaq
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = alb_character_kostaq
+            cost = 150
+            allowed = {
+                original_tag = ALB
+                has_completed_focus = my_hoi4_mod_coopitalyearly
+            }
+            traits = { my_hoi4_mod_political_trait_11_custom }
+        }
+    }
+    alb_character_musa_juka = {
+        name = alb_character_musa_juka
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_musa_juka
+                small = GFX_idea_my_hoi4_mod_alb_character_musa_juka
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = alb_character_musa_juka
+            cost = 150
+            allowed = {
+                original_tag = ALB
+                not = { has_completed_focus = my_hoi4_mod_italpress
+                }
+            }
+            traits = { my_hoi4_mod_political_trait_12_custom }
+        }
+    }
+    alb_character_kol_thaci = {
+        name = alb_character_kol_thaci
+        portraits = {
+            civilian = {
+                large = GFX_portrait_my_hoi4_mod_alb_character_kol_thaci
+                small = GFX_idea_my_hoi4_mod_alb_character_kol_thaci
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = alb_character_kol_thaci
+            cost = 150
+            allowed = {
+                original_tag = ALB
+            }
+            traits = { my_hoi4_mod_political_trait_13_custom }
+        }
+    }
 }

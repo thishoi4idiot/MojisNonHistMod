@@ -514,6 +514,15 @@ ideas = {
 		SOV_subsidize_ukrainian_agriculture = {
 			allowed = { always = yes }
 			picture = generic_agrarian_society
+			cancel = {
+				OR = {
+					NOT = { has_full_control_of_state = 202 }
+					NOT = { has_full_control_of_state = 221 }
+					NOT = { has_full_control_of_state = 192 }
+					NOT = { has_full_control_of_state = 197 }
+					NOT = { has_full_control_of_state = 200 }
+				}
+			}
 			modifier = {
 				consumer_goods_factor = 0.15
 				supply_combat_penalties_on_core_factor = -0.15
@@ -589,6 +598,77 @@ ideas = {
 				master_ideology_drift = 0.1
 				autonomy_gain_trade_factor = -0.75
 				autonomy_manpower_share = -1
+			}
+		}
+
+		SOV_oligarch_naval_patronage = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				production_speed_dockyard_factor = 0.10
+				political_power_gain = -0.05
+			}
+		}
+
+		SOV_wartime_factory_conversion_idea = {
+			allowed = { original_tag = SOV }
+			removal_cost = -1
+			picture = generic_production_bonus
+
+			modifier = {
+				conversion_cost_civ_to_mil_factor = -0.5
+				industrial_capacity_factory = 0.10
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SOV_naval_loans = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+
+			modifier = {
+				production_speed_dockyard_factor = 0.35
+				consumer_goods_factor = 0.10
+			}
+
+			on_remove = {
+				if = {
+					limit = { has_country_flag = SOV_loans_defaulted }
+					# loans were defaulted on, nothing to repay
+					else_if = {
+						limit = { has_country_flag = SOV_loans_renegotiated }
+						add_ideas = SOV_naval_loans_repayment_reduced
+					}
+					else = {
+						add_ideas = SOV_naval_loans_repayment
+					}
+				}
+			}
+		}
+
+		SOV_naval_loans_repayment_reduced = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+
+			modifier = {
+				production_speed_buildings_factor = -0.15
+				consumer_goods_factor = 0.10
+			}
+		}
+
+		SOV_naval_loans_repayment = {
+			allowed = { always = no }
+			removal_cost = -1
+			picture = generic_foreign_capital
+
+			modifier = {
+				production_speed_buildings_factor = -0.25
+				consumer_goods_factor = 0.15
 			}
 		}
 

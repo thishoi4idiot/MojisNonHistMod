@@ -1,33 +1,28 @@
 SOV_rebuilding_the_empire_category = {
 	SOV_reestablish_congressional_poland = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_monarchy
 		allowed = {
 			original_tag = SOV
 		}
 		visible = {
 			has_completed_focus = SOV_romanov_reconstruction
+			NOT = { has_country_flag = SOV_congressional_poland_created }
 		}
 		available = {
 			has_completed_focus = SOV_secure_poland
 				controls_state = 10
 				controls_state = 90
 				controls_state = 92
-				controls_state = 88
 				controls_state = 87
 				controls_state = 98
-				controls_state = 91
-				controls_state = 89
 		}
 		highlight_states = {
 			highlight_state_targets = {
 				state = 10
 				state = 90
 				state = 92
-				state = 88
 				state = 87
 				state = 98
-				state = 91
-				state = 89
 			}
 			highlight_color_while_active = 3
 			highlight_color_before_active = 3
@@ -37,6 +32,7 @@ SOV_rebuilding_the_empire_category = {
 		complete_effect = {
 		}
 		remove_effect = {
+			set_country_flag = SOV_congressional_poland_created
 			if = {
 				limit = { country_exists = POL }
 				create_dynamic_country = {
@@ -50,19 +46,10 @@ SOV_rebuilding_the_empire_category = {
 					92 = {
 						transfer_state_to = PREV
 					}
-					88 = {
-						transfer_state_to = PREV
-					}
 					87 = {
 						transfer_state_to = PREV
 					}
 					98 = {
-						transfer_state_to = PREV
-					}
-					91 = {
-						transfer_state_to = PREV
-					}
-					89 = {
 						transfer_state_to = PREV
 					}
 					set_cosmetic_tag = SOV_CONGRESSIONAL_POLAND
@@ -85,19 +72,10 @@ SOV_rebuilding_the_empire_category = {
 				92 = {
 					transfer_state_to = POL
 				}
-				88 = {
-					transfer_state_to = POL
-				}
 				87 = {
 					transfer_state_to = POL
 				}
 				98 = {
-					transfer_state_to = POL
-				}
-				91 = {
-					transfer_state_to = POL
-				}
-				89 = {
 					transfer_state_to = POL
 				}
 				POL = {
@@ -114,13 +92,117 @@ SOV_rebuilding_the_empire_category = {
 			base = 1
 		}
 	}
-	SOV_reestablish_baltic_governates = {
-		icon = GFX_decision_generic_decision
+	SOV_reestablish_galicia_and_lodomeria = {
+		icon = GFX_decision_generic_nationalism
 		allowed = {
 			original_tag = SOV
 		}
 		visible = {
 			has_completed_focus = SOV_romanov_reconstruction
+			NOT = { has_country_flag = SOV_galicia_and_lodomeria_created }
+		}
+		available = {
+			has_completed_focus = SOV_secure_poland
+			controls_state = 88
+			controls_state = 91
+			controls_state = 89
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 88
+				state = 91
+				state = 89
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 3
+		}
+		days_remove = 30
+		fire_only_once = yes
+		complete_effect = {
+		}
+		remove_effect = {
+			set_country_flag = SOV_galicia_and_lodomeria_created
+			88 = {
+				transfer_state_to = GAL
+			}
+			91 = {
+				transfer_state_to = GAL
+			}
+			89 = {
+				transfer_state_to = GAL
+			}
+			GAL = {
+				set_cosmetic_tag = SOV_GALICIA_LODOMERIA
+				add_ideas = SOV_russian_economic_dominance
+			}
+			set_autonomy = {
+				target = GAL
+				autonomy_state = autonomy_personal_union
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
+	SOV_reintegrate_poland = {
+		icon = GFX_decision_generic_form_nation
+		allowed = {
+			original_tag = SOV
+		}
+		visible = {
+			has_country_flag = SOV_congressional_poland_created
+			NOT = { has_country_flag = SOV_poland_reintegrated }
+		}
+		available = {
+			any_subject_country = {
+				has_cosmetic_tag = SOV_CONGRESSIONAL_POLAND
+			}
+		}
+		days_remove = 365
+		fire_only_once = yes
+		complete_effect = {
+		}
+		remove_effect = {
+			set_country_flag = SOV_poland_reintegrated
+			10 = {
+				add_core_of = ROOT
+			}
+			90 = {
+				add_core_of = ROOT
+			}
+			92 = {
+				add_core_of = ROOT
+			}
+			87 = {
+				add_core_of = ROOT
+			}
+			98 = {
+				add_core_of = ROOT
+			}
+			every_subject_country = {
+				limit = {
+					has_cosmetic_tag = SOV_CONGRESSIONAL_POLAND
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
+	SOV_reestablish_baltic_governates = {
+		icon = GFX_decision_generic_colonial_administration
+		allowed = {
+			original_tag = SOV
+		}
+		visible = {
+			has_completed_focus = SOV_romanov_reconstruction
+			NOT = { has_country_flag = SOV_baltic_governates_created }
 		}
 		available = {
 			has_completed_focus = SOV_secure_the_baltics
@@ -156,6 +238,7 @@ SOV_rebuilding_the_empire_category = {
 		complete_effect = {
 		}
 		remove_effect = {
+			set_country_flag = SOV_baltic_governates_created
 			810 = {
 				add_core_of = ROOT
 			}
@@ -260,13 +343,80 @@ SOV_rebuilding_the_empire_category = {
 			base = 1
 		}
 	}
+	SOV_reintegrate_baltic_governates = {
+		icon = GFX_decision_generic_protection
+		allowed = {
+			original_tag = SOV
+		}
+		visible = {
+			has_country_flag = SOV_baltic_governates_created
+			NOT = { has_country_flag = SOV_baltic_governates_reintegrated }
+		}
+		available = {
+			any_subject_country = {
+				has_cosmetic_tag = SOV_BALTIC_GOVERNANCE
+			}
+		}
+		days_remove = 365
+		fire_only_once = yes
+		complete_effect = {
+		}
+		remove_effect = {
+			set_country_flag = SOV_baltic_governates_reintegrated
+			12 = {
+				add_core_of = ROOT
+			}
+			808 = {
+				add_core_of = ROOT
+			}
+			810 = {
+				add_core_of = ROOT
+			}
+			809 = {
+				add_core_of = ROOT
+			}
+			190 = {
+				add_core_of = ROOT
+			}
+			13 = {
+				add_core_of = ROOT
+			}
+			191 = {
+				add_core_of = ROOT
+			}
+			811 = {
+				add_core_of = ROOT
+			}
+			812 = {
+				add_core_of = ROOT
+			}
+			813 = {
+				add_core_of = ROOT
+			}
+			every_subject_country = {
+				limit = {
+					has_cosmetic_tag = SOV_BALTIC_GOVERNANCE
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
 	SOV_reestablish_grand_duchy_of_finland = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_independence
 		allowed = {
 			original_tag = SOV
 		}
 		visible = {
 			has_completed_focus = SOV_romanov_reconstruction
+			NOT = { has_country_flag = SOV_grand_duchy_of_finland_created }
 		}
 		available = {
 			has_completed_focus = SOV_secure_finland
@@ -308,6 +458,7 @@ SOV_rebuilding_the_empire_category = {
 		complete_effect = {
 		}
 		remove_effect = {
+			set_country_flag = SOV_grand_duchy_of_finland_created
 			if = {
 				limit = { country_exists = FIN }
 				create_dynamic_country = {
@@ -413,8 +564,83 @@ SOV_rebuilding_the_empire_category = {
 			base = 1
 		}
 	}
+	SOV_reintegrate_finland = {
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			original_tag = SOV
+		}
+		visible = {
+			has_country_flag = SOV_grand_duchy_of_finland_created
+			NOT = { has_country_flag = SOV_finland_reintegrated }
+		}
+		available = {
+			any_other_country = {
+				has_cosmetic_tag = SOV_GRAND_DUCHY_OF_FINLAND
+			}
+		}
+		days_remove = 365
+		fire_only_once = yes
+		complete_effect = {
+		}
+		remove_effect = {
+			set_country_flag = SOV_finland_reintegrated
+			111 = {
+				add_core_of = ROOT
+			}
+			928 = {
+				add_core_of = ROOT
+			}
+			146 = {
+				add_core_of = ROOT
+			}
+			926 = {
+				add_core_of = ROOT
+			}
+			927 = {
+				add_core_of = ROOT
+			}
+			930 = {
+				add_core_of = ROOT
+			}
+			150 = {
+				add_core_of = ROOT
+			}
+			149 = {
+				add_core_of = ROOT
+			}
+			929 = {
+				add_core_of = ROOT
+			}
+			148 = {
+				add_core_of = ROOT
+			}
+			147 = {
+				add_core_of = ROOT
+			}
+			145 = {
+				add_core_of = ROOT
+			}
+			722 = {
+				add_core_of = ROOT
+			}
+			every_other_country = {
+				limit = {
+					has_cosmetic_tag = SOV_GRAND_DUCHY_OF_FINLAND
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
 	SOV_pressure_romania = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_political_discourse
 		allowed = {
 			original_tag = SOV
 		}
@@ -456,7 +682,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_give_autonomy_to_the_cossacks = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_cavalry
 		allowed = {
 			original_tag = SOV
 		}
@@ -506,7 +732,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_give_autonomy_to_the_kuban_cossacks = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_nationalism
 		allowed = {
 			original_tag = SOV
 		}
@@ -555,7 +781,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_reach_out_to_bulgaria = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_political_address
 		allowed = {
 			original_tag = SOV
 		}
@@ -587,7 +813,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_request_bulgarian_vassalage = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_form_nation
 		allowed = {
 			original_tag = SOV
 		}
@@ -618,7 +844,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_press_bulgarian_claims_to_dobruja = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_break_treaty
 		allowed = {
 			original_tag = SOV
 		}
@@ -657,7 +883,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_restart_the_great_game = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_intelligence_operation
 		allowed = {
 			original_tag = SOV
 		}
@@ -689,7 +915,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_reintegrate_belarus_and_lithuania = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_political_rally
 		allowed = {
 			original_tag = SOV
 		}
@@ -708,36 +934,6 @@ SOV_rebuilding_the_empire_category = {
 			controls_state = 97
 			controls_state = 94
 			controls_state = 93
-			189 = {
-				compliance > 20
-			}
-			815 = {
-				compliance > 20
-			}
-			11 = {
-				compliance > 20
-			}
-			814 = {
-				compliance > 20
-			}
-			784 = {
-				compliance > 20
-			}
-			96 = {
-				compliance > 20
-			}
-			95 = {
-				compliance > 20
-			}
-			97 = {
-				compliance > 20
-			}
-			94 = {
-				compliance > 20
-			}
-			93 = {
-				compliance > 20
-			}
 		}
 		highlight_states = {
 			highlight_state_targets = {
@@ -793,7 +989,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_demand_afghani_submission = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_mountain_fortification
 		allowed = {
 			original_tag = SOV
 		}
@@ -825,7 +1021,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_demand_persian_submission = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_cat_generic_persian_empire
 		allowed = {
 			original_tag = SOV
 		}
@@ -857,7 +1053,7 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_pressure_the_turks = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_military
 		allowed = {
 			original_tag = SOV
 		}
@@ -897,14 +1093,15 @@ SOV_rebuilding_the_empire_category = {
 		}
 	}
 	SOV_end_communism_in_the_far_east = {
-		icon = GFX_decision_generic_decision
+		icon = GFX_decision_generic_police_action
 		allowed = {
 			original_tag = SOV
 		}
 		visible = {
-			has_completed_focus = SOV_reestablish_influence_in_the_east
+			always = yes
 		}
 		available = {
+			has_completed_focus = SOV_reestablish_influence_in_the_east
 			NOT = { has_war_with = TAN }
 			NOT = { has_war_with = MON }
 		}

@@ -1,0 +1,523 @@
+add_namespace = SOV_afghan_demand
+
+country_event = {
+	id = SOV_afghan_demand.1
+	title = SOV_afghan_demand.1.t
+	desc = SOV_afghan_demand.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_afghan_demand.1.a
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			country_event = { id = SOV_afghan_demand.2 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_afghan_demand.1.b
+		ai_chance = {
+			base = 60
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_afghan_demand.3 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_afghan_demand.2
+	title = SOV_afghan_demand.2.t
+	desc = SOV_afghan_demand.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_afghan_demand.2.a
+		ai_chance = {
+			base = 100
+		}
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+		}
+	}
+}
+
+country_event = {
+	id = SOV_afghan_demand.3
+	title = SOV_afghan_demand.3.t
+	desc = SOV_afghan_demand.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_afghan_demand.3.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}
+
+add_namespace = SOV_persian_demand
+
+country_event = {
+	id = SOV_persian_demand.1
+	title = SOV_persian_demand.1.t
+	desc = SOV_persian_demand.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_persian_demand.1.a
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			country_event = { id = SOV_persian_demand.2 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_persian_demand.1.b
+		ai_chance = {
+			base = 60
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_persian_demand.3 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_persian_demand.2
+	title = SOV_persian_demand.2.t
+	desc = SOV_persian_demand.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_persian_demand.2.a
+		ai_chance = {
+			base = 100
+		}
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+		}
+	}
+}
+
+country_event = {
+	id = SOV_persian_demand.3
+	title = SOV_persian_demand.3.t
+	desc = SOV_persian_demand.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_persian_demand.3.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}
+
+add_namespace = SOV_turkey_demand
+
+country_event = {
+	id = SOV_turkey_demand.1
+	title = SOV_turkey_demand.1.t
+	desc = SOV_turkey_demand.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_turkey_demand.1.a
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			country_event = { id = SOV_turkey_demand.2 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_turkey_demand.1.b
+		ai_chance = {
+			base = 60
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_turkey_demand.3 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_turkey_demand.2
+	title = SOV_turkey_demand.2.t
+	desc = SOV_turkey_demand.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_turkey_demand.2.a
+		ai_chance = {
+			base = 100
+		}
+		354 = {
+			transfer_state_to = ROOT
+		}
+	}
+}
+
+country_event = {
+	id = SOV_turkey_demand.3
+	title = SOV_turkey_demand.3.t
+	desc = SOV_turkey_demand.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_turkey_demand.3.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = FROM
+			generator = { 354 }
+		}
+	}
+}
+
+add_namespace = SOV_dobruja
+
+country_event = {
+	id = SOV_dobruja.1
+	title = SOV_dobruja.1.t
+	desc = SOV_dobruja.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_dobruja.1.a
+		ai_chance = {
+			base = 40
+		}
+		FROM = {
+			country_event = { id = SOV_dobruja.3 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_dobruja.1.b
+		ai_chance = {
+			base = 60
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_dobruja.4 hours = 12 }
+		}
+		if = {
+			limit = {
+				country_exists = BUL
+			}
+			BUL = {
+				country_event = { id = SOV_dobruja.2 hours = 12 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = SOV_dobruja.2
+	title = SOV_dobruja.2.t
+	desc = SOV_dobruja.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_dobruja.2.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = FROM
+			generator = { 77 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_dobruja.3
+	title = SOV_dobruja.3.t
+	desc = SOV_dobruja.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_dobruja.3.a
+		ai_chance = {
+			base = 100
+		}
+		if = {
+			limit = {
+				country_exists = BUL
+			}
+			77 = {
+				transfer_state_to = BUL
+			}
+		}
+	}
+}
+
+country_event = {
+	id = SOV_dobruja.4
+	title = SOV_dobruja.4.t
+	desc = SOV_dobruja.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_dobruja.4.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = FROM
+			generator = { 77 }
+		}
+	}
+}
+
+add_namespace = SOV_far_east
+
+country_event = {
+	id = SOV_far_east.1
+	title = SOV_far_east.1.t
+	desc = SOV_far_east.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.1.a
+		ai_chance = {
+			base = 30
+		}
+		set_politics = {
+			ruling_party = neutrality
+		}
+		FROM = {
+			country_event = { id = SOV_far_east.3 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_far_east.1.b
+		ai_chance = {
+			base = 70
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_far_east.4 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_far_east.3
+	title = SOV_far_east.3.t
+	desc = SOV_far_east.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.3.a
+		ai_chance = {
+			base = 100
+		}
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+		}
+	}
+}
+
+country_event = {
+	id = SOV_far_east.4
+	title = SOV_far_east.4.t
+	desc = SOV_far_east.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.4.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}
+
+country_event = {
+	id = SOV_far_east.2
+	title = SOV_far_east.2.t
+	desc = SOV_far_east.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.2.a
+		ai_chance = {
+			base = 30
+		}
+		set_politics = {
+			ruling_party = neutrality
+		}
+		FROM = {
+			country_event = { id = SOV_far_east.5 hours = 12 }
+		}
+	}
+
+	option = {
+		name = SOV_far_east.2.b
+		ai_chance = {
+			base = 70
+		}
+		add_opinion_modifier = {
+			target = FROM
+			modifier = large_decrease
+		}
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = large_decrease
+			}
+		}
+		FROM = {
+			country_event = { id = SOV_far_east.6 hours = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = SOV_far_east.5
+	title = SOV_far_east.5.t
+	desc = SOV_far_east.5.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.5.a
+		ai_chance = {
+			base = 100
+		}
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+		}
+	}
+}
+
+country_event = {
+	id = SOV_far_east.6
+	title = SOV_far_east.6.t
+	desc = SOV_far_east.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SOV_far_east.6.a
+		ai_chance = {
+			base = 100
+		}
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}

@@ -39,4 +39,28 @@ spriteTypes = {
         name = GFX_idea_my_hoi4_mod_alb_character_enver_hoxha
         texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_enver_hoxha_small.dds"
     }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_kostaq
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_kostaq_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_kostaq
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_kostaq_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_musa_juka
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_musa_juka_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_musa_juka
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_musa_juka_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_my_hoi4_mod_alb_character_kol_thaci
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_kol_thaci_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_my_hoi4_mod_alb_character_kol_thaci
+        texturefile = "gfx/leaders/ALB/my_hoi4_mod_alb_character_kol_thaci_small.dds"
+    }
 }

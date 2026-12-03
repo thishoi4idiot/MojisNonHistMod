@@ -89,4 +89,31 @@ leader_traits = {
             factor = 1
         }
     }
+    my_hoi4_mod_political_trait_11_custom = {
+        random = no
+        sprite = 10
+        production_speed_industrial_complex_factor = 0.15
+        consumer_goods_factor = -0.05
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_political_trait_12_custom = {
+        random = no
+        sprite = 10
+        political_power_gain = 0.25
+        stability_weekly = 0.0010
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    my_hoi4_mod_political_trait_13_custom = {
+        random = no
+        sprite = 10
+        global_building_slots_factor = 0.10
+        consumer_goods_factor = -0.10
+        ai_will_do = {
+            factor = 1
+        }
+    }
 }

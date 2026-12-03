@@ -200,7 +200,7 @@ focus_tree = {
         mutually_exclusive = { focus = my_hoi4_mod_vlorebattles }
         mutually_exclusive = { focus = my_hoi4_mod_gotocom }
         completion_reward = {
-            add_political_power = 75
+            activate_advisor = alb_character_kostaq
         }
         ai_will_do = {
             factor = 1
@@ -235,6 +235,7 @@ focus_tree = {
         mutually_exclusive = { focus = my_hoi4_mod_vlorebattles }
         mutually_exclusive = { focus = my_hoi4_mod_coopitalyearly }
         completion_reward = {
+            remove_ideas = national_spirit_italianeconomicdominance
             add_political_power = 25
             add_equipment_to_stockpile = {
                 type = infantry_equipment
@@ -748,7 +749,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_modernrail
-        icon = GFX_focus_generic_railroad
+        icon = GFX_focus_ROM_the_iron_road
         x = 2
         y = 4
         cost = 5
@@ -977,7 +978,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_educatedemo
-        icon = GFX_focus_generic_education
+        icon = GFX_focus_ROM_improve_rural_literacy
         x = 27
         y = 4
         cost = 10
@@ -1211,7 +1212,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_shipbui
-        icon = GFX_goal_generic_construct_naval_dockyard
+        icon = GFX_focus_ROM_invest_in_galati_shipyards
         x = 76
         y = 4
         cost = 5
@@ -1438,7 +1439,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_richpeoplegivemoney
-        icon = GFX_focus_generic_stockpile_currency
+        icon = GFX_focus_ROM_finalize_tax_reforms
         x = 21
         y = 5
         cost = 10
@@ -2160,7 +2161,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_roadwayinvestment
-        icon = GFX_goal_generic_construct_infrastructure
+        icon = GFX_focus_ROM_the_vein_of_the_nation
         x = 2
         y = 6
         cost = 5
@@ -2400,7 +2401,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_caw
-        icon = GFX_focus_generic_combined_arms
+        icon = GFX_focus_ROM_divert_to_the_army
         x = 59
         y = 6
         cost = 10
@@ -2489,7 +2490,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_aws
-        icon = GFX_focus_generic_tank_assault
+        icon = GFX_focus_ROM_domestic_tank_designs
         x = 63
         y = 6
         cost = 10
@@ -2544,7 +2545,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_swimmys
-        icon = GFX_focus_generic_mechanized
+        icon = GFX_focus_ROM_mechanize_the_army
         x = 65
         y = 6
         cost = 10
@@ -2780,7 +2781,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_commercialtrans
-        icon = GFX_focus_generic_truck
+        icon = GFX_focus_ROM_modernization_of_construction_tools
         x = 2
         y = 7
         cost = 5
@@ -3032,6 +3033,7 @@ focus_tree = {
         y = 7
         cost = 5
         prerequisite = { focus = my_hoi4_mod_ourhistory }
+        mutually_exclusive = { focus = my_hoi4_mod_ottopuppy }
         completion_reward = {
             add_war_support = 0.10
         }
@@ -3047,6 +3049,7 @@ focus_tree = {
         y = 7
         cost = 2
         prerequisite = { focus = my_hoi4_mod_ourhistory }
+        mutually_exclusive = { focus = my_hoi4_mod_albottogre }
         completion_reward = {
             add_political_power = 75
             TUR = {
@@ -3127,7 +3130,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_fuelofair
-        icon = GFX_goal_generic_oil_refinery
+        icon = GFX_focus_ROM_develop_synthetic_rubber
         x = 54
         y = 7
         cost = 10
@@ -3221,10 +3224,6 @@ focus_tree = {
             					type = anti_air_building
             					level = 2
             					instant_build = yes
-            					province = {
-            						all_provinces = yes
-            						limit_to_naval_base = yes
-            					}
             				}
             	}
         }
@@ -3289,7 +3288,7 @@ focus_tree = {
         prerequisite = { focus = my_hoi4_mod_defowar }
         completion_reward = {
             custom_effect_tooltip = GRE_mountain_training_effect
-            						hidden_effect = { set_technology {mountain_warfare = 1 } }
+            						hidden_effect = { set_technology = { mountain_warfare = 1 } }
             		custom_effect_tooltip = generic_skip_one_line_tt
             random_army_leader = {
             			limit = { #General/FM doesn't have a terrain trait already
@@ -3960,7 +3959,7 @@ focus_tree = {
 
     focus = {
         id = my_hoi4_mod_albfiveyearplan
-        icon = GFX_focus_PRC_the_central_committee
+        icon = GFX_focus_ROM_our_own_five_year_plans
         x = 55
         y = 8
         cost = 10
@@ -4140,6 +4139,9 @@ focus_tree = {
             controls_state = 970
             controls_state = 185
             }
+        }
+        bypass = {
+            has_completed_focus = my_hoi4_mod_wied
         }
         completion_reward = {
             set_cosmetic_tag = ALB_cosmetic_greater
@@ -4597,7 +4599,7 @@ focus_tree = {
         cost = 10
         prerequisite = { focus = my_hoi4_mod_basedskanderbeg }
         available = {
-            has_deployed_manpower > 50000
+            has_army_manpower = { size > 50000 }
         }
         completion_reward = {
             custom_effect_tooltip = HUN_light_infantry_divisions_doctrine_tech_tt
@@ -4903,10 +4905,10 @@ focus_tree = {
         cost = 10
         prerequisite = { focus = my_hoi4_mod_doubleturkresource }
         completion_reward = {
-            add_research_slot = 1
             TUR = {
                 add_research_slot = 1
             }
+            add_research_slot = 1
         }
         ai_will_do = {
             factor = 1

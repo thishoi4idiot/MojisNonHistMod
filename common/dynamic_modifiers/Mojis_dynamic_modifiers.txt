@@ -154,3 +154,14 @@ SOV_factionalism_modifier = {
 
 	custom_modifier_tooltip = SOV_factionalism_modifier_tt
 }
+
+SOV_imperial_navy_dm = {
+	icon = GFX_idea_generic_production_bonus
+	enable = {
+		original_tag = SOV
+	}
+	industrial_capacity_dockyard = SOV_imperial_navy_bonus
+	naval_heavy_gun_hit_chance_factor = SOV_imperial_navy_heavy_gun_hit_chance
+	naval_light_gun_hit_chance_factor = SOV_imperial_navy_light_gun_hit_chance
+	naval_torpedo_hit_chance_factor = SOV_imperial_navy_torpedo_hit_chance
+}

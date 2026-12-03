@@ -2210,3 +2210,7 @@ YUG_cosmetic_Illyria = {
     color_ui = rgb { 39 40 69 }
 }
 
+SOV_GALICIA_LODOMERIA = {
+	color = rgb { 170 150 40 }
+	color_ui = rgb { 170 150 40 }
+}

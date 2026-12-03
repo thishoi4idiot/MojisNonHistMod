@@ -1,5 +1,2 @@
 ﻿l_english:
- # Preserved from an older HMB-generated file. Remove entries here manually when they are no longer needed.
- my_hoi4_mod_economic_policy:0 "Economic Policy"
- new_econorefroms:0 "New Economic Reforms"
- tax_policy:0 "Tax Policy"
+ # Add custom or override localisation here. This file is preserved when the builder exports again.

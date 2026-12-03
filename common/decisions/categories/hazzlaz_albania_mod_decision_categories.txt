@@ -68,10 +68,13 @@ my_hoi4_mod_decisions_7 = {
     icon = GFX_decision_category_generic_economy
     visible_when_empty = yes
     allowed = {
-        always = yes
+        original_tag = ALB
     }
     visible = {
-        always = yes
+        OR = {
+            has_idea = new_national_spirit_National_Bank_of_Albania1
+            has_idea = new_national_spirit_National_Bank_of_Albania2
+        }
     }
 }
 

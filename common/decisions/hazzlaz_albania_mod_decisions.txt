@@ -211,7 +211,6 @@ my_hoi4_mod_decisions_2 = {
     }
     my_hoi4_mod_decisions_2_decision_6 = {
         icon = generic_political_discourse
-        cost = 1
         days_mission_timeout = 840
         fire_only_once = yes
         allowed = {
@@ -250,7 +249,6 @@ my_hoi4_mod_decisions_2 = {
     }
     my_hoi4_mod_decisions_2_decision_7 = {
         icon = GFX_decision_generic_merge_plant_materiel
-        cost = 1
         days_mission_timeout = 1825
         fire_only_once = yes
         allowed = {
@@ -823,7 +821,6 @@ my_hoi4_mod_decisions_4 = {
 my_hoi4_mod_decisions_5 = {
     my_hoi4_mod_decisions_5_decision_1 = {
         icon = GFX_decision_category_saf_anti_colonialist_crusade
-        cost = 1
         days_mission_timeout = 360
         fire_only_once = yes
         allowed = {
@@ -864,7 +861,6 @@ my_hoi4_mod_decisions_5 = {
     }
     my_hoi4_mod_decisions_5_decision_2 = {
         icon = generic_political_discourse
-        cost = 1
         days_mission_timeout = 360
         fire_only_once = yes
         allowed = {
@@ -1004,7 +1000,7 @@ my_hoi4_mod_decisions_7 = {
         cost = 50
         days_remove = 80
         allowed = {
-            always = yes
+            original_tag = ALB
         }
         visible = {
             always = yes
@@ -1027,7 +1023,7 @@ my_hoi4_mod_decisions_7 = {
         cost = 50
         days_remove = 80
         allowed = {
-            always = yes
+            original_tag = ALB
         }
         visible = {
             always = yes
@@ -1050,7 +1046,7 @@ my_hoi4_mod_decisions_7 = {
         cost = 100
         fire_only_once = yes
         allowed = {
-            always = yes
+            original_tag = ALB
         }
         visible = {
             always = yes
