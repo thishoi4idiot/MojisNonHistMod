@@ -1,0 +1,134 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_1
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_1_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_2
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_2_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_3
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_3_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_4
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_4_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_5
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_5_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_6
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_6_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_8
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_8_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_9
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_9_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_10
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_10_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_11
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_11_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_12
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_12_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_14
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_14_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_15
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_15_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_16
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_16_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_17
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_17_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_17
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_17_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_18
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_18_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_19
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_19_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_20
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_20_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_21
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_21_small.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_22
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_22_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_23
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_23_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_23
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_23_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_24
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_24_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_24
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_24_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_25
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_25_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_25
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_25_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_26
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_26_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_26
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_26_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_27
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_27_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_27
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_27_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_saudi_arabia_new_tree_character_sau_28
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_28_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_saudi_arabia_new_tree_character_sau_28
+        texturefile = "gfx/leaders/SAU/saudi_arabia_new_tree_character_sau_28_small.dds"
+    }
+}

@@ -1,0 +1,918 @@
+
+ideas = {
+    country = {
+        subsistence_farming_sau = {
+            picture = LIT_invested_in_farms
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.25
+                industrial_capacity_factory = -0.2
+                political_power_cost = 0.10
+                
+            }
+        }
+        dependant_paper_reform_sau = {
+            picture = RAJ_tenancy_reforms
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_factor = -0.3
+            }
+        }
+        slave_sau = {
+            picture = chi_forced_conscription
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                stability_weekly = -0.001
+                stability_factor = -0.1
+                research_speed_factor = -0.1
+                conscription_factor = -0.2
+            }
+        }
+        socal_investment_sau = {
+            picture = RAJ_external_investments
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                min_export = 0.2
+                local_resources_factor = 0.05
+                local_resource_gain_efficiency_per_infrastructure = 0.02
+            }
+        }
+        discovery_oily_sau = {
+            picture = MEX_oil_concessions
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                monthly_population = 0.2
+                
+            }
+        }
+        oil_development_sau = {
+            picture = standard_oil_california
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                local_resources_factor = 0.05
+                consumer_goods_factor = -0.1
+            }
+        }
+        excav_project_sau = {
+            picture = ARG_resource_extration_focus
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                local_resources_factor = 0.05
+            }
+        }
+        heavy_industry_sau = {
+            picture = ROM_balkan_industry
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.15
+            }
+        }
+        Subsidise_industry_sau = {
+            picture = generic_improved_industries
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.2
+                political_power_cost = 0.10
+                production_speed_industrial_complex_factor = 0.05
+            }
+        }
+        industrial_sau = {
+            picture = generic_improved_industries
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_industrial_complex_factor = 0.05
+                industrial_capacity_factory = 0.05
+            }
+        }
+        great_depression_sau = {
+            picture = generic_agrarian_reform
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_buildings_factor = -0.2
+                industrial_capacity_factory = -0.05
+            }
+        }
+        recovery_great_depression_sau = {
+            picture = generic_agrarian_society
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_buildings_factor = -0.05
+                industrial_capacity_factory = -0.05
+            }
+        }
+        national_scheme_sau = {
+            picture = ROM_underdeveloped_arms_industry_02
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_buildings_factor = 0.15
+            }
+        }
+        arm_industry_sau = {
+            picture = CZE_army_bop_plus_3
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_arms_factory_factor = 0.05
+                production_factory_max_efficiency_factor = 0.03
+            }
+        }
+        rise_of_the_camel_sau = {
+            picture = RAJ_special_economic_zones
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = -0.1
+                production_speed_buildings_factor = 0.05
+                political_power_gain = 0.10
+                
+            }
+        }
+        islamic_tradition_sau = {
+            picture = PER_islamic_traditions_ns
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_org_regain = 0.05
+                stability_factor = 0.10
+                weekly_manpower = 500
+            }
+        }
+        slavery_legacy = {
+            picture = generic_manpower_bonus
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                stability_weekly = -0.0005
+                stability_factor = -0.1
+                research_speed_factor = -0.05
+                conscription_factor = -0.15
+            }
+        }
+        slavery_comp = {
+            picture = NOR_printing_money
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.2
+            }
+        }
+        innovative_generation = {
+            picture = generic_research_bonus
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                research_speed_factor = 0.05
+                research_sharing_per_country_bonus = 0.05
+                scientist_research_bonus_factor = 0.10
+                scientist_breakthrough_bonus_factor = 0.2
+            }
+        }
+        scientific_investment_sau = {
+            picture = jap_duplicate_research
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.2
+            }
+        }
+        gold_mine_sau = {
+            picture = SPR_seize_the_gold_reserves
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_expected_value = -0.05
+                political_power_cost = 0.1
+            }
+        }
+        defender_of_faith_sau = {
+            picture = ROM_international_relations
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                conscription_factor = 0.10
+                political_power_factor = 0.10
+                army_org_factor = 0.10
+            }
+        }
+        oil_export = {
+            picture = CHI_illicit_trade_2
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = -0.1
+            }
+        }
+        neutrality_focus_sau = {
+            picture = ARG_maintain_neutrality
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                neutrality_drift = 0.05
+                production_speed_buildings_factor = 0.1
+            }
+        }
+        armed_neutral_sau = {
+            picture = tur_kemalist_army_officers_powerful_neutral
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_core_defence_factor = 0.10
+            }
+        }
+        united_kingdom_sau = {
+            picture = CHI_a_new_middle_kingdom
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                surrender_limit = 0.15
+                research_speed_factor = 0.04
+                conscription = 0.02
+            }
+        }
+        ummayad_sau = {
+            picture = raj_marginalized_muslim_community_happy
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                acclimatization_hot_climate_gain_factor = 1
+                justify_war_goal_time = -0.8
+            }
+        }
+        unifier_against_great_powers_sau = {
+            picture = generic_mountain_warfare
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_attack_against_major_factor = 0.10
+                army_defence_against_major_factor = 0.10
+            }
+        }
+        muslim_golden_age_sau = {
+            picture = tur_golden_age_of_the_wolf
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_buildings_factor = 0.10
+                research_speed_factor = 0.15
+                industrial_capacity_factory = 0.10
+            }
+        }
+        islamic_development_sau = {
+            picture = tur_kemalist_army_officers_powerful_effect
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = -0.1
+            }
+        }
+        industralise_cali_sau = {
+            picture = ARG_civilian_economy_boost
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = -0.1
+                production_speed_buildings_factor = 0.05
+            }
+        }
+        communist_dissent_sau = {
+            picture = RAJ_partition_india_united
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                communism_drift = 0.15
+                industrial_capacity_factory = -0.25
+                stability_weekly = -0.001
+            }
+        }
+        home_of_the_revolution = {
+            picture = home_of_revolution
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                weekly_manpower = 500
+            }
+        }
+        state_controlled_eco_sau = {
+            picture = new_economic_policy
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_factory_efficiency_gain_factor = 0.10
+            }
+        }
+        work_union_sau = {
+            picture = por_iberian_workers_united
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_gain = 0.10
+                mobilization_speed = 0.15
+                max_command_power = 40
+            }
+        }
+        heart_of_communism = {
+            picture = generic_shield_against_communism
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_buildings_factor = 0.05
+                industrial_capacity_factory = 0.05
+            }
+        }
+        middle_east_communist_sau = {
+            picture = SOV_conspiracy_in_the_academy_airforce
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                conscription = 0.03
+                stability_weekly = 0.001
+                global_building_slots = 1
+            }
+        }
+        sudden_takeover_sau = {
+            picture = CHI_the_political_tutelage_dm
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                stability_weekly = -0.001
+                stability_factor = -0.1
+            }
+        }
+        health_care_sau = {
+            picture = smersh_nsb_ccp_sov_compatibility
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_strength_factor = 0.05
+                
+            }
+        }
+        socialist_science = {
+            picture = FIN_socialist_welfare
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                research_speed_factor = 0.06
+            }
+        }
+        sharia_court_sau = {
+            picture = JAP_collapsing_government
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_factor = 0.10
+                stability_weekly = 0.001
+                drift_defence_factor = 0.10
+                
+            }
+        }
+        reform_government_sau = {
+            picture = RAJ_tenancy_reforms
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                fascism_drift = 0.1
+            }
+        }
+        war_machine_sau = {
+            picture = mobile_warfare_academy_spirit
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                fuel_gain_factor = 0.15
+                production_speed_arms_factory_factor = 0.05
+            }
+        }
+        traditional_family_sau = {
+            picture = BEL_traditional_family_values
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                industrial_capacity_factory = -0.05
+                monthly_population = 0.25
+                recruitable_population_factor = 0.2
+            }
+        }
+        rally_arab_sau = {
+            picture = CHL_carabineros_de_chile_fascist
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                fascism_drift = 0.1
+                political_power_factor = 0.05
+            }
+        }
+        sword_of_arabia_sau = {
+            picture = ARG_subdue_dissension
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_attack_factor = 0.02
+                army_attack_speed_factor = 0.02
+                air_attack_factor = 0.02
+                ground_attack_factor = 0.02
+                land_night_attack = 0.02
+                
+            }
+        }
+        lucrative_sub = {
+            picture = ARG_social_welfare_fund_ns
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = 0.25
+            }
+        }
+        arab_empire_sau = {
+            picture = ITA_new_roman_empire_ns
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                compliance_growth = 0.15
+                starting_compliance = 0.10
+                army_org_factor = 0.05
+            }
+        }
+        liberal_reforms = {
+            picture = EST_democratic_opposition
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                democratic_drift = 0.15
+            }
+        }
+        liberal_eco_sau = {
+            picture = generic_democratic_opposition
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                	economy_cost_factor = 20
+            }
+        }
+        civ_investment_sau = {
+            picture = civilian_economy
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_industrial_complex_factor = 0.4
+                stability_weekly = 0.0005
+            }
+        }
+        dynamic_market_sau = {
+            picture = RAJ_issue_bonds_on_the_stock_market
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_factory_start_efficiency_factor = 0.1
+                production_lack_of_resource_penalty_factor = -0.5
+            }
+        }
+        capitalism_sau = {
+            picture = USA_union_pacific_railway
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_expected_value = -0.15
+                industrial_capacity_factory = 0.03
+            }
+        }
+        civ_global_eco_sau = {
+            picture = HABSBURG_economy
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                production_speed_industrial_complex_factor = 0.25
+                conversion_cost_civ_to_mil_factor = -0.15
+                research_speed_factor = 0.08
+                industrial_capacity_factory = 0.03
+            }
+        }
+        military_eco_sau = {
+            picture = totaler_krieg_economy
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_cost = 0.1
+                production_speed_industrial_complex_factor = -0.2
+                production_speed_arms_factory_factor = 0.35
+                production_factory_max_efficiency_factor = 0.05
+                
+            }
+        }
+        ibn_saud_figurehead = {
+            picture = SAU_arabia_abdulazis_ibn_saud
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                war_support_factor = 0.15
+                consumer_goods_factor = 0.05
+            }
+        }
+        ibn_saud_shadow_sau = {
+            picture = RAJ_red_in_the_shadows
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                war_support_factor = -0.1
+                stability_factor = -0.1
+                neutrality_drift = 0.025
+                
+            }
+        }
+        majlis_ash_shura_reform_sau = {
+            picture = AFG_parliament_building
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                stability_factor = 0.15
+                stability_weekly = 0.001
+            }
+        }
+        universal_sufferage_sau = {
+            picture = ARG_argentine_metropole
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_gain = 0.1
+                consumer_goods_factor = -0.05
+                democratic_drift = 0.1
+            }
+        }
+        feminist_right_sau = {
+            picture = africa_generic_operative_female_4
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_gain = 0.05
+                conscription = 0.02
+                monthly_population = -0.2
+                female_divisional_commander_chance = 0.10
+                female_random_army_leader_chance = 0.10
+                female_random_country_leader_chance = 0.10
+                female_random_operative_chance = 0.10
+                female_random_scientist_chance = 0.10
+                female_random_admiral_chance = 0.10
+                
+            }
+        }
+        freeddom_of_the_press = {
+            picture = JAP_press_association_idea
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                command_power_gain = 0.1
+                research_speed_factor = 0.04
+                trade_opinion_factor = 0.2
+                monthly_population = 0.1
+                opinion_gain_monthly_factor = 0.3
+            }
+        }
+        multicultural_sau = {
+            picture = raj_marginalized_muslim_community
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_gain = 0.10
+                army_core_defence_factor = 0.05
+            }
+        }
+        modern_system_sau = {
+            picture = ast_abandon_the_westminster_system
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                stability_weekly = 0.002
+                political_advisor_cost_factor = -0.5
+                mobilization_laws_cost_factor = -0.5
+                trade_laws_cost_factor = -0.5
+                high_command_cost_factor = -0.5
+                defensive_war_stability_factor = 0.15
+            }
+        }
+        unification_sau = {
+            picture = PER_unification_initiative_idea
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_cost = 0.2
+                consumer_goods_factor = 0.2
+            }
+        }
+        traditional_warfare_sau = {
+            picture = traditionalism_academy_spirit
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                cavalry_attack_factor = 0.10
+                cavalry_defence_factor = 0.10
+                cas_damage_reduction = -0.15
+            }
+        }
+        camel_sau = {
+            picture = generic_mountain_defensive_training
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_speed_factor = 0.10
+            }
+        }
+        artillary_sau = {
+            picture = generic_artillery_regiments
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_artillery_attack_factor = 0.05
+            }
+        }
+        desert_supply_sau = {
+            picture = generic_supply_depot
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                supply_consumption_factor = -0.1
+                army_leader_start_logistics_level = 1
+            }
+        }
+        trench_warfare_sau = {
+            picture = generic_fortify_the_borders
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                max_dig_in_factor = 0.1
+                dig_in_speed_factor = 0.1
+            }
+        }
+        rise_of_the_camel_sau_2 = {
+            picture = AFG_republic_idea
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                cavalry_attack_factor = 0.35
+                cavalry_defence_factor = 0.15
+                modifier_army_sub_unit_camelry_attack_factor = 0.15
+                defence = -0.05
+                army_attack_factor = -0.06
+            }
+        }
+        new_modern_doctrine_sau = {
+            picture = doctrinal_orthodoxy_spirit
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                breakthrough_factor = 0.08
+            }
+        }
+        scraps_of_war_sau = {
+            picture = raj_metal_and_steel_factory_ishapore
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                equipment_capture_factor = 0.15
+            }
+        }
+        industrial_capacity_maximised_sau = {
+            picture = man_five_year_plan_industry
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                industrial_capacity_factory = -0.1
+                production_factory_efficiency_gain_factor = -0.1
+                consumer_goods_factor = 0.1
+                
+            }
+        }
+        naval_hegemon = {
+            picture = AUS_naval_efficiency_idea
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                naval_invasion_plan_cap = 2
+                naval_damage_factor = 0.10
+                naval_defense_factor = 0.10
+                industrial_capacity_dockyard = 0.15
+            }
+        }
+        cas_sau = {
+            picture = FRA_sncaso
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                ground_attack_factor = 0.075
+            }
+        }
+        fighter_sau = {
+            picture = generic_fighter_production_diverted
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                air_power_projection_factor = 0.15
+            }
+        }
+        militaristic_sector_merged_sau = {
+            picture = ARG_rapid_militarization
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                industrial_capacity_factory = 0.05
+            }
+        }
+        traditional_issue_fixed_sau = {
+            picture = CHI_illicit_trade_1
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                cas_damage_reduction = 0.1
+            }
+        }
+        market_power_sau = {
+            picture = free_trade
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                resource_trade_cost_bonus_per_factory = 4
+            }
+        }
+        agency_sau = {
+            picture = espionage_tab
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                operative_slot = 1
+                own_operative_capture_chance_factor = -0.2
+            }
+        }
+        slave_in_army_sau = {
+            picture = chi_army_corruption
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                weekly_manpower = 500
+                conscription_factor = 0.10
+                conscription = 0.005
+            }
+        }
+        oil_dominated_economy_sau = {
+            picture = ARG_resource_extration_focus
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                factory_energy_consumption = -0.5
+                max_fuel_factor = 0.5
+                fuel_gain_factor = 0.10
+            }
+        }
+        volunteer_sau = {
+            picture = all_arms_at_defense_army_spirit
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                send_volunteers_tension = -1.0
+                send_volunteer_size = 3
+                send_volunteer_divisions_required = -1
+                experience_gain_army = 0.10
+            }
+        }
+        welfare_reform_sau = {
+            picture = generic_agrarian_reform
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                consumer_goods_factor = -0.05
+                army_morale_factor = 0.035
+            }
+        }
+        militaristic_scientific_breakthrough_sau = {
+            picture = SOV_scientist_defect
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                military_industrial_organization_research_bonus = 0.08
+                scientist_xp_gain_factor = 0.2
+            }
+        }
+        trade_ger_sau = {
+            picture = GER_german_trade
+            modifier = {
+                consumer_goods_factor = -0.1
+            }
+        }
+        destroyer_doctrine_sau = {
+            picture = newport_news_shipbuilding
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                navy_screen_attack_factor = 0.05
+                navy_screen_defence_factor = 0.05
+            }
+        }
+        special_forces_expansion_sau = {
+            picture = eng_special_air_service
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                special_forces_cap = 0.03
+                
+            }
+        }
+    }
+}

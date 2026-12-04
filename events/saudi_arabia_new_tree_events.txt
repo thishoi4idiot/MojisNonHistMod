@@ -1,0 +1,161 @@
+add_namespace = demand_uk_colonies_arabia
+add_namespace = saudi_arabia_new_tree
+
+country_event = {
+    id = demand_uk_colonies_arabia.1
+    title = demand_uk_colonies_arabia.1.t
+    desc = demand_uk_colonies_arabia.1.d
+    picture = GFX_report_event_desertion_poster
+    is_triggered_only = yes
+    option = {
+        name = demand_uk_colonies_arabia.1.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 150
+        SAU = {
+        	transfer_state = 659
+        	transfer_state = 658
+        	transfer_state = 765
+        	transfer_state = 1014
+        	transfer_state = 906
+        transfer_state = 992
+        }
+    }
+    option = {
+        name = demand_uk_colonies_arabia.1.b
+        ai_chance = {
+            factor = 0
+        }
+        SAU = {
+            create_wargoal = {
+                type = annex_everything
+                target = ENG
+            }
+            add_timed_idea = {
+                idea = "unifier_against_great_powers_sau"
+                days = 365
+            }
+        }
+    }
+}
+
+country_event = {
+    id = saudi_arabia_new_tree.3
+    title = saudi_arabia_new_tree.3.t
+    desc = saudi_arabia_new_tree.3.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = saudi_arabia_new_tree.3.a
+        ai_chance = {
+            factor = 1
+        }
+        SAU = {
+            annex_country = {
+                target = OMA
+                transfer_troops = yes
+            }
+        }
+    }
+    option = {
+        name = saudi_arabia_new_tree.3.b
+        ai_chance = {
+            factor = 0
+        }
+        SAU = {
+        	create_wargoal = {
+        		type = annex_everything
+        		target = OMA
+        	}
+        }
+    }
+}
+
+country_event = {
+    id = saudi_arabia_new_tree.4
+    title = saudi_arabia_new_tree.4.t
+    desc = saudi_arabia_new_tree.4.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = saudi_arabia_new_tree.4.a
+        ai_chance = {
+            factor = 1
+        }
+        SAU = {
+            annex_country = {
+                target = YEM
+                transfer_troops = yes
+            }
+        }
+    }
+    option = {
+        name = saudi_arabia_new_tree.4.b
+        ai_chance = {
+            factor = 0
+        }
+        SAU = {
+        	create_wargoal = {
+        		type = annex_everything
+        		target = YEM
+        	}
+        }
+    }
+}
+
+country_event = {
+    id = saudi_arabia_new_tree.5
+    title = saudi_arabia_new_tree.5.t
+    desc = saudi_arabia_new_tree.5.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = saudi_arabia_new_tree.5.a
+        ai_chance = {
+            factor = 1
+        }
+        SAU = {
+        	annex_country = {
+        		target = ROOT
+        	}
+        }
+    }
+    option = {
+        name = saudi_arabia_new_tree.5.b
+        ai_chance = {
+            factor = 0
+        }
+        SAU = {
+            create_wargoal = {
+                type = annex_everything
+                target = ROOT
+            }
+            add_timed_idea = {
+                idea = "unifier_against_great_powers_sau"
+                days = 365
+            }
+        }
+    }
+}
+
+country_event = {
+    id = saudi_arabia_new_tree.6
+    title = saudi_arabia_new_tree.6.t
+    desc = saudi_arabia_new_tree.6.d
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = saudi_arabia_new_tree.6.a
+        ai_chance = {
+            factor = 1
+        }
+        add_to_faction = SAU
+    }
+    option = {
+        name = saudi_arabia_new_tree.6.b
+        ai_chance = {
+            factor = 0
+        }
+    }
+}

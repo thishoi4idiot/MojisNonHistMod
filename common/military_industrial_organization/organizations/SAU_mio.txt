@@ -1,0 +1,51 @@
+SAU_train = {
+	include = generic_train_organization
+
+	icon = GFX_idea_GER_henschel_civilian
+
+	allowed = {
+		tag = SAU
+	}
+}
+SAU_inf_tank = {
+	include = generic_infantry_tank_organization
+
+	icon = GFX_idea_ENG_crewe
+
+	allowed = {
+		tag = SAU
+	}
+}
+SAU_cas = {
+	include = generic_cas_aircraft_organization
+
+	icon = GFX_idea_hawker
+
+	allowed = {
+		tag = SAU
+	}
+}
+SAU_fighter = {
+	include = generic_high_agility_fighter_aircraft_organization
+
+	icon = GFX_idea_supermarine
+
+	allowed = {
+		tag = SAU
+	}
+}
+SAU_sov_tank = {
+	include = generic_tank_refurbishment_plant_organization
+
+	icon = GFX_idea_SOV_mytishchy_machine_building_plant
+
+	allowed = {
+		tag = SAU
+	}
+
+	available = {
+		SAU = {
+			has_completed_focus = sov_expert_sau
+		}
+	}
+}

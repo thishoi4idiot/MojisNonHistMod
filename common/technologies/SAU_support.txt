@@ -1,0 +1,12 @@
+technologies = {
+
+	SAU_camel_support_tech = {
+
+		enable_subunits = {
+			SAU_camel_support
+		}
+
+		research_cost = 0
+		start_year = 1936
+	}
+}

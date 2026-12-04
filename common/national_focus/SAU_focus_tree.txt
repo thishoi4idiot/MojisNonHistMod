@@ -1,0 +1,4413 @@
+focus_tree = {
+    id = SAU_focus_tree
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = SAU
+        }
+    }
+    continuous_focus_position = { x = 898 y = 1072 }
+
+    focus = {
+        id = new_infa_sau
+        icon = GFX_goal_saudi_arabia_new_tree_new_infa_sau
+        x = 2
+        y = 1
+        cost = 3
+        completion_reward = {
+            857 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            854 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            855 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            858 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            678 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            679 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = slavery_issue_sau
+        icon = GFX_focus_AFG_curtail_pashtunwali_primacy
+        x = 11
+        y = 1
+        cost = 2
+        completion_reward = {
+            add_manpower = 30000
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = question_of_the_kingdom_sau
+        icon = GFX_focus_CHI_a_new_middle_kingdom
+        x = 15
+        y = 1
+        cost = 1
+        mutually_exclusive = { focus = ignite_the_left_dissent }
+        mutually_exclusive = { focus = depose_ibn_saud_sau }
+        mutually_exclusive = { focus = liberal_reforms_sau }
+        completion_reward = {
+            add_stability = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = ignite_the_left_dissent
+        icon = GFX_focus_FIN_socialist_welfare
+        x = 31
+        y = 1
+        cost = 1
+        mutually_exclusive = { focus = question_of_the_kingdom_sau }
+        mutually_exclusive = { focus = liberal_reforms_sau }
+        mutually_exclusive = { focus = depose_ibn_saud_sau }
+        completion_reward = {
+            add_ideas = communist_dissent_sau
+            SAU = {
+            	add_popularity = {
+            		ideology = communism
+            		popularity = 0.20
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = depose_ibn_saud_sau
+        icon = GFX_focus_RAJ_burn_down_the_cellular_jail
+        x = 43
+        y = 1
+        cost = 1
+        mutually_exclusive = { focus = ignite_the_left_dissent }
+        mutually_exclusive = { focus = question_of_the_kingdom_sau }
+        mutually_exclusive = { focus = liberal_reforms_sau }
+        completion_reward = {
+            set_cosmetic_tag = SAU_cosmetic3
+            set_party_name = {
+            	ideology = fascism
+            	name = SAU_fascism_party_najjadeh
+            	long_name = SAU_fascism_party_najjadeh_long
+            }
+            set_politics = {
+            	ruling_party = fascism
+            	elections_allowed = no
+            }
+            add_popularity = {
+            	ideology = fascism
+            	popularity = 0.10
+            }
+            add_timed_idea = {
+            	idea = sudden_takeover_sau
+            	days = 200
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = liberal_reforms_sau
+        icon = GFX_focus_AST_a_democratic_bulwark
+        x = 54
+        y = 1
+        cost = 1
+        mutually_exclusive = { focus = depose_ibn_saud_sau }
+        mutually_exclusive = { focus = ignite_the_left_dissent }
+        mutually_exclusive = { focus = question_of_the_kingdom_sau }
+        completion_reward = {
+            add_ideas = liberal_reforms
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = traditional_warfare_sau_1
+        icon = GFX_focus_ITA_banda_carita
+        x = 67
+        y = 1
+        cost = 5
+        mutually_exclusive = { focus = modern_tactics_sau }
+        completion_reward = {
+            add_ideas = traditional_warfare_sau
+            SAU = {
+            	division_template = {
+            		name = "Irregular Division 2"
+            		regiments = {
+            			irregular_infantry = { x = 0 y = 0 }
+            			irregular_infantry = { x = 0 y = 1 }
+            			irregular_infantry = { x = 0 y = 2 }
+            			irregular_infantry = { x = 0 y = 3 }
+            			irregular_infantry = { x = 0 y = 4 }
+            			irregular_infantry = { x = 1 y = 0 }
+            			irregular_infantry = { x = 1 y = 1 }
+            			irregular_infantry = { x = 1 y = 2 }
+            			irregular_infantry = { x = 1 y = 3 }
+            			irregular_infantry = { x = 1 y = 4 }
+            			irregular_infantry = { x = 2 y = 0 }
+            			irregular_infantry = { x = 2 y = 1 }
+            			irregular_infantry = { x = 2 y = 2 }
+            			irregular_infantry = { x = 2 y = 3 }
+            			irregular_infantry = { x = 2 y = 4 }
+            			irregular_infantry = { x = 3 y = 0 }
+            			irregular_infantry = { x = 3 y = 1 }
+            			irregular_infantry = { x = 3 y = 2 }
+            			irregular_infantry = { x = 3 y = 3 }
+            			irregular_infantry = { x = 3 y = 4 }
+            			irregular_infantry = { x = 4 y = 0 }
+            			irregular_infantry = { x = 4 y = 1 }
+            			irregular_infantry = { x = 4 y = 2 }
+            			irregular_infantry = { x = 4 y = 3 }
+            			irregular_infantry = { x = 4 y = 4 }
+            		}
+            	}
+            }
+            SAU = {
+            	division_template = {
+            		name = "Irregular Division"
+            		regiments = {
+            			irregular_infantry = { x = 0 y = 0 }
+            			irregular_infantry = { x = 0 y = 1 }
+            			irregular_infantry = { x = 0 y = 2 }
+            			irregular_infantry = { x = 1 y = 0 }
+            			irregular_infantry = { x = 1 y = 1 }
+            			irregular_infantry = { x = 1 y = 2 }
+            			irregular_infantry = { x = 2 y = 0 }
+            			irregular_infantry = { x = 2 y = 1 }
+            			irregular_infantry = { x = 2 y = 2 }
+            		}
+            	}
+            }
+            SAU = {
+            	capital_scope = {
+            		create_unit = {
+            			division = "name = \"Irregular Division\" division_template = \"Irregular Division\""
+            			owner = SAU
+            			count = 8
+            		}
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = modern_tactics_sau
+        icon = GFX_focus_POL_romania_bridgehead_strategy
+        x = 84
+        y = 1
+        cost = 5
+        mutually_exclusive = { focus = traditional_warfare_sau_1 }
+        completion_reward = {
+            army_experience = 50
+            add_tech_bonus = {
+            	bonus = 0.5
+            	uses = 3
+            	category = infantry_weapons
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = develop_resource_deposit
+        icon = GFX_focus_GER_factories_for_resources
+        x = -2
+        y = 2
+        cost = 5
+        prerequisite = { focus = new_infa_sau }
+        completion_reward = {
+            add_ideas = excav_project_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = heavy_industrial_effort_sau
+        icon = GFX_focus_generic_industry_investment
+        x = 2
+        y = 2
+        cost = 5
+        prerequisite = { focus = new_infa_sau }
+        completion_reward = {
+            add_manpower = -10000
+            add_tech_bonus = {
+                name = industry_boost
+                bonus = 0.50
+                uses = 1
+                category = industry
+            }
+            add_timed_idea = {
+                idea = heavy_industry_sau
+                days = 200
+            }
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            292 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = promote_pilgramage_income_sau
+        icon = GFX_focus_RAJ_seek_allies_with_the_muslim_league
+        x = 6
+        y = 2
+        cost = 5
+        prerequisite = { focus = new_infa_sau }
+        completion_reward = {
+            add_political_power = 30
+            add_timed_idea = {
+                idea = recovery_great_depression_sau
+                days = 365
+            }
+            add_stability = 0.05
+            remove_ideas = great_depression_sau
+            add_offsite_building = {
+                type = industrial_complex
+                level = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = islamic_tradition_focus_sau
+        icon = GFX_focus_generic_islamic_propaganda
+        x = 9
+        y = 2
+        cost = 5
+        prerequisite = { focus = slavery_issue_sau }
+        completion_reward = {
+            add_ideas = islamic_tradition_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = clamp_slavery_sau
+        icon = GFX_focus_RAJ_issue_bonds_on_the_stock_market
+        x = 11
+        y = 2
+        cost = 2
+        prerequisite = { focus = slavery_issue_sau }
+        completion_reward = {
+            add_ideas = slavery_legacy
+            remove_ideas = slave_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = consolidate_the_provinces_sau
+        icon = GFX_focus_generic_befriend_saudi_arabia
+        x = 15
+        y = 2
+        cost = 10
+        prerequisite = { focus = question_of_the_kingdom_sau }
+        mutually_exclusive = { focus = expand_beyond_the_provinces_sau }
+        completion_reward = {
+            add_stability = 0.1
+            remove_ideas = dependant_paper_reform_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = expand_beyond_the_provinces_sau
+        icon = GFX_focus_ICE_expanding_the_university_of_reykjavik
+        x = 22
+        y = 2
+        cost = 5
+        prerequisite = { focus = question_of_the_kingdom_sau }
+        mutually_exclusive = { focus = consolidate_the_provinces_sau }
+        completion_reward = {
+            add_manpower = 50000
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = home_of_the_revolution_sau
+        icon = GFX_focus_PHI_maritime_communism
+        x = 30
+        y = 2
+        cost = 5
+        prerequisite = { focus = ignite_the_left_dissent }
+        completion_reward = {
+            add_ideas = home_of_the_revolution
+            add_manpower = 10000
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = soviet_militaristic_cooperation_sau
+        icon = GFX_focus_chi_mission_to_the_soviet_union
+        x = 32
+        y = 2
+        cost = 5
+        prerequisite = { focus = ignite_the_left_dissent }
+        completion_reward = {
+            army_experience = 60
+            add_equipment_to_stockpile = {
+                type = infantry_equipment_0
+                amount = 5000
+            }
+            SOV = {
+                army_experience = 40
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 5000
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = assume_emergency_authority_sau
+        icon = GFX_focus_PHI_declare_military_emergency
+        x = 42
+        y = 2
+        cost = 4
+        prerequisite = { focus = depose_ibn_saud_sau }
+        available = {
+            NOT = {
+                has_idea = sudden_takeover_sau
+            }
+        }
+        completion_reward = {
+            add_stability = 0.1
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.2
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = advanced_militaristic_development_sau
+        icon = GFX_focus_RAJ_special_economic_zones
+        x = 44
+        y = 2
+        cost = 5
+        prerequisite = { focus = depose_ibn_saud_sau }
+        completion_reward = {
+            292 = {
+                add_building_construction = {
+                    type = land_facility
+                    level = 1
+                    province = 5093
+                    instant_build = yes
+                }
+            }
+            292 = {
+                add_building_construction = {
+                    type = air_facility
+                    level = 1
+                    province = 12870
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = arabia_con_monarchy_sau
+        icon = GFX_focus_hun_elect_a_king
+        x = 52
+        y = 2
+        cost = 4
+        prerequisite = { focus = liberal_reforms_sau }
+        mutually_exclusive = { focus = shadow_of_ibn_saud_sau }
+        completion_reward = {
+            add_ideas = ibn_saud_figurehead
+            set_politics = {
+                ruling_party = democratic
+                elections_allowed = no
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = shadow_of_ibn_saud_sau
+        icon = GFX_focus_RAJ_red_in_the_shadows
+        x = 56
+        y = 2
+        cost = 4
+        prerequisite = { focus = liberal_reforms_sau }
+        mutually_exclusive = { focus = arabia_con_monarchy_sau }
+        completion_reward = {
+            add_ideas = ibn_saud_shadow_sau
+            set_politics = {
+                ruling_party = democratic
+                elections_allowed = yes
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = welfare_reform_sau_1
+        icon = GFX_focus_generic_welfare
+        x = 58
+        y = 2
+        cost = 5
+        prerequisite = { focus = liberal_reforms_sau }
+        completion_reward = {
+            add_ideas = welfare_reform_sau
+            add_stability = 0.03
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_149
+        icon = GFX_focus_generic_air_research_boost
+        x = 60
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 }
+        completion_reward = {
+            add_ideas = traditional_issue_fixed_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = salvage_the_scraps_of_war_sau
+        icon = GFX_focus_generic_purchase_mechanized_equipment
+        x = 62
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 }
+        available = {
+            has_war = yes
+        }
+        completion_reward = {
+            292 = {
+            	add_resource = {
+            		type = aluminium
+            		amount = 3
+            	}
+            	add_resource = {
+            		type = steel
+            		amount = 5
+            	}
+            }
+            add_war_support = -0.05
+            add_ideas = scraps_of_war_sau
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = mounted_warfare_sau
+        icon = GFX_focus_generic_horse_studs
+        x = 64
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 }
+        completion_reward = {
+            add_ideas = camel_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = line_infantary_sau
+        icon = GFX_focus_JAP_rely_on_infantry_charges
+        x = 67
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 }
+        completion_reward = {
+            add_tech_bonus = {
+                bonus = 1.0
+                uses = 1
+                category = infantry_weapons
+            }
+            679 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = firepower_of_the_desert_sau
+        icon = GFX_goal_generic_army_artillery2
+        x = 69
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 }
+        completion_reward = {
+            add_ideas = artillary_sau
+            add_tech_bonus = {
+                bonus = 1
+                uses = 1
+                category = artillery
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = expanding_the_red_sea_ports_sau
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 73
+        y = 2
+        cost = 5
+        prerequisite = { focus = traditional_warfare_sau_1 focus = modern_tactics_sau }
+        completion_reward = {
+            navy_experience = 50
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = military_research_sau
+        icon = GFX_focus_NORDIC_dem_selector_research
+        x = 78
+        y = 2
+        cost = 5
+        available = {
+            NOT = { has_idea = scientific_investment_sau }
+        }
+        completion_reward = {
+            add_research_slot = 1
+            add_tech_bonus = {
+                bonus = 1.0
+                uses = 1
+                category = support_tech
+            }
+            add_timed_idea = {
+                idea = scientific_investment_sau
+                days = 365
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = adapt_to_modern_warfare_sau
+        icon = GFX_goal_generic_army_tanks
+        x = 84
+        y = 2
+        cost = 5
+        prerequisite = { focus = modern_tactics_sau }
+        completion_reward = {
+            add_ideas = new_modern_doctrine_sau
+            679 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = urban_district_sau
+        icon = GFX_focus_generic_expand_gold_mining
+        x = -8
+        y = 3
+        cost = 5
+        prerequisite = { focus = develop_resource_deposit }
+        available = {
+            controls_state = 857
+        }
+        completion_reward = {
+            add_ideas = gold_mine_sau
+            857 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = resource_develop_sau
+        icon = GFX_focus_generic_chromium
+        x = -6
+        y = 3
+        cost = 5
+        prerequisite = { focus = develop_resource_deposit }
+        completion_reward = {
+            855 = {
+                add_resource = {
+                    type = chromium
+                    amount = 8
+                }
+            }
+            856 = {
+                add_resource = {
+                    type = tungsten
+                    amount = 5
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = steel_mills_sau
+        icon = GFX_focus_generic_steel_mill
+        x = -4
+        y = 3
+        cost = 5
+        prerequisite = { focus = develop_resource_deposit }
+        completion_reward = {
+            679 = {
+                add_resource = {
+                    type = steel
+                    amount = 14
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = dammam_well_sau
+        icon = GFX_focus_PER_increase_oil_sales
+        x = -2
+        y = 3
+        cost = 2
+        prerequisite = { focus = develop_resource_deposit }
+        available = {
+            date > 1938.2.1
+        }
+        completion_reward = {
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 5
+                }
+            }
+            add_tech_bonus = {
+                bonus = 0.5
+                uses = 1
+                category = excavation_tech
+            }
+            add_timed_idea = {
+                    idea = discovery_oily_sau
+                    days = 270
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = inddustrial_effort_sau
+        icon = GFX_focus_generic_modernize_industry
+        x = 0
+        y = 3
+        cost = 5
+        prerequisite = { focus = heavy_industrial_effort_sau }
+        completion_reward = {
+            remove_ideas = subsistence_farming_sau
+            add_ideas = Subsidise_industry_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = tabuk_dev_sau
+        icon = GFX_goal_reichsautobahn
+        x = 2
+        y = 3
+        cost = 5
+        prerequisite = { focus = heavy_industrial_effort_sau }
+        available = {
+            controls_state = 855
+        }
+        completion_reward = {
+            855 = {
+                add_extra_state_shared_building_slots = 4
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            855 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = riyadah_development_sau
+        icon = GFX_goal_reichsautobahn
+        x = 4
+        y = 3
+        cost = 5
+        prerequisite = { focus = heavy_industrial_effort_sau }
+        available = {
+            controls_state = 292
+        }
+        completion_reward = {
+            292 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            292 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = study_the_quaran_sau
+        icon = GFX_focus_NORDIC_com_capstone_research
+        x = 9
+        y = 3
+        cost = 5
+        prerequisite = { focus = islamic_tradition_focus_sau }
+        completion_reward = {
+            every_owned_state = {
+                add_compliance = 5
+            }
+            add_mastery = {
+                amount = 100
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = abolish_slavery_sau
+        icon = GFX_focus_generic_workers
+        x = 11
+        y = 3
+        cost = 5
+        prerequisite = { focus = clamp_slavery_sau }
+        available = {
+            NOT = {
+                has_idea = dependant_paper_reform_sau
+            }
+        }
+        completion_reward = {
+            remove_ideas = slavery_legacy
+            add_stability = -0.2
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = develop_the_hormuz_kingdom
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 13
+        y = 3
+        cost = 10
+        prerequisite = { focus = consolidate_the_provinces_sau }
+        completion_reward = {
+            859 = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = develop_hejaz_kingdom_sau
+        icon = GFX_focus_generic_industry_1
+        x = 15
+        y = 3
+        cost = 10
+        prerequisite = { focus = consolidate_the_provinces_sau }
+        completion_reward = {
+            856 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = develop_najd_kingdom_sau
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 17
+        y = 3
+        cost = 10
+        prerequisite = { focus = consolidate_the_provinces_sau }
+        completion_reward = {
+            292 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = fate_of_yeman_sau
+        icon = GFX_goal_generic_territory_or_war
+        x = 20
+        y = 3
+        cost = 5
+        prerequisite = { focus = expand_beyond_the_provinces_sau }
+        completion_reward = {
+            YEM = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.4
+            		days = 2
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = fate_of_oman_sau
+        icon = GFX_goal_generic_territory_or_war
+        x = 22
+        y = 3
+        cost = 5
+        prerequisite = { focus = expand_beyond_the_provinces_sau }
+        completion_reward = {
+            OMA = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.3
+            		days = 1
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = request_arabian_holdings_sau
+        icon = GFX_focus_GER_align_middle_east
+        x = 24
+        y = 3
+        cost = 5
+        prerequisite = { focus = expand_beyond_the_provinces_sau }
+        bypass_if_unavailable = yes
+        available = {
+            ENG = {
+            	owns_state = 659
+            	owns_state = 658
+            	owns_state = 765
+            	owns_state = 1014
+            	owns_state = 906
+            }
+        }
+        completion_reward = {
+            add_manpower = 50000
+            ENG = {
+                country_event = {
+                    id = demand_uk_colonies_arabia.1
+                    days = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = defy_ibn_saud_sau
+        icon = GFX_focus_generic_communism_anti_fascism
+        x = 30
+        y = 3
+        cost = 5
+        prerequisite = { focus = home_of_the_revolution_sau focus = soviet_militaristic_cooperation_sau }
+        completion_reward = {
+            remove_ideas = communist_dissent_sau
+            set_politics = {
+            	ruling_party = communism
+            	elections_allowed = no
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = join_the_comintern_sau
+        icon = GFX_focus_generic_join_comintern
+        x = 32
+        y = 3
+        cost = 3
+        prerequisite = { focus = soviet_militaristic_cooperation_sau }
+        available = {
+            SOV = {
+                is_in_faction = yes
+            }
+        }
+        completion_reward = {
+            SOV = {
+            add_political_power = 50
+                country_event = {
+                    id = saudi_arabia_new_tree.6
+                    		days = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = liberation_oversea_army_sau
+        icon = GFX_focus_generic_invite_republican_spanish_exiles
+        x = 34
+        y = 3
+        cost = 5
+        prerequisite = { focus = soviet_militaristic_cooperation_sau }
+        completion_reward = {
+            set_rule = { can_send_volunteers = yes }
+            add_ideas = volunteer_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = reform_the_government_sau
+        icon = GFX_focus_SIA_a_modern_economy
+        x = 42
+        y = 3
+        cost = 5
+        prerequisite = { focus = assume_emergency_authority_sau }
+        completion_reward = {
+            remove_ideas = dependant_paper_reform_sau
+            add_timed_idea = {
+                idea = reform_government_sau
+                days = 730
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = militaristic_scientific_breakthrough_sau_1
+        icon = GFX_focus_generic_military_academy
+        x = 44
+        y = 3
+        cost = 5
+        prerequisite = { focus = advanced_militaristic_development_sau }
+        completion_reward = {
+            			add_breakthrough_progress = {
+            				specialization = specialization_air
+            				value = 0.5
+            			}
+            			add_breakthrough_progress = {
+            				specialization = specialization_land
+            				value = 0.5
+            			}
+            add_ideas = militaristic_scientific_breakthrough_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = modernise_the_maijis_ash_shura_sau
+        icon = GFX_focus_RAJ_peacock_throne_for_the_modern_age
+        x = 50
+        y = 3
+        cost = 5
+        prerequisite = { focus = shadow_of_ibn_saud_sau focus = arabia_con_monarchy_sau }
+        completion_reward = {
+            remove_ideas = dependant_paper_reform_sau
+            add_ideas = majlis_ash_shura_reform_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = royal_acadamies_sau
+        icon = GFX_focus_FIN_expand_air_force_academy
+        x = 52
+        y = 3
+        cost = 5
+        prerequisite = { focus = arabia_con_monarchy_sau }
+        completion_reward = {
+            every_army_leader = {
+                add_planning = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = embrace_free_enterprise_sau
+        icon = GFX_goal_saudi_arabia_new_tree_embrace_free_enterprise_sau
+        x = 54
+        y = 3
+        cost = 5
+        prerequisite = { focus = arabia_con_monarchy_sau focus = shadow_of_ibn_saud_sau }
+        completion_reward = {
+            add_ideas = volunteer_only
+            add_ideas = civilian_economy
+            add_ideas = liberal_eco_sau
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_120
+        icon = GFX_focus_ETH_sway_the_warlords
+        x = 56
+        y = 3
+        cost = 5
+        prerequisite = { focus = shadow_of_ibn_saud_sau }
+        available = {
+            has_war = yes
+        }
+        completion_reward = {
+            remove_ideas = ibn_saud_shadow_sau
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = south_east_arabian_unification_sau
+        icon = GFX_focus_generic_world_peace
+        x = 58
+        y = 3
+        cost = 5
+        prerequisite = { focus = shadow_of_ibn_saud_sau focus = arabia_con_monarchy_sau }
+        available = {
+            NOT = { 	has_idea = unification_sau}
+        }
+        completion_reward = {
+            add_timed_idea = {
+                    idea = unification_sau
+                    days = 365
+                }
+            OMA = {
+                country_event = {
+                    id = saudi_arabia_new_tree.5
+                    days = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = south_western_arabian_unification_sau
+        icon = GFX_focus_generic_world_peace
+        x = 60
+        y = 3
+        cost = 5
+        prerequisite = { focus = shadow_of_ibn_saud_sau focus = arabia_con_monarchy_sau }
+        available = {
+            NOT = { 	has_idea = unification_sau}
+        }
+        completion_reward = {
+            add_timed_idea = {
+                    idea = unification_sau
+                    days = 365
+                }
+            YEM = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = universal_sufferage_sau_1
+        icon = GFX_focus_generic_vote
+        x = 62
+        y = 3
+        cost = 5
+        prerequisite = { focus = shadow_of_ibn_saud_sau focus = arabia_con_monarchy_sau }
+        completion_reward = {
+            add_ideas = universal_sufferage_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = tribal_military_service_sau
+        icon = GFX_focus_BEL_the_lost_tribe
+        x = 65
+        y = 3
+        cost = 5
+        prerequisite = { focus = line_infantary_sau }
+        completion_reward = {
+            add_ideas = tribal_military_service
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = desert_logisitics_sau
+        icon = GFX_focus_PER_desert_training
+        x = 67
+        y = 3
+        cost = 5
+        prerequisite = { focus = line_infantary_sau }
+        completion_reward = {
+            add_ideas = desert_supply_sau
+            858 = {
+            	add_building_construction = {
+            		type = supply_node
+            		level = 1
+            		province = {
+            			id = 5006
+            		}
+            		instant_build = yes
+            	}
+            }
+            854 = {
+            	add_building_construction = {
+            		type = supply_node
+            		level = 1
+            		province = {
+            			id = 4974
+            		}
+            		instant_build = yes
+            	}
+            }
+            build_railway = {
+            	level = 2
+            	start_province = 12727
+            	target_province = 5006
+            }
+            build_railway = {
+            	level = 2
+            	start_province = 12727
+            	target_province = 4974
+            }
+            build_railway = {
+            	level = 2
+            	start_province = 12727
+            	target_province = 12758
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = great_war_tactics_sau
+        icon = GFX_focus_INS_knil_engineers
+        x = 69
+        y = 3
+        cost = 5
+        prerequisite = { focus = line_infantary_sau }
+        completion_reward = {
+            add_ideas = trench_warfare_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = naval_research_sau
+        icon = GFX_focus_NORDIC_dem_navy
+        x = 71
+        y = 3
+        cost = 5
+        prerequisite = { focus = expanding_the_red_sea_ports_sau }
+        completion_reward = {
+            add_tech_bonus = {
+                bonus = 0.5
+                uses = 4
+                category = naval_equipment
+            }
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = comercial_fishing_sau
+        icon = GFX_goal_continuous_naval_production
+        x = 73
+        y = 3
+        cost = 5
+        prerequisite = { focus = expanding_the_red_sea_ports_sau }
+        completion_reward = {
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+            679 = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+                create_equipment_variant = {
+                    name = "Saudi Destroyer"
+                    type = ship_hull_light_1
+                    allow_without_tech = yes
+                }
+                create_ship = {
+                    type = ship_hull_light_1
+                    equipment_variant = "Saudi Destroyer"
+                    amount = 1
+                }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = follow_the_art_of_the_royal_navy_sau
+        icon = GFX_focus_PHI_the_concrete_battleship
+        x = 75
+        y = 3
+        cost = 5
+        prerequisite = { focus = expanding_the_red_sea_ports_sau }
+        completion_reward = {
+                add_equipment_to_stockpile = {
+                    type = convoy
+                    amount = 50
+                }
+            add_ideas = britishConvoying
+            855 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = kickstart_the_military_industry_sau
+        icon = GFX_focus_generic_military_industry
+        x = 78
+        y = 3
+        cost = 5
+        prerequisite = { focus = military_research_sau }
+        available = {
+            num_of_civilian_factories > 4
+        }
+        completion_reward = {
+                add_timed_idea = {
+                    idea = industrial_capacity_maximised_sau
+                    days = 100
+                }
+            855 = {
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = special_force_expansion
+        icon = GFX_goal_generic_special_forces
+        x = 80
+        y = 3
+        cost = 5
+        prerequisite = { focus = military_research_sau }
+        completion_reward = {
+            add_potential_special_forces_tree = yes
+            add_ideas = special_forces_expansion_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_146
+        icon = GFX_focus_generic_railroad
+        x = 82
+        y = 3
+        cost = 5
+        prerequisite = { focus = adapt_to_modern_warfare_sau }
+        completion_reward = {
+            SAU = {
+            	mio:SAU_train = {
+            		add_mio_funds = 1500
+            	}
+            }
+            add_equipment_to_stockpile = {
+            	type = train_equipment
+            	amount = 50
+            }
+            add_equipment_to_stockpile = {
+            	type = motorized_equipment
+            	amount = 100
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_147
+        icon = GFX_focus_generic_mechanized
+        x = 84
+        y = 3
+        cost = 5
+        prerequisite = { focus = adapt_to_modern_warfare_sau }
+        completion_reward = {
+            add_tech_bonus = {
+                bonus = 1.0
+                ahead_reduction = 1
+                uses = 1
+                category = motorized_equipment
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_139
+        icon = GFX_focus_PER_raf_planes
+        x = 86
+        y = 3
+        cost = 5
+        prerequisite = { focus = adapt_to_modern_warfare_sau }
+        completion_reward = {
+            SAU = {
+            	mio:SAU_cas = {
+            		add_mio_funds = 750
+            	}
+            }
+            SAU = {
+            	mio:SAU_fighter = {
+            		add_mio_funds = 750
+            	}
+            }
+            air_experience = 50
+            add_tech_bonus = {
+            	bonus = 0.25
+            	uses = 4
+            	category = air_equipment
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_135
+        icon = GFX_goal_generic_army_artillery
+        x = 88
+        y = 3
+        cost = 5
+        prerequisite = { focus = adapt_to_modern_warfare_sau }
+        completion_reward = {
+            add_tech_bonus = {
+            	bonus = 1.0
+            	ahead_reduction = 1
+            	uses = 1
+            	category = artillery
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = german_investment_sau
+        icon = GFX_focus_GER_appease_the_wehrmacht
+        x = -8
+        y = 4
+        cost = 5
+        prerequisite = { focus = dammam_well_sau }
+        mutually_exclusive = { focus = socal_investments_sau }
+        mutually_exclusive = { focus = soviet_investment_sau }
+        mutually_exclusive = { focus = nationalise_oil_sau }
+        available = {
+            GER = {
+                has_opinion = {
+                    target = SAU
+                    value > 80
+                }
+            }
+        }
+        completion_reward = {
+            add_ideas = 		germanic_economy
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 5
+                }
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.1
+            }
+            64 = {
+            	add_resource = {
+            		type = oil
+            		amount = 5
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = socal_investments_sau
+        icon = GFX_focus_generic_american_investments
+        x = -6
+        y = 4
+        cost = 5
+        prerequisite = { focus = dammam_well_sau }
+        mutually_exclusive = { focus = nationalise_oil_sau }
+        mutually_exclusive = { focus = german_investment_sau }
+        mutually_exclusive = { focus = soviet_investment_sau }
+        available = {
+            USA = {
+            	has_opinion = {
+            		target = SAU
+            		value > 50
+            	}
+            }
+        }
+        completion_reward = {
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 8
+                }
+            }
+            859 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 4
+                    instant_build = yes
+                }
+            }
+            add_tech_bonus = {
+                bonus = 1
+                uses = 1
+                category = excavation_tech
+            }
+            add_ideas = socal_investment_sau
+            361 = {
+            	add_resource = {
+            		type = oil
+            		amount = 5
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = soviet_investment_sau
+        icon = GFX_focus_chi_mission_to_the_soviet_union
+        x = -4
+        y = 4
+        cost = 5
+        prerequisite = { focus = dammam_well_sau }
+        mutually_exclusive = { focus = nationalise_oil_sau }
+        mutually_exclusive = { focus = socal_investments_sau }
+        mutually_exclusive = { focus = german_investment_sau }
+        available = {
+            SOV = {
+            	has_opinion = {
+            		target = SAU
+            		value > 80
+            	}
+            }
+        }
+        completion_reward = {
+            add_ideas = soyuznefte_export
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 5
+                }
+            }
+            add_popularity = {
+                ideology = communism
+                popularity = 0.05
+            }
+            219 = {
+            	add_resource = {
+            		type = oil
+            		amount = 5
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = nationalise_oil_sau
+        icon = GFX_goal_generic_oil_refinery
+        x = -2
+        y = 4
+        cost = 5
+        prerequisite = { focus = dammam_well_sau }
+        mutually_exclusive = { focus = socal_investments_sau }
+        mutually_exclusive = { focus = german_investment_sau }
+        mutually_exclusive = { focus = soviet_investment_sau }
+        completion_reward = {
+            add_ideas = closed_oil_exports_sau
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 3
+                }
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.05
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = forced_industrial_sau
+        icon = GFX_focus_generic_industrial_experts
+        x = 0
+        y = 4
+        cost = 5
+        prerequisite = { focus = inddustrial_effort_sau }
+        completion_reward = {
+            add_stability = -0.1
+            add_ideas = industrial_sau
+            remove_ideas = Subsidise_industry_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = employment_opporunity_for_ex_slaves_sau
+        icon = GFX_focus_JAP_implement_army_reforms
+        x = 7
+        y = 4
+        cost = 5
+        prerequisite = { focus = abolish_slavery_sau }
+        completion_reward = {
+            add_ideas = slave_in_army_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = comp_slave_owner_sau
+        icon = GFX_focus_ITA_workers_unions
+        x = 9
+        y = 4
+        cost = 5
+        prerequisite = { focus = abolish_slavery_sau }
+        completion_reward = {
+            add_stability = 0.25
+            add_timed_idea = {
+                idea = slavery_comp
+                days = 365
+            }
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = innovative_generation_sau
+        icon = GFX_focus_SWE_institute_of_technology
+        x = 11
+        y = 4
+        cost = 5
+        prerequisite = { focus = abolish_slavery_sau }
+        completion_reward = {
+            add_ideas = innovative_generation
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = protect_the_holy_city_sau
+        icon = GFX_focus_AFG_savior_of_the_holy_lands
+        x = 15
+        y = 4
+        cost = 10
+        prerequisite = { focus = develop_najd_kingdom_sau focus = develop_hejaz_kingdom_sau focus = develop_the_hormuz_kingdom }
+        completion_reward = {
+            add_ideas = defender_of_faith_sau
+            856 = {
+            	add_building_construction = {
+            		type = bunker
+            		level = 5
+            		province = {
+            			id = 5037
+            		}
+            		instant_build = yes
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = proclaim_the_caliphate_sau
+        icon = GFX_focus_IRQ_a_new_caliph
+        x = 22
+        y = 4
+        cost = 10
+        prerequisite = { focus = request_arabian_holdings_sau }
+        prerequisite = { focus = fate_of_yeman_sau }
+        prerequisite = { focus = fate_of_oman_sau }
+        available = {
+            owns_state = 293
+            owns_state = 992
+            owns_state = 659
+            owns_state = 1016
+            owns_state = 294
+            owns_state = 1015
+            owns_state = 1013
+            owns_state = 658
+            owns_state = 765
+            owns_state = 1014
+        }
+        completion_reward = {
+            set_cosmetic_tag = SAU_cosmetic
+            add_ideas = ummayad_sau
+            293 = {
+                add_core_of = SAU
+            }
+            992 = {
+                add_core_of = SAU
+            }
+            659 = {
+                add_core_of = SAU
+            }
+            1016 = {
+                add_core_of = SAU
+            }
+            294 = {
+                add_core_of = SAU
+            }
+            1015 = {
+                add_core_of = SAU
+            }
+            1013 = {
+                add_core_of = SAU
+            }
+            658 = {
+                add_core_of = SAU
+            }
+            765 = {
+                add_core_of = SAU
+            }
+            1014 = {
+                add_core_of = SAU
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = workers_empowerment_sau
+        icon = GFX_focus_generic_workers_and_farmers_rise
+        x = 28
+        y = 4
+        cost = 5
+        prerequisite = { focus = defy_ibn_saud_sau }
+        completion_reward = {
+            SAU = {
+            	division_template = {
+            		name = "Camel Division"
+            		regiments = {
+            			camelry = { x = 0 y = 0 }
+            			camelry = { x = 0 y = 1 }
+            			camelry = { x = 0 y = 2 }
+            			camelry = { x = 1 y = 0 }
+            			camelry = { x = 1 y = 1 }
+            			camelry = { x = 1 y = 2 }
+            		}
+            	}
+            }
+            SAU = {
+            	capital_scope = {
+            		create_unit = {
+            			division = "name = \"Camel Division\" division_template = \"Camel Division\""
+            			owner = SAU
+            			count = 8
+            		}
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = new_saudi_arabia_sau
+        icon = GFX_focus_AFG_integrate_tajik_and_uzbek_republics
+        x = 30
+        y = 4
+        cost = 5
+        prerequisite = { focus = defy_ibn_saud_sau }
+        completion_reward = {
+            remove_ideas = dependant_paper_reform_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = study_civil_conflicts_sau
+        icon = GFX_focus_DEN_civilian_preparations
+        x = 34
+        y = 4
+        cost = 10
+        prerequisite = { focus = liberation_oversea_army_sau }
+        completion_reward = {
+            set_technology = {
+                railway_gun = 1
+            }
+            set_technology = {
+                militia_tech = 1
+            }
+            create_railway_gun = {
+                equipment = railway_gun_equipment_1
+                name = "Saudi Railway Gun"
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = agency_expansion_sau
+        icon = GFX_focus_generic_secret_service_agency
+        x = 38
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        completion_reward = {
+            add_ideas = agency_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = rewview_our_place_in_the_world_sau
+        icon = GFX_focus_POL_support_global_falangism
+        x = 40
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        completion_reward = {
+            add_war_support = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = laissez_faire_sau
+        icon = GFX_goal_generic_consumer_goods
+        x = 42
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        mutually_exclusive = { focus = protectionism_sau }
+        completion_reward = {
+            add_political_power = -80
+            add_ideas = free_trade
+            854 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = protectionism_sau
+        icon = GFX_focus_GER_autarky_ambitions
+        x = 44
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        mutually_exclusive = { focus = laissez_faire_sau }
+        completion_reward = {
+            add_political_power = -80
+            add_ideas = autarkic_economy
+            854 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = rally_the_arab_people_sau
+        icon = GFX_focus_generic_befriend_saudi_arabia
+        x = 46
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        completion_reward = {
+            add_ideas = rally_arab_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = traditional_families_sau
+        icon = GFX_focus_AUS_womens_education_initiative
+        x = 48
+        y = 4
+        cost = 5
+        prerequisite = { focus = reform_the_government_sau }
+        completion_reward = {
+            add_ideas = traditional_family_sau
+            add_stability = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = freedom_of_the_press_sau
+        icon = GFX_focus_generic_printing_press
+        x = 50
+        y = 4
+        cost = 5
+        prerequisite = { focus = modernise_the_maijis_ash_shura_sau }
+        completion_reward = {
+            add_ideas = freeddom_of_the_press
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = dynamic_market_sau_1
+        icon = GFX_focus_PRC_establish_shorter_market_plans
+        x = 52
+        y = 4
+        cost = 5
+        prerequisite = { focus = embrace_free_enterprise_sau }
+        completion_reward = {
+            add_ideas = dynamic_market_sau
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = domestic_industry_sau
+        icon = GFX_focus_NORDIC_com_civilian
+        x = 54
+        y = 4
+        cost = 10
+        prerequisite = { focus = embrace_free_enterprise_sau }
+        completion_reward = {
+            add_ideas = civ_investment_sau
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = democratic_economy_sau
+        icon = GFX_goal_continuous_boost_freedom
+        x = 56
+        y = 4
+        cost = 5
+        prerequisite = { focus = embrace_free_enterprise_sau }
+        completion_reward = {
+            every_owned_state = {
+                add_extra_state_shared_building_slots = 2
+            }
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = unify_the_arabs_sau
+        icon = GFX_focus_generic_befriend_saudi_arabia
+        x = 58
+        y = 4
+        cost = 1
+        prerequisite = { focus = south_east_arabian_unification_sau }
+        prerequisite = { focus = south_western_arabian_unification_sau }
+        bypass_if_unavailable = yes
+        available = {
+            ENG = {
+            	owns_state = 659
+            	owns_state = 658
+            	owns_state = 765
+            	owns_state = 1014
+            	owns_state = 906
+            }
+        }
+        completion_reward = {
+            add_political_power = 40
+            ENG = {
+                country_event = {
+                    id = demand_uk_colonies_arabia.1
+                    days = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = feminist_rights_sau_1
+        icon = GFX_focus_generic_women_in_military
+        x = 62
+        y = 4
+        cost = 5
+        prerequisite = { focus = universal_sufferage_sau_1 }
+        completion_reward = {
+            add_ideas = feminist_right_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_rise_of_the_camel_sau
+        icon = GFX_focus_generic_camel_corps
+        x = 64
+        y = 4
+        cost = 5
+        prerequisite = { focus = tribal_military_service_sau focus = great_war_tactics_sau focus = desert_logisitics_sau focus = mounted_warfare_sau }
+        completion_reward = {
+            add_ideas = rise_of_the_camel_sau_2
+            679 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = destroyer_doctrine_sau_1
+        icon = GFX_focus_generic_destroyer
+        x = 71
+        y = 4
+        cost = 5
+        prerequisite = { focus = naval_research_sau }
+        completion_reward = {
+            add_ideas = destroyer_doctrine_sau
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = convoy_development_sau
+        icon = GFX_focus_INS_just_a_fisherman
+        x = 73
+        y = 4
+        cost = 5
+        prerequisite = { focus = comercial_fishing_sau }
+        completion_reward = {
+            add_ideas = british_convoy_discount
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = new_royal_fleet_sau
+        icon = GFX_goal_generic_construct_naval_dockyard
+        x = 75
+        y = 4
+        cost = 5
+        prerequisite = { focus = follow_the_art_of_the_royal_navy_sau }
+        completion_reward = {
+            679 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 2
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_171
+        icon = GFX_focus_generic_befriend_germany_democratic
+        x = 77
+        y = 4
+        cost = 5
+        prerequisite = { focus = kickstart_the_military_industry_sau }
+        mutually_exclusive = { focus = invite_british_experts_sau }
+        mutually_exclusive = { focus = sov_expert_sau }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_174 }
+        available = {
+            GER = {
+            	has_opinion = {
+            		target = SAU
+            		value > 50
+            	}
+            }
+        }
+        completion_reward = {
+            add_offsite_building = {
+                type = arms_factory
+                level = 1
+            }
+            GER = {
+                add_offsite_building = {
+                    type = arms_factory
+                    level = 1
+                }
+            }
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 8
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = sov_expert_sau
+        icon = GFX_focus_chi_mission_to_the_soviet_union
+        x = 79
+        y = 4
+        cost = 5
+        prerequisite = { focus = kickstart_the_military_industry_sau }
+        mutually_exclusive = { focus = invite_british_experts_sau }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_171 }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_174 }
+        available = {
+            SOV = {
+            	has_opinion = {
+            		target = SAU
+            		value > 50
+            	}
+            }
+        }
+        completion_reward = {
+            unlock_military_industrial_organization_tooltip = mio:SAU_sov_tank
+            add_offsite_building = {
+                type = arms_factory
+                level = 1
+            }
+            SOV = {
+                add_offsite_building = {
+                    type = arms_factory
+                    level = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_174
+        icon = GFX_goal_generic_military_sphere
+        x = 81
+        y = 4
+        cost = 5
+        prerequisite = { focus = special_force_expansion }
+        mutually_exclusive = { focus = sov_expert_sau }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_171 }
+        mutually_exclusive = { focus = invite_british_experts_sau }
+        completion_reward = {
+            set_technology = {
+            	SAU_camel_support_tech = 1
+            }
+            858 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_138
+        icon = GFX_focus_NOR_rikstanken
+        x = 84
+        y = 4
+        cost = 5
+        prerequisite = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_147 }
+        completion_reward = {
+            SAU = {
+            	mio:SAU_inf_tank = {
+            		add_mio_funds = 1500
+            	}
+            }
+            add_tech_bonus = {
+                bonus = 0.5
+                uses = 2
+                category = armor
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_144
+        icon = GFX_focus_generic_cas_aircraft
+        x = 86
+        y = 4
+        cost = 5
+        prerequisite = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_139 }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_143_2 }
+        completion_reward = {
+            add_ideas = cas_sau
+            SAU = {
+            	mio:SAU_cas = {
+            		add_mio_funds = 1500
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_143_2
+        icon = GFX_goal_generic_air_fighter
+        x = 88
+        y = 4
+        cost = 5
+        prerequisite = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_139 }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_144 }
+        completion_reward = {
+            add_ideas = fighter_sau
+            SAU = {
+            	mio:SAU_fighter = {
+            		add_mio_funds = 1500
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = abqaiq_oil_fields_sau
+        icon = GFX_focus_generic_resource_extraction
+        x = -6
+        y = 5
+        cost = 5
+        prerequisite = { focus = socal_investments_sau focus = nationalise_oil_sau focus = german_investment_sau focus = soviet_investment_sau }
+        available = {
+            date > 1940.1.1
+        }
+        completion_reward = {
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 10
+                }
+            }
+            add_tech_bonus = {
+                bonus = 1.0
+                uses = 1
+                category = excavation_tech
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = further_oil_exploitation_sau
+        icon = GFX_focus_generic_coal_mining
+        x = -4
+        y = 5
+        cost = 5
+        prerequisite = { focus = nationalise_oil_sau focus = socal_investments_sau focus = german_investment_sau focus = soviet_investment_sau }
+        available = {
+            NOT = {
+                has_idea = discovery_oily_sau
+            }
+        }
+        completion_reward = {
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 10
+                }
+            }
+            859 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 4
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = advance_oil_extraction_methods_sau
+        icon = GFX_focus_research2
+        x = -2
+        y = 5
+        cost = 5
+        prerequisite = { focus = socal_investments_sau focus = nationalise_oil_sau focus = german_investment_sau focus = soviet_investment_sau }
+        completion_reward = {
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 5
+                }
+            }
+            add_tech_bonus = {
+                bonus = 1.0
+                uses = 1
+                ahead_reduction = 2
+                category = excavation_tech
+            }
+            add_tech_bonus = {
+                bonus = 1.0
+                uses = 1
+                category = synth_resources
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = national_dev_sau
+        icon = GFX_focus_generic_industry_2
+        x = 2
+        y = 5
+        cost = 5
+        prerequisite = { focus = tabuk_dev_sau }
+        prerequisite = { focus = riyadah_development_sau }
+        prerequisite = { focus = forced_industrial_sau }
+        completion_reward = {
+            add_tech_bonus = {
+                name = industry_boost
+                bonus = 1.0
+                uses = 2
+                category = industry
+            }
+            add_timed_idea = {
+                    idea = national_scheme_sau
+                    days = 365
+                }
+            679 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = scientific_insitutes_sau
+        icon = GFX_goal_continuous_research
+        x = 11
+        y = 5
+        cost = 5
+        prerequisite = { focus = innovative_generation_sau }
+        available = {
+            NOT = { has_idea = scientific_investment_sau }
+        }
+        completion_reward = {
+            add_research_slot = 1
+            add_timed_idea = {
+                idea = scientific_investment_sau
+                days = 365
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = maintain_neutrality_sau
+        icon = GFX_goal_generic_neutrality_focus
+        x = 13
+        y = 5
+        cost = 10
+        prerequisite = { focus = protect_the_holy_city_sau }
+        completion_reward = {
+            add_ideas = neutrality_focus_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = mobilise_the_economy
+        icon = GFX_focus_CHI_planned_economy
+        x = 15
+        y = 5
+        cost = 10
+        prerequisite = { focus = protect_the_holy_city_sau }
+        available = {
+            threat > 0.3
+        }
+        completion_reward = {
+            add_ideas = war_economy
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = strengthen_administration_sau
+        icon = GFX_focus_generic_government_in_exile
+        x = 17
+        y = 5
+        cost = 10
+        prerequisite = { focus = protect_the_holy_city_sau }
+        completion_reward = {
+            add_stability = 0.2
+            add_war_support = 0.05
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = form_the_islamic_league_sau
+        icon = GFX_focus_IRQ_arab_league
+        x = 20
+        y = 5
+        cost = 5
+        prerequisite = { focus = proclaim_the_caliphate_sau }
+        completion_reward = {
+            set_rule = {
+                can_create_factions = yes
+            }
+            create_faction = "Islamic League"
+            SAU = {
+            	add_faction_goal_slot = {
+            		category = short_term
+            		value = 1
+            	}
+            	add_faction_goal_slot = {
+            		category = long_term
+            		value = 1
+            	}
+            	add_faction_initiative = 3
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = expand_the_caliphate_influence_sau
+        icon = GFX_focus_PER_islamic_solidarity
+        x = 22
+        y = 5
+        cost = 10
+        prerequisite = { focus = proclaim_the_caliphate_sau }
+        completion_reward = {
+            PAL = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            JOR = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            SYR = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            LEB = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            IRQ = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            KUW = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = unify_the_tribal_society_sau
+        icon = GFX_focus_ETH_peacekeeping_forces
+        x = 24
+        y = 5
+        cost = 5
+        prerequisite = { focus = proclaim_the_caliphate_sau }
+        completion_reward = {
+            remove_ideas = dependant_paper_reform_sau
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = workers_union_sau
+        icon = GFX_focus_generic_worker_expansion
+        x = 28
+        y = 5
+        cost = 5
+        prerequisite = { focus = new_saudi_arabia_sau }
+        available = {
+            NOT = { 	has_idea = slave_sau }  
+            NOT = { 	has_idea = slavery_legacy }  
+        }
+        completion_reward = {
+            add_ideas = work_union_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = socialist_science_sau
+        icon = GFX_focus_generic_socialist_science
+        x = 30
+        y = 5
+        cost = 5
+        prerequisite = { focus = new_saudi_arabia_sau }
+        completion_reward = {
+            add_ideas = socialist_science
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = state_owned_industries_sau
+        icon = GFX_focus_generic_stalinist_industry
+        x = 32
+        y = 5
+        cost = 5
+        prerequisite = { focus = new_saudi_arabia_sau }
+        completion_reward = {
+            add_ideas = state_controlled_eco_sau
+            855 = {
+            	add_extra_state_shared_building_slots = 1
+            	add_building_construction = {
+            		type = industrial_complex
+            		level = 1
+            		instant_build = yes
+            	}
+            	add_building_construction = {
+            		type = infrastructure
+            		level = 1
+            		instant_build = yes
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = liberate_southern_arabia_sau
+        icon = GFX_goal_generic_major_war
+        x = 34
+        y = 5
+        cost = 5
+        prerequisite = { focus = new_saudi_arabia_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = YEM
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = unite_the_fertile_crescent_sau
+        icon = GFX_focus_IRQ_arab_dominance
+        x = 36
+        y = 5
+        cost = 10
+        prerequisite = { focus = new_saudi_arabia_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = IRQ
+            	}
+            }
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = PER
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = unify_southern_arabia_sau
+        icon = GFX_focus_generic_fascist_troops
+        x = 39
+        y = 5
+        cost = 5
+        prerequisite = { focus = rewview_our_place_in_the_world_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = YEM
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = badghdad_conquests_sau
+        icon = GFX_focus_generic_attack_iraq
+        x = 41
+        y = 5
+        cost = 5
+        prerequisite = { focus = rewview_our_place_in_the_world_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = IRQ
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = fuel_the_arab_war_machine_sau
+        icon = GFX_focus_GER_kdf_wagen
+        x = 43
+        y = 5
+        cost = 5
+        prerequisite = { focus = laissez_faire_sau focus = protectionism_sau }
+        completion_reward = {
+            add_ideas = war_machine_sau
+            859 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            859 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_sword_of_arabia_sau
+        icon = GFX_focus_generic_swooping_falcon
+        x = 45
+        y = 5
+        cost = 5
+        prerequisite = { focus = rally_the_arab_people_sau }
+        completion_reward = {
+            add_ideas = sword_of_arabia_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = lucrative_subsdies_sau
+        icon = GFX_focus_GER_subsidize_hoesch_benzin
+        x = 47
+        y = 5
+        cost = 5
+        prerequisite = { focus = rally_the_arab_people_sau }
+        completion_reward = {
+            add_timed_idea = {
+                idea = lucrative_sub
+                days = 365
+            }
+            854 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = market_power_sau_1
+        icon = GFX_focus_generic_arms_trade
+        x = 52
+        y = 5
+        cost = 5
+        prerequisite = { focus = dynamic_market_sau_1 }
+        completion_reward = {
+            add_ideas = market_power_sau
+            679 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = capitalism_in_arabia_sau
+        icon = GFX_goal_generic_consumer_goods
+        x = 54
+        y = 5
+        cost = 5
+        prerequisite = { focus = domestic_industry_sau }
+        prerequisite = { focus = dynamic_market_sau_1 }
+        prerequisite = { focus = democratic_economy_sau }
+        completion_reward = {
+            add_ideas = capitalism_sau
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = naval_hegemon_sau
+        icon = GFX_goal_generic_navy_anti_submarine
+        x = 73
+        y = 5
+        cost = 10
+        prerequisite = { focus = new_royal_fleet_sau focus = convoy_development_sau focus = destroyer_doctrine_sau_1 }
+        completion_reward = {
+            add_ideas = naval_hegemon
+            856 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 3
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 3
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = invite_british_experts_sau
+        icon = GFX_focus_generic_british_trade
+        x = 75
+        y = 5
+        cost = 5
+        prerequisite = { focus = new_royal_fleet_sau }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_171 }
+        mutually_exclusive = { focus = sov_expert_sau }
+        mutually_exclusive = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_174 }
+        available = {
+            ENG = {
+            	has_opinion = {
+            		target = SAU
+            		value > 50
+            	}
+            }
+        }
+        completion_reward = {
+            add_offsite_building = {
+                type = dockyard
+                level = 3
+            }
+            ENG = {
+                add_offsite_building = {
+                    type = industrial_complex
+                    level = 1
+                }
+            }
+            ENG = {
+                add_offsite_building = {
+                    type = arms_factory
+                    level = 1
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_145
+        icon = GFX_focus_SOV_merge_plants
+        x = 83
+        y = 5
+        cost = 5
+        prerequisite = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_144 focus = saudi_arabia_new_tree_SAU_focus_tree_focus_143_2 focus = saudi_arabia_new_tree_SAU_focus_tree_focus_138 focus = saudi_arabia_new_tree_SAU_focus_tree_focus_146 }
+        completion_reward = {
+            add_ideas = militaristic_sector_merged_sau
+            858 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            every_military_industrial_organization = {
+            	add_mio_funds = 1500
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = national_oil_development_sau
+        icon = GFX_focus_PER_national_bank
+        x = -2
+        y = 6
+        cost = 5
+        prerequisite = { focus = further_oil_exploitation_sau focus = advance_oil_extraction_methods_sau }
+        completion_reward = {
+            add_ideas = oil_development_sau
+            859 = {
+                add_resource = {
+                    type = oil
+                    amount = 5
+                }
+            }
+            859 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = arms_industry_sau
+        icon = GFX_focus_generic_military_industry
+        x = 0
+        y = 6
+        cost = 5
+        prerequisite = { focus = national_dev_sau }
+        completion_reward = {
+            add_ideas = arm_industry_sau
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = national_housing_sau
+        icon = GFX_focus_generic_low_cost_housing
+        x = 2
+        y = 6
+        cost = 5
+        prerequisite = { focus = national_dev_sau }
+        completion_reward = {
+            every_owned_state = {
+                add_extra_state_shared_building_slots = 2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = research_scheme_sau
+        icon = GFX_focus_research
+        x = 4
+        y = 6
+        cost = 5
+        prerequisite = { focus = national_dev_sau }
+        completion_reward = {
+            add_research_slot = 1
+            add_tech_bonus = {
+                name = electronic_boost
+                bonus = 0.5
+                uses = 1
+                category = Electronics
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = pilgrim_accomodation_sau
+        icon = GFX_focus_SWE_hygienic_housing
+        x = 6
+        y = 6
+        cost = 5
+        prerequisite = { focus = promote_pilgramage_income_sau }
+        available = {
+            NOT = {
+                has_idea = recovery_great_depression_sau
+            }
+        }
+        completion_reward = {
+            add_political_power = 150
+            856 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = armed_neutrality_sau
+        icon = GFX_focus_SWI_neutrality_on_the_move
+        x = 13
+        y = 6
+        cost = 10
+        prerequisite = { focus = maintain_neutrality_sau }
+        completion_reward = {
+            add_ideas = armed_neutral_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_end_is_near_sau
+        icon = GFX_focus_AFG_quami
+        x = 15
+        y = 6
+        cost = 10
+        prerequisite = { focus = mobilise_the_economy }
+        available = {
+            OR = {
+            	threat > 0.80
+            	surrender_progress > 0.35
+            }
+        }
+        completion_reward = {
+            add_ideas = tot_economic_mobilisation
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = expand_the_sharia_courts
+        icon = GFX_focus_generic_court
+        x = 17
+        y = 6
+        cost = 10
+        prerequisite = { focus = strengthen_administration_sau }
+        completion_reward = {
+            add_political_power = 150
+            add_ideas = sharia_court_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = islamic_development_sau_1
+        icon = GFX_goal_continuous_non_factory_construct
+        x = 20
+        y = 6
+        cost = 5
+        prerequisite = { focus = form_the_islamic_league_sau }
+        available = {
+            is_faction_leader = yes
+        }
+        completion_reward = {
+            SAU = {
+            	every_faction_member = {
+            		add_ideas = islamic_development_sau
+            	}
+            	add_ideas = islamic_development_sau
+            }
+            292 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = bring_the_far_east_back_into_the_fold
+        icon = GFX_focus_PER_proclaim_greater_iran
+        x = 22
+        y = 6
+        cost = 5
+        prerequisite = { focus = expand_the_caliphate_influence_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = { type = annex_everything target = PER }
+            	create_wargoal = { type = annex_everything target = TUR }
+            	create_wargoal = { type = annex_everything target = AFG }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = north_african_question_sau
+        icon = GFX_focus_generic_africa_liberation
+        x = 24
+        y = 6
+        cost = 5
+        prerequisite = { focus = expand_the_caliphate_influence_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = { type = annex_everything target =FRA }
+            	create_wargoal = { type = annex_everything target = ENG }
+            	create_wargoal = { type = annex_everything target = ITA }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = workers_army_sau
+        icon = GFX_focus_chi_army_reform
+        x = 26
+        y = 6
+        cost = 5
+        prerequisite = { focus = workers_union_sau }
+        completion_reward = {
+            add_ideas = health_care_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = rebuild_the_heart_of_communism_sau
+        icon = GFX_goal_generic_soviet_construction
+        x = 28
+        y = 6
+        cost = 10
+        prerequisite = { focus = workers_union_sau }
+        completion_reward = {
+            add_ideas = heart_of_communism
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = decentralised_development_sau
+        icon = GFX_focus_focus_fra_liberte_egalite_solidarite
+        x = 30
+        y = 6
+        cost = 5
+        prerequisite = { focus = state_owned_industries_sau }
+        mutually_exclusive = { focus = central_development_sau }
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.15
+            add_popularity = {
+                ideology = communism
+                popularity = 0.2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = central_development_sau
+        icon = GFX_focus_generic_central_planning
+        x = 32
+        y = 6
+        cost = 5
+        prerequisite = { focus = state_owned_industries_sau }
+        mutually_exclusive = { focus = decentralised_development_sau }
+        completion_reward = {
+            292 = {
+            	add_extra_state_shared_building_slots = 1
+            	add_building_construction = {
+            		type = arms_factory
+            		level = 1
+            		instant_build = yes
+            }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_kuwait_issue_sau
+        icon = GFX_focus_AFG_revive_the_1923_constitution
+        x = 34
+        y = 6
+        cost = 5
+        prerequisite = { focus = liberate_southern_arabia_sau focus = unite_the_fertile_crescent_sau }
+        completion_reward = {
+            KUW = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = integrate_the_fertile_crescent_sau
+        icon = GFX_focus_PER_reinforce_iranian_identity
+        x = 36
+        y = 6
+        cost = 5
+        prerequisite = { focus = unite_the_fertile_crescent_sau }
+        completion_reward = {
+            IRQ = {
+            	every_core_state = {
+            		add_core_of = SAU
+            	}
+            }
+            PER = {
+            	every_core_state = {
+            		add_core_of = SAU
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_imperalist_situation_sau
+        icon = GFX_focus_IRQ_reach_out_to_jordan
+        x = 38
+        y = 6
+        cost = 5
+        prerequisite = { focus = unify_southern_arabia_sau }
+        available = {
+            NOT = {
+            	has_war_with = JOR
+            }
+            NOT = {
+            	has_war_with = OMA
+            }
+            NOT = {
+            	has_war_with = KUW
+            }
+        }
+        completion_reward = {
+            JOR = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            KUW = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+            OMA = {
+            	country_event = {
+            		id = saudi_arabia_new_tree.5
+            		days = 1
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = greater_arabia_sau
+        icon = GFX_focus_generic_desert_training
+        x = 40
+        y = 6
+        cost = 5
+        prerequisite = { focus = badghdad_conquests_sau }
+        prerequisite = { focus = unify_southern_arabia_sau }
+        completion_reward = {
+            YEM = {
+            	every_core_state = {
+            		add_core_of = SAU
+            	}
+            }
+            IRQ = {
+            	every_core_state = {
+            		add_core_of = SAU
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_92
+        icon = GFX_focus_PER_secure_iraq
+        x = 42
+        y = 6
+        cost = 5
+        prerequisite = { focus = badghdad_conquests_sau }
+        available = {
+            controls_state = 291
+        }
+        completion_reward = {
+            add_stability = -0.15
+            291 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = religious_freedoms_sau
+        icon = GFX_focus_RAJ_sikh_religious_guarantees
+        x = 50
+        y = 6
+        cost = 5
+        prerequisite = { focus = freedom_of_the_press_sau }
+        completion_reward = {
+            add_ideas = multicultural_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = commercial_nuclear_development_sau
+        icon = GFX_focus_generic_nuclear_development
+        x = 52
+        y = 6
+        cost = 5
+        prerequisite = { focus = capitalism_in_arabia_sau }
+        completion_reward = {
+            856 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            add_tech_bonus = {
+                bonus = 0.5
+                uses = 1
+                ahead_reduction = 1
+                category = nuclear
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = global_militaristic_economy_sau
+        icon = GFX_focus_AUS_raid_military_storages
+        x = 54
+        y = 6
+        cost = 10
+        prerequisite = { focus = capitalism_in_arabia_sau }
+        mutually_exclusive = { focus = global_civilian_economy_sau }
+        available = {
+            AND = {
+            	has_idea = industrial_sau
+            	NOT = {
+            		OR = {
+            			has_idea = recovery_great_depression_sau
+            			has_idea = great_depression_sau
+            		}
+            	}
+            }
+        }
+        completion_reward = {
+            remove_ideas = civ_investment_sau
+            add_ideas = military_eco_sau
+            292 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = global_civilian_economy_sau
+        icon = GFX_focus_generic_industry_3
+        x = 56
+        y = 6
+        cost = 10
+        prerequisite = { focus = capitalism_in_arabia_sau }
+        mutually_exclusive = { focus = global_militaristic_economy_sau }
+        available = {
+            AND = {
+            	has_idea = industrial_sau
+            	NOT = {
+            		OR = {
+            			has_idea = recovery_great_depression_sau
+            			has_idea = great_depression_sau
+            		}
+            	}
+            }
+        }
+        completion_reward = {
+            add_ideas = civ_global_eco_sau
+            292 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = saudi_arabia_new_tree_SAU_focus_tree_focus_155
+        icon = GFX_focus_PER_increase_oil_sales
+        x = -2
+        y = 7
+        cost = 5
+        prerequisite = { focus = national_oil_development_sau }
+        available = {
+            has_resources_in_collection = {
+            	collection = collection:country_and_all_subjects
+            	resource = oil
+            	amount > 149
+            	extracted = yes
+            }
+        }
+        completion_reward = {
+            add_ideas = oil_dominated_economy_sau
+            859 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = rise_of_camel_sau
+        icon = GFX_focus_AFG_a_modern_economy
+        x = 2
+        y = 7
+        cost = 5
+        prerequisite = { focus = national_oil_development_sau focus = pilgrim_accomodation_sau focus = research_scheme_sau focus = arms_industry_sau focus = national_housing_sau }
+        completion_reward = {
+            add_ideas = rise_of_the_camel_sau
+            857 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    focus = {
+        id = united_kingdom_sau_1
+        icon = GFX_goal_generic_political_pressure
+        x = 15
+        y = 7
+        cost = 10
+        prerequisite = { focus = armed_neutrality_sau }
+        prerequisite = { focus = expand_the_sharia_courts }
+        completion_reward = {
+            add_ideas = united_kingdom_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_red_menace
+        icon = GFX_focus_SOV_socialism_in_one_country
+        x = 20
+        y = 7
+        cost = 5
+        prerequisite = { focus = bring_the_far_east_back_into_the_fold }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = { type = annex_everything target =SOV }
+            }
+            every_owned_state = {
+                add_building_construction = {
+                    type = bunker
+                    level = 3
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border_country = SOV
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = liberation_of_hispania_sau
+        icon = GFX_focus_focus_fra_intervention_spain
+        x = 24
+        y = 7
+        cost = 5
+        prerequisite = { focus = north_african_question_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = { type = annex_everything target = SPA }
+            	create_wargoal = { type = annex_everything target = SPB }
+            	create_wargoal = { type = annex_everything target = SPC }
+            	create_wargoal = { type = annex_everything target = SPR }
+            	create_wargoal = { type = annex_everything target = POR}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = develop_kuwait_sau
+        icon = GFX_goal_generic_construct_naval_dockyard
+        x = 34
+        y = 7
+        cost = 5
+        prerequisite = { focus = the_kuwait_issue_sau }
+        available = {
+            controls_state = 656
+        }
+        completion_reward = {
+            656 = {
+                add_building_construction = {
+                    type = dockyard
+                    level = 2
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            656 = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+                add_extra_state_shared_building_slots = 1
+            }
+            656 = {
+            	add_core_of = SAU
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = unite_the_fertile_crescent_sa
+        icon = GFX_focus_generic_hydroelectric_energy
+        x = 36
+        y = 7
+        cost = 5
+        prerequisite = { focus = integrate_the_fertile_crescent_sau }
+        available = {
+            controls_state = 413
+            controls_state = 1011
+            controls_state = 291
+        }
+        completion_reward = {
+            291 = {
+            	add_extra_state_shared_building_slots = 3
+            	add_building_construction = {
+            		type = industrial_complex
+            		level = 2
+            		instant_build = yes
+            	}
+            	add_building_construction = {
+            		type = dam
+            		level = 1
+            		instant_build = yes
+            		province = {
+            			id = 2097
+            		}
+            	}
+            }
+            1011 = {
+            	add_extra_state_shared_building_slots = 3
+            	add_building_construction = {
+            		type = industrial_complex
+            		level = 2
+            		instant_build = yes
+            	}
+            	add_building_construction = {
+            		type = dam
+            		level = 1
+            		instant_build = yes
+            		province = {
+            			id = 2089
+            		}
+            	}
+            }
+            413 = {
+            	add_extra_state_shared_building_slots = 2
+            	add_building_construction = {
+            		type = industrial_complex
+            		level = 1
+            		instant_build = yes
+            	}
+            	add_building_construction = {
+            		type = dam
+            		level = 1
+            		instant_build = yes
+            		province = {
+            			id = 7953
+            		}
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = anti_imperlism_sau
+        icon = GFX_focus_eng_imperial_federation
+        x = 38
+        y = 7
+        cost = 5
+        prerequisite = { focus = the_imperalist_situation_sau }
+        completion_reward = {
+            SAU = {
+                create_wargoal = {
+                    type = annex_everything
+                    target = JOR
+                }
+            }
+            SAU = {
+                create_wargoal = {
+                    type = annex_everything
+                    target = SYR
+                }
+            }
+            SAU = {
+                create_wargoal = {
+                    type = annex_everything
+                    target = PAL
+                }
+            }
+            SAU = {
+                create_wargoal = {
+                    type = annex_everything
+                    target = LEB
+                }
+            }
+                add_timed_idea = {
+                    idea = unifier_against_great_powers_sau
+                    days = 100
+                }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = axis_membership_sau
+        icon = GFX_focus_GER_remilitarize_the_rhineland_historical
+        x = 40
+        y = 7
+        cost = 3
+        prerequisite = { focus = greater_arabia_sau }
+        completion_reward = {
+            GER = {
+            add_political_power = 50
+                country_event = {
+                    id = saudi_arabia_new_tree.6
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = the_arab_empire_sau
+        icon = GFX_focus_IRQ_arab_league
+        x = 48
+        y = 7
+        cost = 10
+        prerequisite = { focus = greater_arabia_sau }
+        prerequisite = { focus = saudi_arabia_new_tree_SAU_focus_tree_focus_92 }
+        prerequisite = { focus = the_sword_of_arabia_sau }
+        prerequisite = { focus = lucrative_subsdies_sau }
+        prerequisite = { focus = traditional_families_sau }
+        completion_reward = {
+            set_cosmetic_tag = SAU_cosmetic4
+            add_ideas = arab_empire_sau
+            SAU = {
+                every_owned_state = {
+                    add_compliance = 10
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = modern_system_sau_1
+        icon = GFX_focus_AFG_establish_darulaman
+        x = 57
+        y = 7
+        cost = 10
+        prerequisite = { focus = global_civilian_economy_sau focus = global_militaristic_economy_sau }
+        prerequisite = { focus = religious_freedoms_sau }
+        prerequisite = { focus = unify_the_arabs_sau }
+        prerequisite = { focus = feminist_rights_sau_1 }
+        completion_reward = {
+            add_ideas = modern_system_sau
+            add_political_power = 150
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = second_islamic_golden_age
+        icon = GFX_focus_BEL_order_of_the_golden_lion
+        x = 22
+        y = 8
+        cost = 10
+        prerequisite = { focus = liberation_of_hispania_sau }
+        prerequisite = { focus = bring_the_far_east_back_into_the_fold }
+        completion_reward = {
+            SAU = {
+                every_state = {
+                    limit = {
+                        OR = {
+                            is_core_of = MOR
+                            is_core_of = ALG
+                            is_core_of = TUN
+                            is_core_of = LBA
+                            is_core_of = EGY
+                            is_core_of = TUR
+                            is_core_of = PER
+                            is_core_of = AFG
+                            is_core_of = POR
+                            is_core_of = SPA
+                            is_core_of = SPB
+                            is_core_of = SPC
+                            is_core_of = SPD
+                            is_core_of = SPR
+                        }
+                    }
+                    add_core_of = SAU
+                }
+                231 = {
+                    add_core_of = SAU
+                }
+                230 = {
+                    add_core_of = SAU
+                }
+                229 = {
+                    add_core_of = SAU
+                }
+                742 = {
+                    add_core_of = SAU
+                }
+                830 = {
+                    add_core_of = SAU
+                }
+                444 = {
+                    add_core_of = SAU
+                }
+                988 = {
+                    add_core_of = SAU
+                }
+                987 = {
+                    add_core_of = SAU
+                }
+                445 = {
+                    add_core_of = SAU
+                }
+                1012 = {
+                    add_core_of = SAU
+                }
+            SAU = {
+            	every_state = {
+            		limit = {
+            			OR = {
+            				is_core_of = KUW
+            				is_core_of = IRQ
+            				is_core_of = LEB
+            				is_core_of = SYR
+            				is_core_of = JOR
+            				is_core_of = PAL
+            			}
+            		}
+            		add_core_of = SAU
+            	}
+            }
+            add_timed_idea = {
+            	idea = muslim_golden_age_sau
+            	days = 100
+            }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = transofmration_middle_eastern_nature_sau
+        icon = GFX_focus_PRC_invite_soviet_general
+        x = 32
+        y = 8
+        cost = 10
+        prerequisite = { focus = central_development_sau focus = decentralised_development_sau }
+        prerequisite = { focus = rebuild_the_heart_of_communism_sau }
+        prerequisite = { focus = unite_the_fertile_crescent_sa }
+        completion_reward = {
+            set_cosmetic_tag = SAU_cosmetic2
+            add_ideas = middle_east_communist_sau
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = war_of_the_middle_east_sau
+        icon = GFX_focus_generic_attack_turkey
+        x = 38
+        y = 8
+        cost = 10
+        prerequisite = { focus = anti_imperlism_sau }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = TUR
+            	}
+            }
+            SAU = {
+            	create_wargoal = {
+            		type = annex_everything
+            		target = PER
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = trade_treaty_with_germany_sau
+        icon = GFX_focus_PER_donate_oil_fields
+        x = 40
+        y = 8
+        cost = 5
+        prerequisite = { focus = axis_membership_sau }
+        available = {
+            is_in_faction_with = GER
+            controls_state = 859
+        }
+        completion_reward = {
+            add_ideas = trade_ger_sau
+            add_offsite_building = {
+                type = industrial_complex
+                level = 1
+            }
+            SAU = {
+                give_resource_rights = {
+                    receiver = GER
+                    state = 859
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = a_new_silk_road_sau
+        icon = GFX_focus_RAJ_the_silk_road
+        x = 20
+        y = 9
+        cost = 5
+        prerequisite = { focus = second_islamic_golden_age }
+        completion_reward = {
+            SAU = {
+            	every_owned_state = {
+            		add_extra_state_shared_building_slots = 1
+            		add_building_construction = {
+            			type = infrastructure
+            			level = 1
+            			instant_build = yes
+            		}
+            	}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = beacon_of_science_sau
+        icon = GFX_goal_generic_scientific_exchange
+        x = 22
+        y = 9
+        cost = 10
+        prerequisite = { focus = second_islamic_golden_age }
+        available = {
+            NOT = { has_idea = scientific_investment_sau }
+        }
+        completion_reward = {
+            add_research_slot = 1
+            add_timed_idea = {
+                idea = scientific_investment_sau
+                days = 365
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = industralize_the_arab_world_sau
+        icon = GFX_focus_ARG_keep_it_in_the_party
+        x = 24
+        y = 9
+        cost = 10
+        prerequisite = { focus = second_islamic_golden_age }
+        completion_reward = {
+            add_ideas = industralise_cali_sau
+            292 = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = europeon_frontier_sau
+        icon = GFX_focus_BUL_free_balkan_states
+        x = 26
+        y = 9
+        cost = 5
+        prerequisite = { focus = second_islamic_golden_age }
+        completion_reward = {
+            SAU = {
+            	create_wargoal = { type = annex_everything target =BUL }
+            	create_wargoal = { type = annex_everything target = GRE}
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = revive_the_spice_routes_sau
+        icon = GFX_focus_generic_rubber
+        x = 20
+        y = 10
+        cost = 10
+        prerequisite = { focus = a_new_silk_road_sau }
+        completion_reward = {
+            292 = {
+                add_resource = {
+                    type = rubber
+                    amount = 10
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

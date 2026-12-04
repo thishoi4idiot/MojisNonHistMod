@@ -1,0 +1,469 @@
+characters = {
+    character_sau_1 = {
+        name = character_sau_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_1
+            }
+        }
+        advisor = {
+            slot = theorist
+            idea_token = character_sau_1
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { air_theorist }
+        }
+    }
+    character_sau_2 = {
+        name = character_sau_2
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_2
+            }
+        }
+        advisor = {
+            slot = high_command
+            idea_token = character_sau_2
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { army_infantry_2 }
+        }
+    }
+    character_sau_3 = {
+        name = character_sau_3
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_3
+            }
+        }
+        advisor = {
+            slot = high_command
+            idea_token = character_sau_3
+            cost = 125
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { army_concealment_2 }
+        }
+    }
+    character_sau_4 = {
+        name = character_sau_4
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_4
+            }
+        }
+        advisor = {
+            slot = high_command
+            idea_token = character_sau_4
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { air_close_air_support_2 }
+        }
+    }
+    character_sau_5 = {
+        name = character_sau_5
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_5
+            }
+        }
+        advisor = {
+            slot = army_chief
+            idea_token = character_sau_5
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { army_chief_planning_2 }
+        }
+    }
+    character_sau_6 = {
+        name = character_sau_6
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_6
+            }
+        }
+        advisor = {
+            slot = high_command
+            idea_token = character_sau_6
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { army_regrouping_2 }
+        }
+    }
+    character_sau_8 = {
+        name = character_sau_8
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_8
+            }
+        }
+        advisor = {
+            slot = naval_chief
+            idea_token = character_sau_8
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { navy_chief_maneuver_2 }
+        }
+    }
+    character_sau_9 = {
+        name = character_sau_9
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_9
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_9
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { GER_stakhonovite_collectivist1 }
+        }
+    }
+    character_sau_10 = {
+        name = character_sau_10
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_10
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_10
+            cost = 175
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { CZE_minister_of_public_works }
+        }
+    }
+    character_sau_11 = {
+        name = character_sau_11
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_11
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_11
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { silent_workhorse }
+        }
+    }
+    character_sau_12 = {
+        name = character_sau_12
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_12
+            }
+        }
+        advisor = {
+            slot = air_chief
+            idea_token = character_sau_12
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { air_chief_safety_2 }
+        }
+    }
+    character_sau_14 = {
+        name = character_sau_14
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_14
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_14
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { economic_organizer }
+        }
+    }
+    character_sau_15 = {
+        name = character_sau_15
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_15
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_15
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { IRQ_pan_arabist_german }
+        }
+    }
+    character_sau_16 = {
+        name = character_sau_16
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_16
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_16
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { CZE_minister_of_public_health AUS_minister_of_education }
+        }
+    }
+    character_sau_17 = {
+        name = character_sau_17
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_17
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_17
+            }
+        }
+        corps_commander = {
+            traits = { panzer_leader desert_fox commando }
+            skill = 2
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 2
+            logistics_skill = 4
+            legacy_id = -1
+        }
+    }
+    character_sau_18 = {
+        name = character_sau_18
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_18
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_18
+            cost = 100
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { CZE_minister_of_posts_and_telegraphs }
+        }
+    }
+    character_sau_19 = {
+        name = character_sau_19
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_19
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_19
+            cost = 175
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { CZE_prolific_aviator leader_of_the_agrarian_union }
+        }
+    }
+    character_sau_20 = {
+        name = character_sau_20
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_20
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_20
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { NOR_shipping_capitalist }
+        }
+    }
+    character_sau_21 = {
+        name = character_sau_21
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_21
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_21
+            cost = 150
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { red_suffragette }
+        }
+    }
+    character_sau_22 = {
+        name = character_sau_22
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_22
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = character_sau_22
+            cost = 200
+            allowed = {
+                original_tag = SAU
+            }
+            traits = { HUN_innovative_weapons_designer }
+        }
+    }
+    character_sau_23 = {
+        name = character_sau_23
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_23
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_23
+            }
+        }
+        field_marshal = {
+            traits = { panzer_leader organizer }
+            skill = 3
+            attack_skill = 5
+            defense_skill = 2
+            planning_skill = 4
+            logistics_skill = 3
+            legacy_id = -1
+        }
+    }
+    character_sau_24 = {
+        name = character_sau_24
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_24
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_24
+            }
+        }
+        corps_commander = {
+            traits = { infantry_expert unyielding_defender infantry_leader trait_engineer engineer }
+            skill = 2
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 1
+            logistics_skill = 2
+            legacy_id = -1
+        }
+    }
+    character_sau_25 = {
+        name = character_sau_25
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_25
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_25
+            }
+        }
+        field_marshal = {
+            traits = { organizer brilliant_strategist desert_fox commando infantry_expert naval_invader infantry_leader }
+            skill = 2
+            attack_skill = 2
+            defense_skill = 4
+            planning_skill = 2
+            logistics_skill = 1
+            legacy_id = -1
+        }
+    }
+    character_sau_26 = {
+        name = character_sau_26
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_26
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_26
+            }
+        }
+        corps_commander = {
+            traits = { trickster cavalry_leader }
+            skill = 4
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+            legacy_id = -1
+        }
+    }
+    character_sau_27 = {
+        name = character_sau_27
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_27
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_27
+            }
+        }
+        corps_commander = {
+            traits = { trait_mountaineer hill_fighter cavalry_leader }
+            skill = 3
+            attack_skill = 3
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+            legacy_id = -1
+        }
+    }
+    character_sau_28 = {
+        name = character_sau_28
+        portraits = {
+            civilian = {
+                large = GFX_portrait_saudi_arabia_new_tree_character_sau_28
+                small = GFX_idea_saudi_arabia_new_tree_character_sau_28
+            }
+        }
+        navy_leader = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 2
+            maneuvering_skill = 4
+            coordination_skill = 4
+            legacy_id = -1
+        }
+    }
+}

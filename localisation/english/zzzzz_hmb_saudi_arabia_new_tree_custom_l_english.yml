@@ -1,0 +1,18 @@
+﻿l_english:
+ # Add custom or override localisation here. This file is preserved when the builder exports again.
+#custom
+ tribal_military_service: "Tribal Military Service"
+ tribal_military_service_desc: "The tribes of Arabia form the backbone of our military tradition, providing manpower and maintaining the warrior traditions of the Kingdom."
+ soyuznefte_export: "Soyuznefte Soviet Industrial Concern"
+ soyuznefte_export_desc: "Increases the efficiency and profitability of oil exports."
+ closed_oil_exports_sau: "Closed Oil Exports"
+ closed_oil_exports_sau_desc: "Restricts the export of Saudi Arabia's resources."
+SAU_inf_tank: "Najd Machine Works"
+SAU_cas: "Arabian Aircraft Works"
+SAU_train: "Riyadh Locomotive Works"
+SAU_fighter: "Najd Aviation"
+SAU_sov_tank: "Mytischy Machine Building Plant"
+		germanic_economy: "Germanic Economy"
+ SAU_camel_support:0 "Camel Support"
+ SAU_camel_support_desc:0 "Specialized camel support troops trained to operate effectively in the harsh deserts of Arabia."
+#custom

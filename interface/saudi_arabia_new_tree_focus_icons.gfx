@@ -1,0 +1,70 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_goal_saudi_arabia_new_tree_new_infa_sau
+        texturefile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_new_infa_sau.dds"
+    }
+    spriteType = {
+        name = GFX_goal_saudi_arabia_new_tree_new_infa_sau_shine
+        texturefile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_new_infa_sau.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_new_infa_sau.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_new_infa_sau.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = GFX_goal_saudi_arabia_new_tree_embrace_free_enterprise_sau
+        texturefile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_embrace_free_enterprise_sau.dds"
+    }
+    spriteType = {
+        name = GFX_goal_saudi_arabia_new_tree_embrace_free_enterprise_sau_shine
+        texturefile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_embrace_free_enterprise_sau.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_embrace_free_enterprise_sau.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        animation = {
+            animationmaskfile = "gfx/interface/goals/saudi_arabia_new_tree/saudi_arabia_new_tree_embrace_free_enterprise_sau.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = 90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+}

@@ -1,0 +1,114 @@
+#custom code
+ideas = {
+	mobilization_laws = {
+		law = yes
+tribal_military_service = {
+	picture = tfv_can_conscription_crisis  
+	cost = 150
+	removal_cost = -1
+
+	visible = {
+		always = no
+	}
+
+	modifier = {
+		conscription = 0.08
+		weekly_manpower = 500
+		political_power_cost = 0.15
+		max_command_power = 25
+	}
+
+	cancel_if_invalid = no
+
+	ai_will_do = {
+		factor = 0
+	}
+}
+}
+}
+ideas = {
+	industrial_concern = {
+		designer = yes
+
+		soyuznefte_export = {
+		 picture = leningrad_polytechnical_institute
+
+			visible = {
+				always = no
+			}
+
+			research_bonus = {
+				industry = 0.2
+			}
+
+			modifier = {
+				local_resources_factor = 0.05
+				fuel_gain_factor = 0.15
+				country_resource_oil = 10
+			}
+		}
+	}
+}
+ideas = {
+	trade_laws = {
+		law = yes
+		use_list_view = yes
+
+		closed_oil_exports_sau = {
+			picture = closed_economy
+			cost = 150
+			removal_cost = -1
+
+			visible = {
+				always = no
+			}
+
+			modifier = {
+				min_export = 0
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.07
+				civilian_intel_to_others = 10.0
+				navy_intel_to_others = 10.0
+				cic_construction_boost_factor = 0.05
+			}
+
+			cancel_if_invalid = no
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+}
+ideas = {
+	economy = {
+		law = yes
+
+		germanic_economy = {
+			picture = war_economy
+			cost = 150
+			removal_cost = -1
+
+			visible = {
+				always = no
+			}
+
+modifier = {
+	consumer_goods_expected_value = 0.15
+	production_speed_infrastructure_factor = 0.25
+	production_speed_industrial_infrastructure_factor = 0.30
+	factory_energy_consumption = 0.6
+conscription = -0.01
+}
+			cancel_if_invalid = no
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+}
+
+#custom code

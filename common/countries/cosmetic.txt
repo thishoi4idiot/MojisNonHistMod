@@ -2214,3 +2214,20 @@ SOV_GALICIA_LODOMERIA = {
 	color = rgb { 170 150 40 }
 	color_ui = rgb { 170 150 40 }
 }
+
+SAU_cosmetic = {
+    color = rgb { 27 190 32 }
+    color_ui = rgb { 27 190 32 }
+}
+SAU_cosmetic2 = {
+    color = rgb { 190 122 78 }
+    color_ui = rgb { 190 122 78 }
+}
+SAU_cosmetic3 = {
+    color = rgb { 82 99 75 }
+    color_ui = rgb { 82 99 75 }
+}
+SAU_cosmetic4 = {
+    color = rgb { 50 61 47 }
+    color_ui = rgb { 50 61 47 }
+}

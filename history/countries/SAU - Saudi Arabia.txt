@@ -1,0 +1,137 @@
+capital = 292
+set_research_slots = 2
+set_convoys = 5
+set_stability = 0.4
+set_war_support = 0.35
+recruit_character = character_sau_1
+recruit_character = character_sau_2
+recruit_character = character_sau_3
+recruit_character = character_sau_4
+recruit_character = character_sau_5
+recruit_character = character_sau_6
+recruit_character = character_sau_8
+recruit_character = character_sau_9
+recruit_character = character_sau_10
+recruit_character = character_sau_11
+recruit_character = character_sau_12
+recruit_character = character_sau_14
+recruit_character = character_sau_15
+recruit_character = character_sau_16
+recruit_character = character_sau_17
+recruit_character = character_sau_18
+recruit_character = character_sau_19
+recruit_character = character_sau_20
+recruit_character = character_sau_21
+recruit_character = character_sau_22
+recruit_character = character_sau_23
+recruit_character = character_sau_24
+recruit_character = character_sau_25
+recruit_character = character_sau_26
+recruit_character = character_sau_27
+recruit_character = character_sau_28
+set_technology = {
+    infantry_weapons = 1
+}
+add_equipment_to_stockpile = {
+    type = infantry_equipment_0
+    amount = 1000
+}
+
+# Additional starting history effects
+oob = SAU_1936
+set_technology = {
+    infantry_weapons = 1
+    tech_trucks = 1
+}
+if = {
+    limit = {
+        NOT = {
+            has_dlc = "No Step Back"
+        }
+    }
+    set_technology = {
+        gwtank = 1
+    }
+}
+set_technology = {
+	camelry = 1
+}
+if = {
+    limit = {
+        has_dlc = "Battle for the Bosporus"
+    }
+    set_technology = {
+        camelry = 1
+    }
+}
+set_convoys = 25
+recruit_character = SAU_abdulaziz_ibn_saud
+recruit_character = SAU_philip_gordon_lee
+recruit_character = SAU_youssef_al_bishi
+recruit_character = SAU_hamadan_al_odha
+recruit_character = SAU_sa_ad_shaddad_al_outaibi
+recruit_character = SAU_karim_nassar
+recruit_character = SAU_hamed_al_sabani
+recruit_character = SAU_saud_al_saud
+recruit_character = SAU_ismail_ali_al_salhi
+recruit_character = SAU_ali_muhammed_khan
+recruit_character = SAU_faisal_al_saud
+recruit_character = SAU_faisal_saud
+recruit_character = SAU_gholam_wali
+add_ideas = subsistence_farming_sau
+add_ideas = dependant_paper_reform_sau
+add_ideas = slave_sau
+add_ideas = great_depression_sau
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1936.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 0
+    fascism = 0
+    communism = 0
+    neutrality = 100
+}
+
+1939.1.1 = {
+    add_political_power = 1198
+    add_command_power = 100
+    complete_national_focus = army_effort
+    complete_national_focus = equipment_effort
+    complete_national_focus = motorization_effort
+    complete_national_focus = aviation_effort
+    complete_national_focus = naval_effort
+    complete_national_focus = large_navy
+    complete_national_focus = industrial_effort
+    complete_national_focus = construction_effort
+    complete_national_focus = production_effort
+    oob = SAU_1939
+    set_technology = {
+        tech_support = 1
+        tech_recon = 1
+        support_weapons = 1
+        gw_artillery = 1
+        electronic_mechanical_engineering = 1
+        radio = 1
+        mechanical_computing = 1
+        computing_machine = 1
+        basic_machine_tools = 1
+        improved_machine_tools = 1
+        advanced_machine_tools = 1
+        fuel_silos = 1
+        construction1 = 1
+        construction2 = 1
+        dispersed_industry = 1
+        dispersed_industry2 = 1
+    }
+    set_grand_doctrine = grand_battleplan
+    set_grand_doctrine = new_fleet_in_being
+    set_grand_doctrine = new_strategic_destruction
+    complete_special_project = {
+        project = sp:sp_air_radar
+    }
+}
