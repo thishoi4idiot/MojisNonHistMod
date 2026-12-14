@@ -245,7 +245,7 @@ focus_tree = {
             add_manpower = 8000
         }
         ai_will_do = {
-            factor = 1
+            factor = 0
         }
     }
 
@@ -2212,7 +2212,12 @@ focus_tree = {
             }
         }
         ai_will_do = {
-            factor = 0
+            factor = 1
+            # Historical: Italy forces Albania into submission in spring 1939
+            modifier = {
+                factor = 0
+                date < 1939.3.20
+            }
         }
     }
 
@@ -2232,7 +2237,7 @@ focus_tree = {
             }
         }
         ai_will_do = {
-            factor = 1
+            factor = 0
         }
     }
 
@@ -2654,7 +2659,7 @@ focus_tree = {
             unlock_decision_tooltip = my_hoi4_mod_decisions_6_decision_1
         }
         ai_will_do = {
-            factor = 1
+            factor = 0
         }
     }
 

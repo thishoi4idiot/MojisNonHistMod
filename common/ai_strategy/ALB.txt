@@ -1,0 +1,30 @@
+# Historical diplomacy for Albania - the AI stays loyal to Zog and sticks close to Italy
+ALB_historical_diplomacy = {
+	allowed = { original_tag = ALB }
+	enable = { always = yes }
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 200
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "ITA"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = conquer
+		id = "YUG"
+		value = -200
+	}
+
+	ai_strategy = {
+		type = conquer
+		id = "GRE"
+		value = -200
+	}
+}
