@@ -1,7 +1,7 @@
 ENG_ten_year_policy_category = {
 
 	# Looping mission unlocked by Collective Security Doctrine.
-	# Every 30 days it adds 2% consumer goods (mirroring the MEFO Bills mission)
+	# Every month (30 days) it adds 4% consumer goods (mirroring the MEFO Bills mission)
 	# and re-arms itself, unless Britain is at war with Germany or has
 	# already reached the 100% consumer goods cap.
 	ENG_collective_security_spending_mission = {
@@ -40,13 +40,13 @@ ENG_ten_year_policy_category = {
 				custom_effect_tooltip = TenYear
 				if = {
 					limit = {
-						check_variable = { var = ENG_consumer_goods_factor value = 0.975 compare = greater_than }
+						check_variable = { var = ENG_consumer_goods_factor value = 0.96 compare = greater_than }
 					}
 					set_variable = { var = ENG_consumer_goods_factor value = 1 }
 				}
 				else = {
 					add_to_variable = {
-						ENG_consumer_goods_factor = 0.025
+						ENG_consumer_goods_factor = 0.04
 					}
 				}
 				if = {

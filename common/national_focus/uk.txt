@@ -9864,6 +9864,9 @@ focus_tree = {
 				has_completed_focus = ENG_revisit_colonial_policy
 			}
 		}
+		available = {
+			has_dynamic_modifier = ENG_10_year_policy
+		}
 		completion_reward = {
 			custom_effect_tooltip = TenYear
 			add_to_variable = { 
@@ -9896,6 +9899,9 @@ focus_tree = {
 		}
 		mutually_exclusive = {
 			focus = ENG_collective_security_doctrine
+		}
+		available = {
+			has_dynamic_modifier = ENG_10_year_policy
 		}
 		completion_reward = {
 			custom_effect_tooltip = TenYear
@@ -9930,6 +9936,9 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = ENG_policy_of_appaesment
 		}
+		available = {
+			has_dynamic_modifier = ENG_10_year_policy
+		}
 		completion_reward = {
 			custom_effect_tooltip = TenYear
 			add_to_variable = {
@@ -9963,12 +9972,13 @@ focus_tree = {
 		y = 1
 		relative_position_id = ENG_collective_security_doctrine
 		cost = 5
+		
 		ai_will_do = {
 			factor = 5
 		}
 
 		available = {
-
+			has_dynamic_modifier = ENG_10_year_policy
 		}
 
 		available_if_capitulated = yes

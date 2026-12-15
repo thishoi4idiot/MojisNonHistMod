@@ -548,34 +548,6 @@
 			}		
     	}
 	}
-	focus = {
-		id = SAF_Purchasing_Angola_and_Mozambique
-		
-		icon = GFX_focus_generic_befriend_portugal
-		
-		relative_position_id = SAF_south_african_ddd
-		x = 0
-		y = 1
-
-		cost = 10
-
-		available = {
-			NOT = { has_war_with = POR }
-			POR = { is_puppet = no }
-			SAF = { is_puppet = no }
-		}
-
-		prerequisite = {focus = SAF_south_african_ddd}
-
-		
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			custom_effect_tooltip = SAF_Purchasing_Angola_and_Mozambique_decision		
-		}
-	}
 	############################
 	## SHARED POLITICS SECTION #
 	############################

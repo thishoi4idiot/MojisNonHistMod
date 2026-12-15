@@ -2,14 +2,14 @@ FRA_reintegration_of_the_spanish_crown = {
 
 	SPR_eliminate_guerrillas_france = {
 
-		icon = generic_civil_support
+		icon = infiltrate_state
 
 		available = {
 			FROM = {
-				compliance > 35
+				compliance > 25
 			}
 			has_equipment = {
-			    infantry_equipment > 2000
+			    infantry_equipment > 999
 			}
 		}
 
@@ -27,7 +27,7 @@ FRA_reintegration_of_the_spanish_crown = {
 			}
 		}
 
-		cost = 30
+		cost = 15
 
 		fire_only_once = yes
 
@@ -37,10 +37,6 @@ FRA_reintegration_of_the_spanish_crown = {
 			base = 200
 		}
 
-		modifier = {
-			weekly_manpower = -300
-		}
-
 		visible = {
 
 		}
@@ -48,7 +44,7 @@ FRA_reintegration_of_the_spanish_crown = {
 		complete_effect = {
 			add_equipment_to_stockpile = {
 			    type = infantry_equipment
-			    amount = -2000
+			    amount = -1000
 			}
 		}
 

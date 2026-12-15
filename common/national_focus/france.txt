@@ -40,7 +40,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 
@@ -199,7 +199,7 @@
 		}
 		prerequisite = { focus = FRA_devalue_the_franc }
 		relative_position_id = FRA_devalue_the_franc
-		available_if_capitulated = yes
+		available_if_capitulated = no
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
@@ -739,6 +739,7 @@
 		x = -2
 		y = 1
 		relative_position_id = FRA_colonial_industry
+		available_if_capitulated = yes
 		cost = 10
 		ai_will_do = {
 			factor = 1
@@ -834,7 +835,7 @@
 	
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
@@ -3004,7 +3005,7 @@
 			focus = FRA_nationalize_key_industry
 		}
 		relative_position_id = FRA_nationalize_key_industry
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -3063,7 +3064,7 @@
 			focus = FRA_nationalize_key_industry
 		}
 		relative_position_id = FRA_nationalize_key_industry
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -3222,10 +3223,10 @@
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -3239,10 +3240,10 @@
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -3256,10 +3257,10 @@
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -3273,10 +3274,10 @@
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -3293,7 +3294,7 @@
 			focus = FRA_form_the_popular_front
 		}
 		relative_position_id = FRA_form_the_popular_front
-		cost = 5
+		cost = 2
 
 		ai_will_do = {
 			factor = 1
@@ -4177,7 +4178,7 @@
 		}
 		mutually_exclusive = { focus = FRA_confirm_eastern_commitments }
 		relative_position_id = FRA_review_foreign_policy
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -4196,6 +4197,10 @@
 		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_STABILITY }
 		completion_reward = {
+			reduce_focus_completion_cost = {
+				focus = FRA_strengthen_government_support
+				cost = 35
+			}
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = georges_bonnet
 			if = {
@@ -5121,7 +5126,7 @@
 			focus = FRA_revive_the_national_bloc
 		}
 		relative_position_id = FRA_revive_the_national_bloc
-		cost = 5
+		cost = 2
 
 		ai_will_do = {
 			factor = 1
@@ -7355,7 +7360,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 
 		completion_reward = {
 			if = {
@@ -7427,7 +7432,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_STABILITY }
 		completion_reward = {
 			add_stability = 0.1
@@ -7460,7 +7465,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 
 		completion_reward = {
 			add_country_leader_trait = constitutional_monarch
@@ -7493,7 +7498,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 
 		completion_reward = {
 			add_timed_idea = { idea = FRA_counter_action days = 730 }
@@ -7534,7 +7539,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
+		available_if_capitulated = yes
 
 		completion_reward = {
 			set_rule = { can_create_factions = yes }
@@ -7615,7 +7620,7 @@
 			focus = FRA_counter_action
 		}
 		relative_position_id = FRA_counter_action
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -7642,8 +7647,9 @@
 	}
 	focus = {
 		id = FRA_Colonial_Ambitions
+		available_if_capitulated = yes
 		icon = GFX_SOV_consolidate_power_ccp_2d_sov_compatibility
-		cost = 10
+		cost = 5
 		relative_position_id = FRA_orleanist_restoration
 		prerequisite = {
 			focus = FRA_counter_action
@@ -7658,6 +7664,7 @@
 	}
 	focus = {
 		id = FRA_ending_the_buffer_state
+		available_if_capitulated = yes
 		icon = GFX_focus_generic_attack_siam
 		cost = 5
 		relative_position_id = FRA_Colonial_Ambitions
@@ -7676,6 +7683,7 @@
 	}
 	focus = {
 		id = FRA_reconquest_of_the_caribbean
+		available_if_capitulated = yes
 		icon = GFX_focus_generic_attack_haiti
 		cost = 5
 		relative_position_id = FRA_Colonial_Ambitions
@@ -7715,7 +7723,7 @@
 		y = 1
 		relative_position_id = FRA_reconquest_of_the_caribbean
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 5
@@ -7745,7 +7753,7 @@
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		available_if_capitulated = yes
 
 		completion_reward = {
 			IF = {
@@ -7767,8 +7775,9 @@
 	}
 	focus = {
 		id = FRA_expanding_into_china
+		available_if_capitulated = yes
 		icon = GFX_focus_attack_china
-		cost = 10
+		cost = 5
 		relative_position_id = FRA_ending_the_buffer_state
 		prerequisite = {
 			focus = FRA_ending_the_buffer_state
@@ -7818,6 +7827,7 @@
 	}
 	focus = {
 		id = FRA_retaking_louisiana
+		available_if_capitulated = yes
 		icon = GFX_focus_generic_attack_usa
 		x = 0
 		y = 3
@@ -7995,7 +8005,7 @@
 		}
 		mutually_exclusive = { focus = FRA_two_countries_two_crowns }
 		relative_position_id = FRA_secure_the_crown_of_spain
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -8137,7 +8147,7 @@
 		}
 		mutually_exclusive = { focus = FRA_unite_the_crowns }
 		relative_position_id = FRA_secure_the_crown_of_spain
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -8189,7 +8199,7 @@
 	focus = {
 		id = FRA_integrating_the_spanish_crown
 		icon = GFX_SOV_autonomous_soviet_republics_ccp_2d_sov_compatibility
-		cost = 10
+		cost = 5
 		relative_position_id = FRA_unite_the_crowns
 		prerequisite = {
 			focus = FRA_unite_the_crowns
@@ -8208,7 +8218,7 @@
 	focus = {
 		id = FRA_unite_iberia
 		icon = GFX_focus_generic_attack_portugal
-		cost = 10
+		cost = 5
 		relative_position_id = FRA_two_countries_two_crowns
 		prerequisite = {
 			focus = FRA_two_countries_two_crowns
@@ -8294,7 +8304,7 @@
 			focus = FRA_Connect_the_Maghreb_Territories
 		}
 		relative_position_id = FRA_Connect_the_Maghreb_Territories
-		cost = 10
+		cost = 5
 		x = 1
 		y = 1
 		completion_reward = {
@@ -8573,7 +8583,7 @@
 				expire = "1965.1.1"
 				ideology = despotism
 				traits = {
-					
+					FRA_emperor_of_the_french
 				}
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -8937,6 +8947,7 @@
                 }
                 puppet = AUS
                 set_autonomy = { target = AUS autonomy_state = autonomy_personal_union }
+                AUS = { set_cosmetic_tag = AUS_grand_duchy_of_austria }
             }
             if = { #give state 972 (South Sudetenland) to Austria if held by France or her subjects
                 limit = {
@@ -8952,6 +8963,7 @@
                 972 = {add_core_of = AUS}
                 puppet = AUS
                 set_autonomy = { target = AUS autonomy_state = autonomy_personal_union }
+                AUS = { set_cosmetic_tag = AUS_grand_duchy_of_austria }
             }
             if = { #set up Wurtemberg puppet
                 limit = {
@@ -9110,7 +9122,14 @@
                     CZE = { transfer_state = PREV }
                 }
             }
-            else = {
+            else_if = {
+                limit = {
+                    any_state = {
+                        is_core_of = CZE
+                        NOT = {is_core_of = SLO}
+                        is_owned_or_subject_trigger = yes
+                    }
+                }
                 every_state = {
                     limit = {
                         is_core_of = CZE
@@ -9121,6 +9140,7 @@
                 }
                 puppet = CZE
                 set_autonomy = { target = CZE autonomy_state = autonomy_personal_union }
+                CZE = { set_cosmetic_tag = CZE_kingdom_of_bohemia }
             }
             if = {
                 limit = {
@@ -9135,7 +9155,13 @@
                     SLO = { transfer_state = PREV }
                 }
             }
-            else = {
+            else_if = {
+                limit = {
+                    any_state = {
+                        is_core_of = SLO
+                        is_owned_or_subject_trigger = yes
+                    }
+                }
                 every_state = {
                     limit = {
                         is_core_of = SLO
@@ -9145,6 +9171,7 @@
                 }
                 puppet = SLO
                 set_autonomy = { target = SLO autonomy_state = autonomy_personal_union }
+                SLO = { set_cosmetic_tag = SLO_kingdom_of_slovakia }
             }
             every_state = {
                 limit = {

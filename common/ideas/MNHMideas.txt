@@ -835,10 +835,13 @@ ideas = {
 			allowed = {
 				always = yes
 			}
-			picture = GFX_idea_generic_economic_crisis
+			picture = RAJ_debt_relief
 			modifier = {
 				stability_factor = -0.20
 				war_support_factor = -0.10
+				industrial_capacity_factory = -0.25
+				consumer_goods_factor = 0.60
+				production_speed_buildings_factor = -0.30
 			}
 		}
 		Von_Moltke_rail_docterine = {

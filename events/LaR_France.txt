@@ -377,79 +377,256 @@ country_event = {
 	hidden = yes
 
 	immediate = {
-		if = {
+		# Each region rolls its referendum against FRA_union_chance (percent).
+		# Base chance x0.25 if independence was promised, then +10 if every occupied state there
+		# is above 90% compliance, and +10 if that region's invest focus is done. Capped at 100.
+		if = { #north africa
 			limit = {
 				FRA_controls_north_africa = yes
 			}
-			random_list = {#north africa
-				25 = {
-					modifier = {
-						has_country_flag = FRA_north_africa_promised_independence
-						factor = 0.25
+			set_temp_variable = { FRA_union_chance = 25 }
+			if = {
+				limit = { has_country_flag = FRA_north_africa_promised_independence }
+				multiply_temp_variable = { FRA_union_chance = 0.25 }
+			}
+			if = { #high compliance: at least one occupied state there, and all of them above 90%
+				limit = {
+					any_owned_state = {
+						NOT = { is_core_of = ROOT }
+						OR = {
+							is_core_of = ALG
+							is_core_of = TUN
+							is_core_of = MOR
+						}
 					}
-					country_event = lar_france_french_union.2 #accepts
-				} 
-				75 = { country_event = lar_france_french_union.3 } #refuses
+					NOT = {
+						any_owned_state = {
+							NOT = { is_core_of = ROOT }
+							OR = {
+								is_core_of = ALG
+								is_core_of = TUN
+								is_core_of = MOR
+							}
+							NOT = { compliance > 90 }
+						}
+					}
+				}
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			if = {
+				limit = { has_completed_focus = FRA_algerie_france }
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			clamp_temp_variable = { var = FRA_union_chance max = 100 }
+			set_temp_variable_to_random = { var = FRA_union_roll min = 0 max = 100 }
+			if = {
+				limit = { check_variable = { FRA_union_roll < FRA_union_chance } }
+				country_event = lar_france_french_union.2 #accepts
+			}
+			else = {
+				country_event = lar_france_french_union.3 #refuses
 			}
 		}
-		if = {
+		if = { #west africa
 			limit = {
 				FRA_controls_west_africa = yes
 			}
-			random_list = {#west africa
-				45 = {
-					modifier = {
-						has_country_flag = FRA_west_africa_promised_independence
-						factor = 0.25
+			set_temp_variable = { FRA_union_chance = 45 }
+			if = {
+				limit = { has_country_flag = FRA_west_africa_promised_independence }
+				multiply_temp_variable = { FRA_union_chance = 0.25 }
+			}
+			if = { #high compliance: at least one occupied state there, and all of them above 90%
+				limit = {
+					any_owned_state = {
+						NOT = { is_core_of = ROOT }
+						OR = {
+							is_core_of = SEN
+							is_core_of = MRT
+							is_core_of = GNA
+							is_core_of = MLI
+							is_core_of = IVO
+							is_core_of = VOL
+							is_core_of = NGR
+							is_core_of = DAH
+							is_core_of = TOG
+						}
 					}
-					country_event = lar_france_french_union.4 #accepts
-				} 
-				55 = { country_event = lar_france_french_union.5 } #refuses
+					NOT = {
+						any_owned_state = {
+							NOT = { is_core_of = ROOT }
+							OR = {
+								is_core_of = SEN
+								is_core_of = MRT
+								is_core_of = GNA
+								is_core_of = MLI
+								is_core_of = IVO
+								is_core_of = VOL
+								is_core_of = NGR
+								is_core_of = DAH
+								is_core_of = TOG
+							}
+							NOT = { compliance > 90 }
+						}
+					}
+				}
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			if = {
+				limit = { has_completed_focus = FRA_invest_in_west_africa }
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			clamp_temp_variable = { var = FRA_union_chance max = 100 }
+			set_temp_variable_to_random = { var = FRA_union_roll min = 0 max = 100 }
+			if = {
+				limit = { check_variable = { FRA_union_roll < FRA_union_chance } }
+				country_event = lar_france_french_union.4 #accepts
+			}
+			else = {
+				country_event = lar_france_french_union.5 #refuses
 			}
 		}
-		if = {
+		if = { #central africa
 			limit = {
 				FRA_controls_central_africa = yes
 			}
-			random_list = {#central africa
-				45 = {
-					modifier = {
-						has_country_flag = FRA_central_africa_promised_independence
-						factor = 0.25
+			set_temp_variable = { FRA_union_chance = 45 }
+			if = {
+				limit = { has_country_flag = FRA_central_africa_promised_independence }
+				multiply_temp_variable = { FRA_union_chance = 0.25 }
+			}
+			if = { #high compliance: at least one occupied state there, and all of them above 90%
+				limit = {
+					any_owned_state = {
+						NOT = { is_core_of = ROOT }
+						OR = {
+							is_core_of = CAR
+							is_core_of = CHA
+							is_core_of = CMR
+							is_core_of = GAB
+							is_core_of = RCG
+						}
 					}
-					country_event = lar_france_french_union.6 #accepts
-				} 
-				55 = { country_event = lar_france_french_union.7 } #refuses
+					NOT = {
+						any_owned_state = {
+							NOT = { is_core_of = ROOT }
+							OR = {
+								is_core_of = CAR
+								is_core_of = CHA
+								is_core_of = CMR
+								is_core_of = GAB
+								is_core_of = RCG
+							}
+							NOT = { compliance > 90 }
+						}
+					}
+				}
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			if = {
+				limit = { has_completed_focus = FRA_invest_in_centeral_africa }
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			clamp_temp_variable = { var = FRA_union_chance max = 100 }
+			set_temp_variable_to_random = { var = FRA_union_roll min = 0 max = 100 }
+			if = {
+				limit = { check_variable = { FRA_union_roll < FRA_union_chance } }
+				country_event = lar_france_french_union.6 #accepts
+			}
+			else = {
+				country_event = lar_france_french_union.7 #refuses
 			}
 		}
-		if = {
+		if = { #syria
 			limit = {
 				FRA_controls_syria = yes
 			}
-			random_list = {#syria
-				15 = {
-					modifier = {
-						has_country_flag = FRA_syria_promised_independence
-						factor = 0.25
+			set_temp_variable = { FRA_union_chance = 15 }
+			if = {
+				limit = { has_country_flag = FRA_syria_promised_independence }
+				multiply_temp_variable = { FRA_union_chance = 0.25 }
+			}
+			if = { #high compliance: at least one occupied state there, and all of them above 90%
+				limit = {
+					any_owned_state = {
+						NOT = { is_core_of = ROOT }
+						OR = {
+							is_core_of = SYR
+							is_core_of = LEB
+						}
 					}
-					country_event = lar_france_french_union.8 #accepts
-				} 
-				85 = { country_event = lar_france_french_union.9 } #refuses
+					NOT = {
+						any_owned_state = {
+							NOT = { is_core_of = ROOT }
+							OR = {
+								is_core_of = SYR
+								is_core_of = LEB
+							}
+							NOT = { compliance > 90 }
+						}
+					}
+				}
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			if = {
+				limit = { has_completed_focus = FRA_invest_in_syria }
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			clamp_temp_variable = { var = FRA_union_chance max = 100 }
+			set_temp_variable_to_random = { var = FRA_union_roll min = 0 max = 100 }
+			if = {
+				limit = { check_variable = { FRA_union_roll < FRA_union_chance } }
+				country_event = lar_france_french_union.8 #accepts
+			}
+			else = {
+				country_event = lar_france_french_union.9 #refuses
 			}
 		}
-		if = {
+		if = { #indochina
 			limit = {
 				FRA_controls_indochina = yes
 			}
-			random_list = {#indochina
-				5 = {
-					modifier = {
-						has_country_flag = FRA_indochina_promised_independence
-						factor = 0.25
+			set_temp_variable = { FRA_union_chance = 5 }
+			if = {
+				limit = { has_country_flag = FRA_indochina_promised_independence }
+				multiply_temp_variable = { FRA_union_chance = 0.25 }
+			}
+			if = { #high compliance: at least one occupied state there, and all of them above 90%
+				limit = {
+					any_owned_state = {
+						NOT = { is_core_of = ROOT }
+						OR = {
+							is_core_of = VIN
+							is_core_of = CAM
+							is_core_of = LAO
+						}
 					}
-					country_event = lar_france_french_union.10 #accepts
-				} 
-				95 = { country_event = lar_france_french_union.11 } #refuses
+					NOT = {
+						any_owned_state = {
+							NOT = { is_core_of = ROOT }
+							OR = {
+								is_core_of = VIN
+								is_core_of = CAM
+								is_core_of = LAO
+							}
+							NOT = { compliance > 90 }
+						}
+					}
+				}
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			if = {
+				limit = { has_completed_focus = FRA_invest_in_indochina }
+				add_to_temp_variable = { FRA_union_chance = 10 }
+			}
+			clamp_temp_variable = { var = FRA_union_chance max = 100 }
+			set_temp_variable_to_random = { var = FRA_union_roll min = 0 max = 100 }
+			if = {
+				limit = { check_variable = { FRA_union_roll < FRA_union_chance } }
+				country_event = lar_france_french_union.10 #accepts
+			}
+			else = {
+				country_event = lar_france_french_union.11 #refuses
 			}
 		}
 	}

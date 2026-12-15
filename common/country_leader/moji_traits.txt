@@ -42,4 +42,10 @@ leader_traits = {
 		consumer_goods_factor = 0.05
 		compliance_gain = 0.15
 	}
+	FRA_emperor_of_the_french = {
+		random = no
+		conscription = 0.03
+		war_support_factor = 0.10
+		surrender_limit = 0.10
+	}
 }
